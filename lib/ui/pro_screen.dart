@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
@@ -77,6 +78,10 @@ class _ProScreenState extends ConsumerState<ProScreen> {
               ],
             ),
           ),
+          if (pro.inTrial) ...[
+            const SizedBox(height: Spacing.md),
+            _TrialNote(end: pro.trialEnd!),
+          ],
           const SizedBox(height: Spacing.lg),
           TileGroup(
             padding: EdgeInsets.zero,
@@ -123,7 +128,7 @@ class _ProScreenState extends ConsumerState<ProScreen> {
             ),
           ),
           const SizedBox(height: Spacing.xl),
-          if (pro.unlocked)
+          if (pro.purchased)
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -182,6 +187,43 @@ class _ProScreenState extends ConsumerState<ProScreen> {
               child: Text(l.proRestore),
             ),
           ],
+        ],
+      ),
+    );
+  }
+}
+
+/// How long the free trial still runs.
+class _TrialNote extends StatelessWidget {
+  const _TrialNote({required this.end});
+
+  final DateTime end;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final locale = Localizations.localeOf(context).toLanguageTag();
+    return Container(
+      padding: const EdgeInsets.all(Spacing.lg),
+      decoration: BoxDecoration(
+        color: scheme.primaryContainer,
+        borderRadius: BorderRadius.circular(Radii.large),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(Icons.hourglass_top_outlined, color: scheme.onPrimaryContainer),
+          const SizedBox(width: Spacing.md),
+          Expanded(
+            child: Text(
+              l.proTrialUntil(DateFormat.MMMMd(locale).format(end)),
+              style: theme.textTheme.bodyMedium?.copyWith(
+                color: scheme.onPrimaryContainer,
+              ),
+            ),
+          ),
         ],
       ),
     );

@@ -2087,6 +2087,30 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Аналітика, запас, довідник і звуки'**
   String get proSettingsInactive;
+
+  /// No description provided for @proTrialLeft.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пробний період: {n, plural, one{ще {n} день} few{ще {n} дні} many{ще {n} днів} other{ще {n} дня}}'**
+  String proTrialLeft(int n);
+
+  /// No description provided for @proTrialUntil.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пробний Pro діє до {date}. Купіть зараз, щоб усе залишилося і після нього.'**
+  String proTrialUntil(String date);
+
+  /// No description provided for @proTrialEndedTitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пробний період Pro закінчився'**
+  String get proTrialEndedTitle;
+
+  /// No description provided for @proTrialEndedBody.
+  ///
+  /// In uk, this message translates to:
+  /// **'Нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії лишаються безкоштовними. Детальна аналітика, запас, повний довідник і свої звуки тепер у Dose Pro.'**
+  String get proTrialEndedBody;
 }
 
 class _AppLocalizationsDelegate

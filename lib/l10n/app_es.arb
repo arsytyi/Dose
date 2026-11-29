@@ -330,5 +330,9 @@
   "proLocked": "Disponible en Dose Pro",
   "proLearnMore": "Sobre Dose Pro",
   "proSettingsActive": "Activo. ¡Gracias!",
-  "proSettingsInactive": "Análisis, existencias, guía y sonidos"
+  "proSettingsInactive": "Análisis, existencias, guía y sonidos",
+  "proTrialLeft": "Prueba gratis: {n, plural, one{queda 1 día} other{quedan {n} días}}",
+  "proTrialUntil": "Tu prueba gratis de Pro dura hasta el {date}. Cómpralo ahora para conservarlo todo después.",
+  "proTrialEndedTitle": "Tu prueba de Pro ha terminado",
+  "proTrialEndedBody": "Los recordatorios, el registro de tomas, las estadísticas, los avisos de compatibilidad y las copias de seguridad siguen siendo gratis. El análisis detallado, las existencias, la guía completa y tus propios sonidos ahora son parte de Dose Pro."
 }

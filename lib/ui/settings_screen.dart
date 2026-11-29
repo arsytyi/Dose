@@ -136,6 +136,17 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       ..showSnackBar(SnackBar(content: Text(text)));
   }
 
+  String _proSubtitle(AppLocalizations l) {
+    final pro = ref.watch(proProvider);
+    if (pro.purchased) return l.proSettingsActive;
+    if (pro.inTrial) {
+      return l.proTrialLeft(
+        Prefs.trialDaysLeft(ref.read(sharedPreferencesProvider)),
+      );
+    }
+    return l.proSettingsInactive;
+  }
+
   Future<void> _export() async {
     final l = AppLocalizations.of(context);
     if (!DeviceFiles.supported) return;
@@ -357,9 +368,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 ListTile(
                   leading: const TonalIcon(Icons.workspace_premium_outlined),
                   title: Text(l.proTitle),
-                  subtitle: Text(
-                    isPro ? l.proSettingsActive : l.proSettingsInactive,
-                  ),
+                  subtitle: Text(_proSubtitle(l)),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => showPro(context),
                 ),

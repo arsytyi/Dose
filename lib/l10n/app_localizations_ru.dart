@@ -1305,4 +1305,29 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get proSettingsInactive => 'Аналитика, запас, справочник и звуки';
+
+  @override
+  String proTrialLeft(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'ещё $n дня',
+      many: 'ещё $n дней',
+      few: 'ещё $n дня',
+      one: 'ещё $n день',
+    );
+    return 'Пробный период: $_temp0';
+  }
+
+  @override
+  String proTrialUntil(String date) {
+    return 'Пробный Pro действует до $date. Купите сейчас, чтобы всё осталось и после него.';
+  }
+
+  @override
+  String get proTrialEndedTitle => 'Пробный период Pro закончился';
+
+  @override
+  String get proTrialEndedBody =>
+      'Напоминания, журнал приёма, статистика, предупреждения о совместимости и резервные копии остаются бесплатными. Подробная аналитика, запас, полный справочник и свои звуки теперь в Dose Pro.';
 }

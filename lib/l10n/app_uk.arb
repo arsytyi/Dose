@@ -833,5 +833,23 @@
         "type": "String"
       }
     }
+  },
+  "proTrialLeft": "Пробний період: {n, plural, one{ще {n} день} few{ще {n} дні} many{ще {n} днів} other{ще {n} дня}}",
+  "proTrialUntil": "Пробний Pro діє до {date}. Купіть зараз, щоб усе залишилося і після нього.",
+  "proTrialEndedTitle": "Пробний період Pro закінчився",
+  "proTrialEndedBody": "Нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії лишаються безкоштовними. Детальна аналітика, запас, повний довідник і свої звуки тепер у Dose Pro.",
+  "@proTrialLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@proTrialUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
   }
 }

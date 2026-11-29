@@ -460,5 +460,9 @@
   "proLocked": "Available in Dose Pro",
   "proLearnMore": "About Dose Pro",
   "proSettingsActive": "Active. Thank you!",
-  "proSettingsInactive": "Analytics, stock, guide and sounds"
+  "proSettingsInactive": "Analytics, stock, guide and sounds",
+  "proTrialLeft": "Free trial: {n, plural, one{1 day left} other{{n} days left}}",
+  "proTrialUntil": "Your free Pro trial runs until {date}. Buy now to keep everything after that.",
+  "proTrialEndedTitle": "Your Pro trial has ended",
+  "proTrialEndedBody": "Reminders, the dose log, statistics, compatibility warnings and backups stay free. Detailed analytics, stock, the full guide and your own sounds are now part of Dose Pro."
 }

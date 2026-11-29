@@ -1289,4 +1289,27 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proSettingsInactive => 'Análisis, existencias, guía y sonidos';
+
+  @override
+  String proTrialLeft(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'quedan $n días',
+      one: 'queda 1 día',
+    );
+    return 'Prueba gratis: $_temp0';
+  }
+
+  @override
+  String proTrialUntil(String date) {
+    return 'Tu prueba gratis de Pro dura hasta el $date. Cómpralo ahora para conservarlo todo después.';
+  }
+
+  @override
+  String get proTrialEndedTitle => 'Tu prueba de Pro ha terminado';
+
+  @override
+  String get proTrialEndedBody =>
+      'Los recordatorios, el registro de tomas, las estadísticas, los avisos de compatibilidad y las copias de seguridad siguen siendo gratis. El análisis detallado, las existencias, la guía completa y tus propios sonidos ahora son parte de Dose Pro.';
 }
