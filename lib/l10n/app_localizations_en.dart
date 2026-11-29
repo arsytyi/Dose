@@ -1220,7 +1220,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proTagline =>
-      'Everything free for 14 days, then one purchase. No subscription, no ads.';
+      'Everything free for 14 days, then one purchase for the price of a cup of coffee. No subscription, yours forever.';
 
   @override
   String get proFeatureAnalytics => 'Detailed analytics';
@@ -1255,11 +1255,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String proBuy(String price) {
-    return 'Buy for $price';
+    return 'Buy forever for $price';
   }
 
   @override
-  String get proBuyNoPrice => 'Buy Dose Pro';
+  String get proBuyNoPrice => 'Buy Dose forever';
 
   @override
   String get proRestore => 'Restore purchase';
@@ -1308,7 +1308,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proTrialEndedBody =>
-      'Reminders for your medicines keep coming and you can still mark doses. To add and change medicines and see statistics, analytics, stock and the guide, buy Dose Pro. It is one purchase, not a subscription.';
+      '14 days are over. One purchase for the price of a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.';
 
   @override
   String get proFeatureMeds => 'Medicines and schedules';
@@ -1329,19 +1329,30 @@ class AppLocalizationsEn extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'Your free trial ends in $n days',
-      one: 'Your free trial ends in 1 day',
+      other:
+          'Your free trial ends in $n days. Then Dose is yours forever for the price of a cup of coffee.',
+      one: 'Your free trial ends in 1 day. Then Dose is yours forever for the price of a cup of coffee.',
     );
     return '$_temp0';
   }
 
   @override
   String get proBannerEnded =>
-      'Your free trial has ended. Reminders still work, everything else after purchase.';
+      'Dose forever for the price of a cup of coffee. Once, no subscription.';
 
   @override
   String get proBannerBuy => 'Buy';
 
   @override
   String get proSettingsTrialEnded => 'Free trial has ended';
+
+  @override
+  String proBannerCoffee(String price) {
+    return 'Dose forever for the price of a cup of coffee. $price, once, no subscription.';
+  }
+
+  @override
+  String proTrialEndedCoffee(String price) {
+    return '14 days are over. One purchase for $price, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.';
+  }
 }

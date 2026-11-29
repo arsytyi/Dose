@@ -1223,7 +1223,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proTagline =>
-      'Todo gratis durante 14 días, después una sola compra. Sin suscripción ni anuncios.';
+      'Todo gratis durante 14 días, después una sola compra por el precio de un café. Sin suscripción, para siempre.';
 
   @override
   String get proFeatureAnalytics => 'Análisis detallado';
@@ -1259,11 +1259,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String proBuy(String price) {
-    return 'Comprar por $price';
+    return 'Comprar para siempre por $price';
   }
 
   @override
-  String get proBuyNoPrice => 'Comprar Dose Pro';
+  String get proBuyNoPrice => 'Comprar Dose para siempre';
 
   @override
   String get proRestore => 'Restaurar compra';
@@ -1312,7 +1312,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proTrialEndedBody =>
-      'Los recordatorios de tus medicamentos siguen llegando y puedes marcar las tomas. Para añadir y cambiar medicamentos y ver estadísticas, análisis, existencias y la guía, compra Dose Pro. Es una sola compra, sin suscripción.';
+      'Pasaron 14 días. Una compra por el precio de un café, y Dose es tuyo para siempre. Los recordatorios de tus medicamentos siguen funcionando.';
 
   @override
   String get proFeatureMeds => 'Medicamentos y horarios';
@@ -1333,19 +1333,30 @@ class AppLocalizationsEs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'Tu prueba gratis termina en $n días',
-      one: 'Tu prueba gratis termina en 1 día',
+      other:
+          'Tu prueba gratis termina en $n días. Después, Dose para siempre por el precio de un café.',
+      one: 'Tu prueba gratis termina en 1 día. Después, Dose para siempre por el precio de un café.',
     );
     return '$_temp0';
   }
 
   @override
   String get proBannerEnded =>
-      'Tu prueba gratis ha terminado. Los recordatorios funcionan, lo demás tras la compra.';
+      'Dose para siempre por el precio de un café. Una vez, sin suscripción.';
 
   @override
   String get proBannerBuy => 'Comprar';
 
   @override
   String get proSettingsTrialEnded => 'La prueba gratis ha terminado';
+
+  @override
+  String proBannerCoffee(String price) {
+    return 'Dose para siempre por el precio de un café. $price, una vez, sin suscripción.';
+  }
+
+  @override
+  String proTrialEndedCoffee(String price) {
+    return 'Pasaron 14 días. Una compra de $price, como un café, y Dose es tuyo para siempre. Los recordatorios de tus medicamentos siguen funcionando.';
+  }
 }

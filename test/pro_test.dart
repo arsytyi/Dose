@@ -128,7 +128,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(ProScreen), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Restore purchase'), 200);
-    expect(find.text('Buy Dose Pro'), findsOneWidget);
+    expect(find.text('Buy Dose forever'), findsOneWidget);
     expect(find.text('Restore purchase'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox());
@@ -182,7 +182,7 @@ void main() {
     await tester.scrollUntilVisible(note, 200);
     expect(note, findsOneWidget);
     await tester.scrollUntilVisible(find.text('Restore purchase'), 200);
-    expect(find.text('Buy Dose Pro'), findsOneWidget);
+    expect(find.text('Buy Dose forever'), findsOneWidget);
     expect(find.text('Dose Pro is active. Thank you!'), findsNothing);
 
     await tester.pumpWidget(const SizedBox());

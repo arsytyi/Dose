@@ -126,7 +126,16 @@ class _HomeShellState extends ConsumerState<HomeShell>
       builder: (dialog) => AlertDialog(
         icon: const Icon(Icons.workspace_premium_outlined),
         title: Text(l.proTrialEndedTitle),
-        content: Text(l.proTrialEndedBody),
+        content: Consumer(
+          builder: (context, ref, _) {
+            final price = ref.watch(proProvider).price;
+            return Text(
+              price == null
+                  ? l.proTrialEndedBody
+                  : l.proTrialEndedCoffee(price),
+            );
+          },
+        ),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(dialog).pop(false),

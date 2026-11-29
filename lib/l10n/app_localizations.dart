@@ -1971,7 +1971,7 @@ abstract class AppLocalizations {
   /// No description provided for @proTagline.
   ///
   /// In uk, this message translates to:
-  /// **'14 днів усе безкоштовно, далі одна покупка. Без підписки й реклами.'**
+  /// **'14 днів усе безкоштовно, далі одна покупка за ціною чашки кави. Без підписки, назавжди.'**
   String get proTagline;
 
   /// No description provided for @proFeatureAnalytics.
@@ -2031,13 +2031,13 @@ abstract class AppLocalizations {
   /// No description provided for @proBuy.
   ///
   /// In uk, this message translates to:
-  /// **'Купити за {price}'**
+  /// **'Купити назавжди за {price}'**
   String proBuy(String price);
 
   /// No description provided for @proBuyNoPrice.
   ///
   /// In uk, this message translates to:
-  /// **'Купити Dose Pro'**
+  /// **'Купити Dose назавжди'**
   String get proBuyNoPrice;
 
   /// No description provided for @proRestore.
@@ -2109,7 +2109,7 @@ abstract class AppLocalizations {
   /// No description provided for @proTrialEndedBody.
   ///
   /// In uk, this message translates to:
-  /// **'Нагадування про ваші препарати і далі приходять, а прийоми можна відмічати. Щоб додавати й змінювати препарати, бачити статистику, аналітику, запас і довідник, купіть Dose Pro. Це одна покупка, без підписки.'**
+  /// **'14 днів минули. Одна покупка за ціною чашки кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.'**
   String get proTrialEndedBody;
 
   /// No description provided for @proFeatureMeds.
@@ -2139,13 +2139,13 @@ abstract class AppLocalizations {
   /// No description provided for @proBannerEndsSoon.
   ///
   /// In uk, this message translates to:
-  /// **'{n, plural, one{Пробний період закінчиться через {n} день} few{Пробний період закінчиться через {n} дні} many{Пробний період закінчиться через {n} днів} other{Пробний період закінчиться через {n} дня}}'**
+  /// **'{n, plural, one{Пробний період закінчиться через {n} день. Далі Dose назавжди за ціною чашки кави.} few{Пробний період закінчиться через {n} дні. Далі Dose назавжди за ціною чашки кави.} many{Пробний період закінчиться через {n} днів. Далі Dose назавжди за ціною чашки кави.} other{Пробний період закінчиться через {n} дня. Далі Dose назавжди за ціною чашки кави.}}'**
   String proBannerEndsSoon(int n);
 
   /// No description provided for @proBannerEnded.
   ///
   /// In uk, this message translates to:
-  /// **'Пробний період закінчився. Нагадування працюють, решта після покупки.'**
+  /// **'Dose назавжди — за ціною чашки кави. Один раз, без підписки.'**
   String get proBannerEnded;
 
   /// No description provided for @proBannerBuy.
@@ -2159,6 +2159,18 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Пробний період закінчився'**
   String get proSettingsTrialEnded;
+
+  /// No description provided for @proBannerCoffee.
+  ///
+  /// In uk, this message translates to:
+  /// **'Dose назавжди — за ціною чашки кави. {price}, один раз, без підписки.'**
+  String proBannerCoffee(String price);
+
+  /// No description provided for @proTrialEndedCoffee.
+  ///
+  /// In uk, this message translates to:
+  /// **'14 днів минули. Одна покупка за {price}, як чашка кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.'**
+  String proTrialEndedCoffee(String price);
 }
 
 class _AppLocalizationsDelegate

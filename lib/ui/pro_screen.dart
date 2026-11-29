@@ -36,7 +36,9 @@ class TrialBanner extends ConsumerWidget {
       final left = Prefs.trialDaysLeft(prefs);
       if (left <= warnDays) text = l.proBannerEndsSoon(left);
     } else if (Prefs.trialEnded(prefs)) {
-      text = l.proBannerEnded;
+      text = pro.price == null
+          ? l.proBannerEnded
+          : l.proBannerCoffee(pro.price!);
     }
     if (text == null) return const SizedBox.shrink();
     final theme = Theme.of(context);

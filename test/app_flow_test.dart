@@ -566,7 +566,7 @@ void main() {
     await settle(tester);
     expect(prefs.getBool(Prefs.proTrialEndShown), isTrue);
     expect(find.byType(TrialBanner), findsOneWidget);
-    expect(find.textContaining('Reminders still work'), findsOneWidget);
+    expect(find.textContaining('cup of coffee'), findsOneWidget);
 
     // Adding a medicine opens the purchase page.
     await tester.tap(find.text('Medications').last);

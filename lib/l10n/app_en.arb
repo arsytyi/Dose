@@ -434,7 +434,7 @@
     "description": "First-run dialog asking to allow exact alarms."
   },
   "proTitle": "Dose Pro",
-  "proTagline": "Everything free for 14 days, then one purchase. No subscription, no ads.",
+  "proTagline": "Everything free for 14 days, then one purchase for the price of a cup of coffee. No subscription, yours forever.",
   "proFeatureAnalytics": "Detailed analytics",
   "proFeatureAnalyticsHint": "Each medication and each day in depth: streaks, timing, trends.",
   "proFeatureStock": "Stock and refill reminders",
@@ -444,7 +444,7 @@
   "proFeatureSounds": "Your own reminder sound",
   "proFeatureSoundsHint": "Dose sounds or any sound on your phone.",
   "proFreeNote": "Without a purchase after the trial, only reminders for medicines you already added, marking doses and pausing schedules keep working. You can always save a backup.",
-  "proBuy": "Buy for {price}",
+  "proBuy": "Buy forever for {price}",
   "@proBuy": {
     "placeholders": {
       "price": {
@@ -452,7 +452,7 @@
       }
     }
   },
-  "proBuyNoPrice": "Buy Dose Pro",
+  "proBuyNoPrice": "Buy Dose forever",
   "proRestore": "Restore purchase",
   "proUnlockedThanks": "Dose Pro is active. Thank you!",
   "proPending": "The purchase is waiting for payment. Pro opens as soon as Google Play confirms it.",
@@ -464,13 +464,15 @@
   "proTrialLeft": "Free trial: {n, plural, one{1 day left} other{{n} days left}}",
   "proTrialUntil": "Your free trial runs until {date}. After that, without a purchase, only reminders and marking doses keep working.",
   "proTrialEndedTitle": "Your free trial has ended",
-  "proTrialEndedBody": "Reminders for your medicines keep coming and you can still mark doses. To add and change medicines and see statistics, analytics, stock and the guide, buy Dose Pro. It is one purchase, not a subscription.",
+  "proTrialEndedBody": "14 days are over. One purchase for the price of a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.",
   "proFeatureMeds": "Medicines and schedules",
   "proFeatureMedsHint": "Add new medicines, change doses and schedules.",
   "proFeatureStats": "Statistics and history",
   "proFeatureStatsHint": "Share of doses taken over 7, 30 and 90 days, a log for every month.",
-  "proBannerEndsSoon": "{n, plural, one{Your free trial ends in 1 day} other{Your free trial ends in {n} days}}",
-  "proBannerEnded": "Your free trial has ended. Reminders still work, everything else after purchase.",
+  "proBannerEndsSoon": "{n, plural, one{Your free trial ends in 1 day. Then Dose is yours forever for the price of a cup of coffee.} other{Your free trial ends in {n} days. Then Dose is yours forever for the price of a cup of coffee.}}",
+  "proBannerEnded": "Dose forever for the price of a cup of coffee. Once, no subscription.",
   "proBannerBuy": "Buy",
-  "proSettingsTrialEnded": "Free trial has ended"
+  "proSettingsTrialEnded": "Free trial has ended",
+  "proBannerCoffee": "Dose forever for the price of a cup of coffee. {price}, once, no subscription.",
+  "proTrialEndedCoffee": "14 days are over. One purchase for {price}, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working."
 }
