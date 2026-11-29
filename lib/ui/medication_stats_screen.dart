@@ -8,6 +8,8 @@ import '../domain/schedule_rule.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
 import 'analysis_widgets.dart';
+import 'expressive.dart';
+import 'medication_detail_screen.dart';
 import 'pill_icon.dart';
 import 'stats_screen.dart';
 import 'stock_widgets.dart';
@@ -95,18 +97,14 @@ class _MedicationStatsScreenState extends ConsumerState<MedicationStatsScreen> {
           _Header(medication: m, rules: rules),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: Spacing.lg),
-            child: SizedBox(
-              width: double.infinity,
-              child: SegmentedButton<int>(
-                showSelectedIcon: false,
-                segments: [
-                  for (final d in const [7, 30, 90])
-                    ButtonSegment(value: d, label: Text(l.statsPeriod(d))),
-                  ButtonSegment(value: 0, label: Text(l.periodAll)),
-                ],
-                selected: {_period},
-                onSelectionChanged: (s) => setState(() => _period = s.first),
-              ),
+            child: ButtonGroup<int>(
+              choices: [
+                for (final d in const [7, 30, 90])
+                  GroupChoice(d, l.statsPeriod(d)),
+                GroupChoice(0, l.periodAll),
+              ],
+              selected: _period,
+              onChanged: (d) => setState(() => _period = d),
             ),
           ),
           if (a.isEmpty)
@@ -123,7 +121,7 @@ class _MedicationStatsScreenState extends ConsumerState<MedicationStatsScreen> {
             _DaysCard(analysis: a),
           ],
           SectionTitle(l.stockTitle),
-          StockSection(medication: m),
+          _StockLine(medication: m),
           _CourseNeed(medication: m, rules: rules),
           if (!a.isEmpty) ...[
             const SizedBox(height: Spacing.sm),
@@ -181,63 +179,37 @@ class _Header extends StatelessWidget {
       return l.courseDayOf(p.day, p.length!, formatDate(last, locale));
     }
 
+    // Two short rows: the name, then each schedule with its course day.
     return Padding(
-      padding: const EdgeInsets.all(Spacing.lg),
-      child: Column(
+      padding: const EdgeInsets.fromLTRB(
+        Spacing.lg,
+        Spacing.sm,
+        Spacing.lg,
+        Spacing.lg,
+      ),
+      child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: [
-              PillAvatar(m, size: 52),
-              const SizedBox(width: Spacing.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(m.name, style: theme.textTheme.titleLarge),
-                    Text(
-                      [
-                        m.kind.index == 0 ? l.kindMedicine : l.kindSupplement,
-                        l.formName(m.form.name),
-                        if (m.meal.index != 0) l.mealName(m.meal.name),
-                      ].join(' · '),
-                      style: muted,
-                    ),
-                    Text(
-                      l.medStatsSince(formatDate(m.createdAt, locale)),
-                      style: muted,
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-          for (final r in rules) ...[
-            const SizedBox(height: Spacing.md),
-            Row(
+          PillAvatar(m, size: 44),
+          const SizedBox(width: Spacing.md),
+          Expanded(
+            child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(
-                  Icons.event_repeat,
-                  size: 20,
-                  color: theme.colorScheme.primary,
-                ),
-                const SizedBox(width: Spacing.sm),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        describeSchedule(r, l, locale, m.unit),
-                        style: theme.textTheme.bodyLarge,
-                      ),
-                      Text(course(r), style: muted),
-                    ],
+                Text(m.name, style: theme.textTheme.titleLarge),
+                if (rules.isEmpty)
+                  Text(
+                    l.medStatsSince(formatDate(m.createdAt, locale)),
+                    style: muted,
                   ),
-                ),
+                for (final r in rules)
+                  Text(
+                    '${course(r)} · ${describeSchedule(r, l, locale, m.unit)}',
+                    style: muted,
+                  ),
               ],
             ),
-          ],
+          ),
         ],
       ),
     );
@@ -379,43 +351,134 @@ class _DaysCard extends StatelessWidget {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final accents = Accents.of(context);
     final a = analysis;
-
-    Widget item(IconData icon, String label, int value) => Expanded(
-      child: Column(
-        children: [
-          Icon(icon, size: 20, color: scheme.primary),
-          const SizedBox(height: Spacing.xs),
-          Text(
-            '$value',
-            style: theme.textTheme.titleLarge?.copyWith(
-              fontWeight: FontWeight.w700,
-              fontFeatures: const [FontFeature.tabularFigures()],
-            ),
-          ),
-          Text(
-            label,
-            textAlign: TextAlign.center,
-            style: theme.textTheme.labelMedium?.copyWith(
-              color: scheme.onSurfaceVariant,
-            ),
-          ),
-        ],
+    final parts = [
+      (
+        Icons.check_circle,
+        l.daysFull,
+        a.fullDays,
+        accents.good,
+        accents.goodFill,
       ),
-    );
+      (
+        Icons.timelapse,
+        l.daysPartial,
+        a.partialDays,
+        accents.warn,
+        accents.warnFill,
+      ),
+      (
+        Icons.cancel_outlined,
+        l.daysNone,
+        a.emptyDays,
+        accents.bad,
+        accents.badFill,
+      ),
+    ];
+    final total = a.fullDays + a.partialDays + a.emptyDays;
 
+    // One proportional bar instead of a second row of big numbers; the
+    // legend under it keeps the exact numbers, so color is not the only cue.
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         SectionTitle(l.daysTitle),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: Spacing.lg),
-          child: Row(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              item(Icons.check_circle, l.daysFull, a.fullDays),
-              item(Icons.timelapse, l.daysPartial, a.partialDays),
-              item(Icons.cancel_outlined, l.daysNone, a.emptyDays),
+              if (total > 0)
+                ExcludeSemantics(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(6),
+                    child: SizedBox(
+                      height: 12,
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (final (i, p) in parts.indexed)
+                            if (p.$3 > 0) ...[
+                              if (i > 0 && parts.take(i).any((q) => q.$3 > 0))
+                                const SizedBox(width: 2),
+                              Expanded(
+                                flex: p.$3,
+                                child: ColoredBox(color: p.$5),
+                              ),
+                            ],
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              const SizedBox(height: Spacing.sm),
+              Wrap(
+                spacing: Spacing.lg,
+                runSpacing: Spacing.xs,
+                children: [
+                  for (final p in parts)
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(p.$1, size: 16, color: p.$4),
+                        const SizedBox(width: Spacing.xs),
+                        Text(
+                          '${p.$3}',
+                          style: theme.textTheme.titleSmall?.copyWith(
+                            fontWeight: FontWeight.w700,
+                            fontFeatures: const [FontFeature.tabularFigures()],
+                          ),
+                        ),
+                        const SizedBox(width: Spacing.xs),
+                        Text(
+                          p.$2,
+                          style: theme.textTheme.bodyMedium?.copyWith(
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ],
+                    ),
+                ],
+              ),
             ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Stock in one row; the actions live on the medication screen.
+class _StockLine extends ConsumerWidget {
+  const _StockLine({required this.medication});
+
+  final Medication medication;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    final m = medication;
+    final locale = Localizations.localeOf(context).toLanguageTag();
+    final f = ref.watch(stockForecastsProvider)[m.id];
+    final forecast = f == null
+        ? ''
+        : stockForecastText(f, l, locale, DateTime.now());
+    return TileGroup(
+      children: [
+        ListTile(
+          leading: const Icon(Icons.inventory_2_outlined),
+          title: Text(
+            m.stock == null
+                ? l.stockNotTracked
+                : l.stockLeft(formatDoseWithUnit(m.stock!, m.unit, l)),
+          ),
+          subtitle: forecast.isEmpty ? null : Text(forecast),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => MedicationDetailScreen(id: m.id),
+            ),
           ),
         ),
       ],

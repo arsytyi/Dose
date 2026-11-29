@@ -7,6 +7,8 @@ import '../domain/format.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
 import '../services/dose_actions.dart';
+import 'medication_detail_screen.dart';
+import 'stock_widgets.dart';
 import 'theme.dart';
 import 'today_screen.dart';
 
@@ -94,6 +96,7 @@ class _DoseSheet extends ConsumerWidget {
     ];
     final time = slots.first.time;
     final isFutureDay = dateIsAfterToday(time);
+    final stock = ref.watch(stockForecastsProvider);
 
     Future<void> run(Future<void> Function() action, String message) async {
       Navigator.of(context).pop();
@@ -124,46 +127,99 @@ class _DoseSheet extends ConsumerWidget {
             for (final s in slots)
               if (meds[s.medicationId] case final m?)
                 Padding(
-                  padding: const EdgeInsets.symmetric(vertical: Spacing.xs),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(m.name, style: theme.textTheme.titleMedium),
-                            Text(
-                              [
-                                formatDoseWithUnit(s.dose, m.unit, l),
-                                if (m.meal.index != 0) l.mealName(m.meal.name),
-                              ].join(' · '),
-                              style: theme.textTheme.bodyMedium?.copyWith(
-                                color: theme.colorScheme.onSurfaceVariant,
+                  padding: const EdgeInsets.only(top: Spacing.sm),
+                  // Each medication on its own soft panel, so two or more at
+                  // the same time are easy to tell apart.
+                  child: Material(
+                    color: theme.colorScheme.surfaceContainer,
+                    borderRadius: BorderRadius.circular(Radii.card + 4),
+                    clipBehavior: Clip.antiAlias,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Padding(
+                          padding: const EdgeInsets.all(Spacing.md),
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      m.name,
+                                      style: theme.textTheme.titleMedium,
+                                    ),
+                                    Text(
+                                      [
+                                        formatDoseWithUnit(s.dose, m.unit, l),
+                                        if (m.meal.index != 0)
+                                          l.mealName(m.meal.name),
+                                      ].join(' · '),
+                                      style: theme.textTheme.bodyMedium
+                                          ?.copyWith(
+                                            color: theme
+                                                .colorScheme
+                                                .onSurfaceVariant,
+                                          ),
+                                    ),
+                                    if (m.notes.isNotEmpty)
+                                      Text(
+                                        m.notes,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: theme.textTheme.bodySmall,
+                                      ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(width: Spacing.sm),
+                              // The one place that shows the status.
+                              StatusChip(slot: s, pill: true),
+                            ],
+                          ),
+                        ),
+                        if (stock[m.id] case final f? when f.isLow)
+                          InkWell(
+                            onTap: () {
+                              Navigator.of(context).pop();
+                              Navigator.of(parentContext).push(
+                                MaterialPageRoute<void>(
+                                  builder: (_) =>
+                                      MedicationDetailScreen(id: m.id),
+                                ),
+                              );
+                            },
+                            child: ConstrainedBox(
+                              constraints: const BoxConstraints(minHeight: 48),
+                              child: Padding(
+                                padding: const EdgeInsets.fromLTRB(
+                                  Spacing.md,
+                                  0,
+                                  Spacing.sm,
+                                  Spacing.sm,
+                                ),
+                                child: Row(
+                                  children: [
+                                    Flexible(
+                                      child: LowStockChip(
+                                        empty: f.isEmpty,
+                                        days: f.daysLeft,
+                                      ),
+                                    ),
+                                    const Spacer(),
+                                    Icon(
+                                      Icons.chevron_right,
+                                      semanticLabel: l.stockTitle,
+                                      color: theme.colorScheme.onSurfaceVariant,
+                                    ),
+                                  ],
+                                ),
                               ),
                             ),
-                            if (s.state == DoseState.taken &&
-                                s.actualAt != null)
-                              Text(
-                                l.takenAt(
-                                  formatTime(
-                                    s.actualAt!.hour,
-                                    s.actualAt!.minute,
-                                  ),
-                                ),
-                                style: theme.textTheme.bodyMedium,
-                              ),
-                            if (m.notes.isNotEmpty)
-                              Text(
-                                m.notes,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: theme.textTheme.bodySmall,
-                              ),
-                          ],
-                        ),
-                      ),
-                      StatusChip(slot: s),
-                    ],
+                          ),
+                      ],
+                    ),
                   ),
                 ),
             const SizedBox(height: Spacing.lg),
@@ -182,9 +238,10 @@ class _DoseSheet extends ConsumerWidget {
               const SizedBox(height: Spacing.sm),
               Row(
                 children: [
+                  // Taken (filled) > Snooze (tonal) > Skip (text).
                   Expanded(
-                    child: OutlinedButton.icon(
-                      style: OutlinedButton.styleFrom(
+                    child: FilledButton.tonalIcon(
+                      style: FilledButton.styleFrom(
                         minimumSize: const Size.fromHeight(48),
                       ),
                       icon: const Icon(Icons.snooze),
@@ -206,8 +263,8 @@ class _DoseSheet extends ConsumerWidget {
                   ),
                   const SizedBox(width: Spacing.sm),
                   Expanded(
-                    child: OutlinedButton.icon(
-                      style: OutlinedButton.styleFrom(
+                    child: TextButton.icon(
+                      style: TextButton.styleFrom(
                         minimumSize: const Size.fromHeight(48),
                       ),
                       icon: const Icon(Icons.block),

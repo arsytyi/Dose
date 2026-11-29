@@ -6,6 +6,7 @@ import '../data/database.dart';
 import '../domain/dose_plan.dart';
 import '../domain/format.dart';
 import '../domain/schedule_rule.dart';
+import '../domain/stock.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
 import 'dose_sheet.dart';
@@ -112,12 +113,18 @@ class _TodayScreenState extends ConsumerState<TodayScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          isToday
-              ? l.navToday
-              : toBeginningOfSentenceCase(
-                  DateFormat.MMMMEEEEd(locale).format(_selected),
-                ),
+        titleTextStyle: tabTitleStyle(context),
+        // Long dates shrink a little instead of being cut off.
+        title: FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: AlignmentDirectional.centerStart,
+          child: Text(
+            isToday
+                ? l.navToday
+                : toBeginningOfSentenceCase(
+                    DateFormat.MMMMEEEEd(locale).format(_selected),
+                  ),
+          ),
         ),
         actions: [
           IconButton(
@@ -294,7 +301,6 @@ class _DayView extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.only(bottom: Spacing.xl),
       children: [
-        if (isToday) const RestockBanner(),
         if (slots.isNotEmpty)
           _ProgressCard(summary: summarize(slots), future: isFuture),
         for (final part in DayPart.values)
@@ -304,6 +310,7 @@ class _DayView extends ConsumerWidget {
               slots: list,
               meds: meds,
               canAct: !isFuture,
+              showStock: isToday,
             ),
         if (isToday && asNeeded.isNotEmpty) ...[
           SectionTitle(l.asNeededSection),
@@ -360,7 +367,7 @@ class _ProgressCard extends StatelessWidget {
                 children: [
                   WavyProgressRing(
                     value: future ? 0 : summary.progress,
-                    color: Accents.of(context).good,
+                    color: Accents.of(context).goodFill,
                     trackColor: scheme.surface,
                   ),
                   if (done)
@@ -417,12 +424,16 @@ class _PartSection extends ConsumerWidget {
     required this.slots,
     required this.meds,
     required this.canAct,
+    required this.showStock,
   });
 
   final DayPart part;
   final List<DoseSlot> slots;
   final Map<int, Medication> meds;
   final bool canAct;
+
+  /// Running-low labels on the cards (today only: stock is "now").
+  final bool showStock;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -443,6 +454,9 @@ class _PartSection extends ConsumerWidget {
     final pending = slots
         .where((s) => s.isPending && s.scheduledAt != null)
         .toList();
+    final stock = showStock
+        ? ref.watch(stockForecastsProvider)
+        : const <int, StockForecast>{};
 
     final byTime = <DateTime, List<DoseSlot>>{};
     for (final s in slots) {
@@ -485,6 +499,9 @@ class _PartSection extends ConsumerWidget {
               slot: s,
               medication: meds[s.medicationId]!,
               showTime: i == 0,
+              lowStock: stock[s.medicationId]?.isLow ?? false
+                  ? stock[s.medicationId]
+                  : null,
               onTap: canAct ? () => showDoseSheet(context, ref, [s]) : null,
             ),
       ],
@@ -499,12 +516,16 @@ class DoseCard extends StatelessWidget {
     required this.slot,
     required this.medication,
     required this.showTime,
+    this.lowStock,
     this.onTap,
   });
 
   final DoseSlot slot;
   final Medication medication;
   final bool showTime;
+
+  /// Set when this medication is running low: shows a "Running low" label.
+  final StockForecast? lowStock;
   final VoidCallback? onTap;
 
   @override
@@ -536,9 +557,10 @@ class DoseCard extends StatelessWidget {
             child: Card(
               margin: EdgeInsets.zero,
               elevation: 0,
+              // Done doses step back; what is still to take stays bright.
               color: done
-                  ? scheme.surfaceContainerLow
-                  : scheme.surfaceContainerHighest,
+                  ? scheme.surfaceContainer
+                  : scheme.surfaceContainerLow,
               clipBehavior: Clip.antiAlias,
               child: InkWell(
                 onTap: onTap,
@@ -575,7 +597,19 @@ class DoseCard extends StatelessWidget {
                               ),
                             ),
                             const SizedBox(height: Spacing.xs),
-                            StatusChip(slot: slot),
+                            Wrap(
+                              spacing: Spacing.sm,
+                              runSpacing: Spacing.xs,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                StatusChip(slot: slot),
+                                if (lowStock case final f?)
+                                  LowStockChip(
+                                    empty: f.isEmpty,
+                                    days: f.daysLeft,
+                                  ),
+                              ],
+                            ),
                           ],
                         ),
                       ),
@@ -593,9 +627,12 @@ class DoseCard extends StatelessWidget {
 
 /// Icon + text so state never relies on color alone.
 class StatusChip extends StatelessWidget {
-  const StatusChip({super.key, required this.slot});
+  const StatusChip({super.key, required this.slot, this.pill = false});
 
   final DoseSlot slot;
+
+  /// On a soft tinted pill (in the dose sheet).
+  final bool pill;
 
   @override
   Widget build(BuildContext context) {
@@ -628,7 +665,7 @@ class StatusChip extends StatelessWidget {
         scheme.onSurfaceVariant,
       ),
     };
-    return Row(
+    final row = Row(
       mainAxisSize: MainAxisSize.min,
       children: [
         Icon(icon, size: 16, color: color),
@@ -640,6 +677,18 @@ class StatusChip extends StatelessWidget {
           ),
         ),
       ],
+    );
+    if (!pill) return row;
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: Spacing.sm + 2,
+        vertical: Spacing.xs + 2,
+      ),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(100),
+      ),
+      child: row,
     );
   }
 }

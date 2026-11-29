@@ -26,7 +26,10 @@ class MedicationsScreen extends ConsumerWidget {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(l.navMedications)),
+      appBar: AppBar(
+        title: Text(l.navMedications),
+        titleTextStyle: tabTitleStyle(context),
+      ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: add,
         icon: const Icon(Icons.add),
@@ -71,14 +74,17 @@ class _MedTile extends ConsumerWidget {
         ? null
         : ref.watch(stockForecastsProvider)[med.id];
     final days = stock?.daysLeft;
-    final subtitle = [
+    final kind = [
       med.kind.index == 0 ? l.kindMedicine : l.kindSupplement,
       l.formName(med.form.name),
-      if (stock != null && !stock.isEmpty && days != null)
-        l.stockDaysLeft(days)
-      else if (med.notes.trim().isNotEmpty)
-        med.notes.trim().split('\n').first,
     ].join(' · ');
+    // Stock (or the first line of notes) on its own row, so no word of it
+    // is left alone on a second line.
+    final extra = stock != null && !stock.isEmpty && days != null
+        ? l.stockDaysLeft(days)
+        : med.notes.trim().isNotEmpty
+        ? med.notes.trim().split('\n').first
+        : null;
     return Opacity(
       opacity: med.archived ? 0.6 : 1,
       child: ListTile(
@@ -87,7 +93,9 @@ class _MedTile extends ConsumerWidget {
         subtitle: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(subtitle, maxLines: 2, overflow: TextOverflow.ellipsis),
+            Text(kind),
+            if (extra != null)
+              Text(extra, maxLines: 1, overflow: TextOverflow.ellipsis),
             if (stock?.isLow ?? false) ...[
               const SizedBox(height: Spacing.xs),
               LowStockChip(empty: stock!.isEmpty),

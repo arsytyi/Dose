@@ -251,7 +251,7 @@ void main() {
     await unmount(tester);
   });
 
-  testWidgets('low stock shows on Today and "Bought more" adds a pack', (
+  testWidgets('low stock label on Today leads to "Bought more"', (
     tester,
   ) async {
     final id = (await tester.runAsync(() async {
@@ -275,9 +275,14 @@ void main() {
     }))!;
     await pumpApp(tester);
     await settle(tester);
-    expect(find.text('Час докупити'), findsOneWidget);
+    // A label on the dose card instead of a banner.
+    expect(find.text('Час докупити'), findsNothing);
+    expect(find.textContaining('Мало запасу ·'), findsOneWidget);
 
+    // The dose sheet links to the medication's stock.
     await tester.tap(find.text('Магній').first);
+    await settle(tester);
+    await tester.tap(find.textContaining('Мало запасу ·').last);
     await settle(tester);
     expect(find.text('Мало запасу'), findsOneWidget);
     await tester.tap(find.text('Докупив'));

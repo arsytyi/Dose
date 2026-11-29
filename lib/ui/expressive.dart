@@ -12,19 +12,26 @@ import 'theme.dart';
 /// group has large outer corners, inner corners are small (as in the
 /// Android 16 settings).
 class TileGroup extends StatelessWidget {
-  const TileGroup({super.key, required this.children});
+  const TileGroup({
+    super.key,
+    required this.children,
+    this.padding = const EdgeInsets.symmetric(horizontal: Spacing.lg),
+  });
 
   final List<Widget> children;
+
+  /// Space around the group; the screen gutter by default.
+  final EdgeInsetsGeometry padding;
 
   static const _outer = Radius.circular(20);
   static const _inner = Radius.circular(4);
 
   @override
   Widget build(BuildContext context) {
-    final color = Theme.of(context).colorScheme.surfaceContainer;
+    final color = Theme.of(context).colorScheme.surfaceContainerLow;
     final n = children.length;
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: Spacing.lg),
+      padding: padding,
       child: Column(
         children: [
           for (final (i, child) in children.indexed)

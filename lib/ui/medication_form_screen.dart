@@ -9,6 +9,7 @@ import '../domain/look.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
 import 'guide_widgets.dart';
+import 'expressive.dart';
 import 'medication_detail_screen.dart';
 import 'pill_icon.dart';
 import 'theme.dart';
@@ -257,19 +258,13 @@ class _MedicationFormScreenState extends ConsumerState<MedicationFormScreen> {
               ),
             ),
             const SizedBox(height: Spacing.lg),
-            SegmentedButton<MedKind>(
-              segments: [
-                ButtonSegment(
-                  value: MedKind.medicine,
-                  label: Text(l.kindMedicine),
-                ),
-                ButtonSegment(
-                  value: MedKind.supplement,
-                  label: Text(l.kindSupplement),
-                ),
+            ButtonGroup<MedKind>(
+              choices: [
+                GroupChoice(MedKind.medicine, l.kindMedicine),
+                GroupChoice(MedKind.supplement, l.kindSupplement),
               ],
-              selected: {_kind},
-              onSelectionChanged: (s) => setState(() => _kind = s.first),
+              selected: _kind,
+              onChanged: (k) => setState(() => _kind = k),
             ),
             const SizedBox(height: Spacing.lg),
             DropdownButtonFormField<MedForm>(

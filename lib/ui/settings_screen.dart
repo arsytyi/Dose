@@ -18,6 +18,66 @@ import 'widgets.dart';
 import '../services/pro.dart';
 import 'pro_screen.dart';
 
+/// Language names in their own language; [code] null means the system one.
+String _languageName(String? code, AppLocalizations l) => switch (code) {
+  'en' => 'English',
+  'uk' => 'Українська',
+  'ru' => 'Русский',
+  'es' => 'Español',
+  _ => l.langSystem,
+};
+
+class _LanguageSheet extends ConsumerWidget {
+  const _LanguageSheet();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    final locale = ref.watch(localeProvider);
+    return SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: Spacing.lg),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                Spacing.xl,
+                0,
+                Spacing.xl,
+                Spacing.sm,
+              ),
+              child: Text(
+                l.settingsLanguage,
+                style: Theme.of(context).textTheme.titleLarge,
+              ),
+            ),
+            RadioGroup<String>(
+              groupValue: locale?.languageCode ?? '',
+              onChanged: (code) {
+                ref
+                    .read(localeProvider.notifier)
+                    .set(code == null || code.isEmpty ? null : Locale(code));
+                Navigator.of(context).pop();
+              },
+              child: Column(
+                children: [
+                  for (final code in const ['', 'en', 'uk', 'ru', 'es'])
+                    RadioListTile(
+                      value: code,
+                      title: Text(_languageName(code.isEmpty ? null : code, l)),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
 
@@ -133,24 +193,27 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final service = ref.read(notificationServiceProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text(l.navSettings)),
+      appBar: AppBar(
+        title: Text(l.navSettings),
+        titleTextStyle: tabTitleStyle(context),
+      ),
       body: ListView(
         children: [
           SectionTitle(l.settingsLanguage),
-          RadioGroup<String>(
-            groupValue: locale?.languageCode ?? '',
-            onChanged: (code) => ref
-                .read(localeProvider.notifier)
-                .set(code == null || code.isEmpty ? null : Locale(code)),
-            child: TileGroup(
-              children: [
-                RadioListTile(value: '', title: Text(l.langSystem)),
-                const RadioListTile(value: 'en', title: Text('English')),
-                const RadioListTile(value: 'uk', title: Text('Українська')),
-                const RadioListTile(value: 'ru', title: Text('Русский')),
-                const RadioListTile(value: 'es', title: Text('Español')),
-              ],
-            ),
+          // One row with the current language; the list opens in a sheet.
+          TileGroup(
+            children: [
+              ListTile(
+                leading: const TonalIcon(Icons.language),
+                title: Text(_languageName(locale?.languageCode, l)),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => showModalBottomSheet<void>(
+                  context: context,
+                  showDragHandle: true,
+                  builder: (_) => const _LanguageSheet(),
+                ),
+              ),
+            ],
           ),
           SectionTitle(l.settingsAppearance),
           Padding(
@@ -184,16 +247,14 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           TileGroup(
             children: [
               ListTile(
-                leading: const TonalIcon(Icons.music_note_outlined, index: 0),
+                leading: const TonalIcon(Icons.music_note_outlined),
                 title: Text(l.settingsSound),
                 subtitle: Text(
                   soundName(reminders.sound, reminders.soundTitle, l),
                 ),
-                trailing: Icon(
-                  isPro
-                      ? Icons.chevron_right
-                      : Icons.workspace_premium_outlined,
-                ),
+                trailing: isPro
+                    ? const Icon(Icons.chevron_right)
+                    : const ProBadge(),
                 onTap: isPro
                     ? () => showModalBottomSheet<void>(
                         context: context,
@@ -204,10 +265,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     : () => showPro(context),
               ),
               ListTile(
-                leading: const TonalIcon(
-                  Icons.notifications_active_outlined,
-                  index: 1,
-                ),
+                leading: const TonalIcon(Icons.notifications_active_outlined),
                 title: Text(l.grantNotifications),
                 onTap: () async {
                   await service.requestPermissions();
@@ -216,7 +274,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
               ),
               if (_exact == false)
                 ListTile(
-                  leading: const TonalIcon(Icons.alarm_on_outlined, index: 2),
+                  leading: const TonalIcon(Icons.alarm_on_outlined),
                   title: Text(l.grantExactAlarms),
                   subtitle: Text(l.grantExactAlarmsHint),
                   onTap: () async {
@@ -226,7 +284,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   },
                 ),
               ListTile(
-                leading: const TonalIcon(Icons.snooze, index: 3),
+                leading: const TonalIcon(Icons.snooze),
                 title: Text(l.snoozeDuration),
                 subtitle: Padding(
                   padding: const EdgeInsets.only(top: Spacing.sm),
@@ -243,7 +301,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 ),
               ),
               SwitchListTile(
-                secondary: const TonalIcon(Icons.repeat, index: 4),
+                secondary: const TonalIcon(Icons.repeat),
                 title: Text(l.repeatReminders),
                 subtitle: Text(l.repeatRemindersHint),
                 value: reminders.repeat,
@@ -251,7 +309,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     ref.read(reminderSettingsProvider.notifier).setRepeat(v),
               ),
               ListTile(
-                leading: const TonalIcon(Icons.send_outlined, index: 5),
+                leading: const TonalIcon(Icons.send_outlined),
                 title: Text(l.testNotification),
                 subtitle: _pending == null
                     ? null
@@ -264,16 +322,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           TileGroup(
             children: [
               ListTile(
-                leading: const TonalIcon(Icons.save_alt, index: 6),
+                leading: const TonalIcon(Icons.save_alt),
                 title: Text(l.backupExport),
                 subtitle: Text(l.backupExportHint),
                 onTap: _export,
               ),
               ListTile(
-                leading: const TonalIcon(
-                  Icons.settings_backup_restore,
-                  index: 7,
-                ),
+                leading: const TonalIcon(Icons.settings_backup_restore),
                 title: Text(l.backupImport),
                 subtitle: Text(l.backupImportHint),
                 onTap: _import,
@@ -284,7 +339,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           TileGroup(
             children: [
               ListTile(
-                leading: const TonalIcon(Icons.menu_book_outlined, index: 8),
+                leading: const TonalIcon(Icons.menu_book_outlined),
                 title: Text(l.guideAll),
                 subtitle: Text(l.guideAllSubtitle),
                 onTap: () => Navigator.of(context).push(
@@ -300,10 +355,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             children: [
               if (Store.sellsPro)
                 ListTile(
-                  leading: const TonalIcon(
-                    Icons.workspace_premium_outlined,
-                    index: 9,
-                  ),
+                  leading: const TonalIcon(Icons.workspace_premium_outlined),
                   title: Text(l.proTitle),
                   subtitle: Text(
                     isPro ? l.proSettingsActive : l.proSettingsInactive,
@@ -313,16 +365,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 ),
               if (Store.selfUpdates) ...[
                 ListTile(
-                  leading: const TonalIcon(
-                    Icons.system_update_outlined,
-                    index: 10,
-                  ),
+                  leading: const TonalIcon(Icons.system_update_outlined),
                   title: Text(l.updateCheck),
                   subtitle: Text(l.updateCurrent(appVersion)),
                   onTap: _checkUpdate,
                 ),
                 SwitchListTile(
-                  secondary: const TonalIcon(Icons.autorenew, index: 11),
+                  secondary: const TonalIcon(Icons.autorenew),
                   title: Text(l.updateAuto),
                   subtitle: Text(l.updateAutoHint),
                   value: _autoUpdate,
@@ -335,7 +384,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 ),
               ],
               ListTile(
-                leading: const TonalIcon(Icons.info_outline, index: 12),
+                leading: const TonalIcon(Icons.info_outline),
                 title: const Text('Dose $appVersion'),
                 subtitle: Text(l.disclaimer),
               ),
@@ -424,10 +473,7 @@ class _SoundSheet extends ConsumerWidget {
                 ),
               const Divider(),
               ListTile(
-                leading: const TonalIcon(
-                  Icons.library_music_outlined,
-                  index: 13,
-                ),
+                leading: const TonalIcon(Icons.library_music_outlined),
                 title: Text(l.soundPickPhone),
                 subtitle: Text(l.soundPickPhoneHint),
                 onTap: () async {

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
 import '../services/pro.dart';
+import 'expressive.dart';
 import 'theme.dart';
 
 Future<void> showPro(BuildContext context) =>
@@ -37,58 +38,88 @@ class _ProScreenState extends ConsumerState<ProScreen> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(
           Spacing.lg,
-          Spacing.xl,
+          Spacing.sm,
           Spacing.lg,
           Spacing.xxl,
         ),
         children: [
-          Icon(
-            Icons.workspace_premium_outlined,
-            size: 56,
-            color: scheme.primary,
-          ),
-          const SizedBox(height: Spacing.md),
-          Text(
-            l.proTitle,
-            textAlign: TextAlign.center,
-            style: theme.textTheme.headlineSmall,
-          ),
-          const SizedBox(height: Spacing.sm),
-          Text(
-            l.proTagline,
-            textAlign: TextAlign.center,
-            style: theme.textTheme.bodyLarge?.copyWith(
-              color: scheme.onSurfaceVariant,
+          // Soft hero block with the promise.
+          Container(
+            padding: const EdgeInsets.all(Spacing.xl),
+            decoration: BoxDecoration(
+              color: scheme.secondaryContainer,
+              borderRadius: BorderRadius.circular(28),
+            ),
+            child: Column(
+              children: [
+                Icon(
+                  Icons.workspace_premium_outlined,
+                  size: 48,
+                  color: scheme.onSecondaryContainer,
+                ),
+                const SizedBox(height: Spacing.md),
+                Text(
+                  l.proTitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.headlineSmall?.copyWith(
+                    color: scheme.onSecondaryContainer,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(height: Spacing.sm),
+                Text(
+                  l.proTagline,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: scheme.onSecondaryContainer,
+                  ),
+                ),
+              ],
             ),
           ),
-          const SizedBox(height: Spacing.xl),
-          _Feature(
-            icon: Icons.insights_outlined,
-            title: l.proFeatureAnalytics,
-            subtitle: l.proFeatureAnalyticsHint,
-          ),
-          _Feature(
-            icon: Icons.inventory_2_outlined,
-            title: l.proFeatureStock,
-            subtitle: l.proFeatureStockHint,
-          ),
-          _Feature(
-            icon: Icons.menu_book_outlined,
-            title: l.proFeatureGuide,
-            subtitle: l.proFeatureGuideHint,
-          ),
-          _Feature(
-            icon: Icons.music_note_outlined,
-            title: l.proFeatureSounds,
-            subtitle: l.proFeatureSoundsHint,
+          const SizedBox(height: Spacing.lg),
+          TileGroup(
+            padding: EdgeInsets.zero,
+            children: [
+              _Feature(
+                icon: Icons.insights_outlined,
+                title: l.proFeatureAnalytics,
+                subtitle: l.proFeatureAnalyticsHint,
+              ),
+              _Feature(
+                icon: Icons.inventory_2_outlined,
+                title: l.proFeatureStock,
+                subtitle: l.proFeatureStockHint,
+              ),
+              _Feature(
+                icon: Icons.menu_book_outlined,
+                title: l.proFeatureGuide,
+                subtitle: l.proFeatureGuideHint,
+              ),
+              _Feature(
+                icon: Icons.music_note_outlined,
+                title: l.proFeatureSounds,
+                subtitle: l.proFeatureSoundsHint,
+              ),
+            ],
           ),
           const SizedBox(height: Spacing.lg),
-          Card(
-            margin: EdgeInsets.zero,
-            color: scheme.surfaceContainerHigh,
-            child: Padding(
-              padding: const EdgeInsets.all(Spacing.lg),
-              child: Text(l.proFreeNote, style: theme.textTheme.bodyMedium),
+          // What stays free: an outlined note, lighter than a filled card.
+          Container(
+            padding: const EdgeInsets.all(Spacing.lg),
+            decoration: BoxDecoration(
+              border: Border.all(color: scheme.outlineVariant),
+              borderRadius: BorderRadius.circular(Radii.large),
+            ),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.favorite_border, color: scheme.primary),
+                const SizedBox(width: Spacing.md),
+                Expanded(
+                  child: Text(l.proFreeNote, style: theme.textTheme.bodyMedium),
+                ),
+              ],
             ),
           ),
           const SizedBox(height: Spacing.xl),
@@ -170,8 +201,7 @@ class _Feature extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ListTile(
-    contentPadding: EdgeInsets.zero,
-    leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
+    leading: TonalIcon(icon),
     title: Text(title),
     subtitle: Text(subtitle),
   );
@@ -239,8 +269,51 @@ class ProLockedTile extends StatelessWidget {
       leading: Icon(icon),
       title: Text(title),
       subtitle: Text(l.proLocked),
-      trailing: const Icon(Icons.workspace_premium_outlined),
+      trailing: const ProBadge(),
       onTap: () => showPro(context),
+    );
+  }
+}
+
+/// A small calm "Pro" label with a lock, for features that need Pro.
+class ProBadge extends StatelessWidget {
+  const ProBadge({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Semantics(
+      label: AppLocalizations.of(context).proTitle,
+      excludeSemantics: true,
+      child: Container(
+        padding: const EdgeInsets.symmetric(
+          horizontal: Spacing.sm,
+          vertical: 2,
+        ),
+        decoration: BoxDecoration(
+          color: scheme.secondaryContainer,
+          borderRadius: BorderRadius.circular(100),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(
+              Icons.lock_outline,
+              size: 14,
+              color: scheme.onSecondaryContainer,
+            ),
+            const SizedBox(width: 4),
+            Text(
+              'Pro',
+              style: theme.textTheme.labelMedium?.copyWith(
+                color: scheme.onSecondaryContainer,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

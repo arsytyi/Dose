@@ -36,6 +36,9 @@ class StatsScreen extends ConsumerStatefulWidget {
 class _StatsScreenState extends ConsumerState<StatsScreen> {
   int _period = 7;
 
+  /// The list is scrolled under the pinned period buttons.
+  bool _scrolled = false;
+
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
@@ -67,27 +70,31 @@ class _StatsScreenState extends ConsumerState<StatsScreen> {
                   onOpenDay: (day) => openDayAnalysis(context, day),
                 ),
                 SectionTitle(l.statsByMedication),
-                for (final e
-                    in stats.byMedication.entries.toList()..sort(
-                      (a, b) => (meds[a.key]?.name ?? '').compareTo(
-                        meds[b.key]?.name ?? '',
-                      ),
-                    ))
-                  if (meds[e.key] case final m?)
-                    PercentRow(
-                      barColor: Color(m.color),
-                      leading: PillAvatar(m),
-                      label: m.name,
-                      counts: e.value,
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => MedicationStatsScreen(
-                            medication: m,
-                            initialPeriod: _period,
+                TileGroup(
+                  children: [
+                    for (final e
+                        in stats.byMedication.entries.toList()..sort(
+                          (a, b) => (meds[a.key]?.name ?? '').compareTo(
+                            meds[b.key]?.name ?? '',
+                          ),
+                        ))
+                      if (meds[e.key] case final m?)
+                        PercentRow(
+                          barColor: Color(m.color),
+                          leading: PillAvatar(m),
+                          label: m.name,
+                          counts: e.value,
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => MedicationStatsScreen(
+                                medication: m,
+                                initialPeriod: _period,
+                              ),
+                            ),
                           ),
                         ),
-                      ),
-                    ),
+                  ],
+                ),
               ],
             );
     }
@@ -95,6 +102,7 @@ class _StatsScreenState extends ConsumerState<StatsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l.navStats),
+        titleTextStyle: tabTitleStyle(context),
         actions: [
           IconButton(
             tooltip: l.historyTitle,
@@ -107,12 +115,14 @@ class _StatsScreenState extends ConsumerState<StatsScreen> {
       ),
       body: Column(
         children: [
+          // Pinned period buttons on the plain background; a thin line
+          // shows once the list scrolls under them.
           Padding(
             padding: const EdgeInsets.fromLTRB(
               Spacing.lg,
               Spacing.sm,
               Spacing.lg,
-              0,
+              Spacing.sm,
             ),
             child: ButtonGroup<int>(
               choices: [
@@ -123,7 +133,19 @@ class _StatsScreenState extends ConsumerState<StatsScreen> {
               onChanged: (d) => setState(() => _period = d),
             ),
           ),
-          Expanded(child: body),
+          Divider(height: 1, color: _scrolled ? null : Colors.transparent),
+          Expanded(
+            child: NotificationListener<ScrollUpdateNotification>(
+              onNotification: (n) {
+                final scrolled = n.metrics.pixels > 0;
+                if (n.depth == 0 && scrolled != _scrolled) {
+                  setState(() => _scrolled = scrolled);
+                }
+                return false;
+              },
+              child: body,
+            ),
+          ),
         ],
       ),
     );
@@ -388,7 +410,7 @@ class _Bar extends StatelessWidget {
         color:
             (inProgress
                     ? scheme.primary
-                    : Accents.of(context).forAdherence(fraction!))
+                    : Accents.of(context).fillForAdherence(fraction!))
                 .withValues(alpha: selected ? 1 : 0.6),
         borderRadius: const BorderRadius.vertical(top: Radius.circular(4)),
       ),
