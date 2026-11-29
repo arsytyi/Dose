@@ -807,7 +807,7 @@
   "exactAlarmPromptBody": "Без дозволу на точні будильники Android може затримувати нагадування на кілька хвилин. На наступному екрані увімкніть «Дозволити встановлювати будильники й нагадування».",
   "exactAlarmPromptAllow": "Дозволити",
   "proTitle": "Dose Pro",
-  "proTagline": "Один платіж. Без підписки й реклами.",
+  "proTagline": "14 днів усе безкоштовно, далі одна покупка за ціною чашки кави. Без підписки, назавжди.",
   "proFeatureAnalytics": "Детальна аналітика",
   "proFeatureAnalyticsHint": "Кожен препарат і кожен день окремо: серії, точність, тенденції.",
   "proFeatureStock": "Запас і нагадування купити",
@@ -816,18 +816,67 @@
   "proFeatureGuideHint": "Як приймати кожну добавку, з джерелами й готовими продуктами.",
   "proFeatureSounds": "Свій звук нагадувань",
   "proFeatureSoundsHint": "Звуки Dose або будь-який звук з телефона.",
-  "proFreeNote": "Безкоштовно назавжди: нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії.",
-  "proBuy": "Купити за {price}",
-  "proBuyNoPrice": "Купити Dose Pro",
+  "proFreeNote": "Без покупки після пробного періоду працюють лише нагадування про вже додані препарати, відмітка прийомів і пауза розкладу. Резервну копію можна зберегти завжди.",
+  "proBuy": "Купити назавжди за {price}",
+  "proBuyNoPrice": "Купити Dose назавжди",
   "proRestore": "Відновити покупку",
   "proUnlockedThanks": "Dose Pro активовано. Дякуємо!",
   "proPending": "Покупка чекає оплати. Pro відкриється, щойно Google Play її підтвердить.",
   "proError": "Не вдалося зв'язатися з Google Play. Перевірте, що ви увійшли в Play, і спробуйте ще раз.",
-  "proLocked": "Доступно в Dose Pro",
+  "proLocked": "Доступно після покупки Dose Pro",
   "proLearnMore": "Про Dose Pro",
   "proSettingsActive": "Активовано. Дякуємо!",
   "proSettingsInactive": "Аналітика, запас, довідник і звуки",
   "@proBuy": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "proTrialLeft": "Пробний період: {n, plural, one{ще {n} день} few{ще {n} дні} many{ще {n} днів} other{ще {n} дня}}",
+  "proTrialUntil": "Пробний період діє до {date}. Після нього без покупки працюватимуть лише нагадування і відмітка прийомів.",
+  "proTrialEndedTitle": "Пробний період закінчився",
+  "proTrialEndedBody": "14 днів минули. Одна покупка за ціною чашки кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.",
+  "@proTrialLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@proTrialUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "proFeatureMeds": "Препарати і розклади",
+  "proFeatureMedsHint": "Додавати нові препарати, змінювати дози й розклади.",
+  "proFeatureStats": "Статистика та історія",
+  "proFeatureStatsHint": "Відсоток прийомів за 7, 30 і 90 днів, журнал за кожен місяць.",
+  "proBannerEndsSoon": "{n, plural, one{Пробний період закінчиться через {n} день. Далі Dose назавжди за ціною чашки кави.} few{Пробний період закінчиться через {n} дні. Далі Dose назавжди за ціною чашки кави.} many{Пробний період закінчиться через {n} днів. Далі Dose назавжди за ціною чашки кави.} other{Пробний період закінчиться через {n} дня. Далі Dose назавжди за ціною чашки кави.}}",
+  "proBannerEnded": "Dose назавжди — за ціною чашки кави. Один раз, без підписки.",
+  "proBannerBuy": "Купити",
+  "proSettingsTrialEnded": "Пробний період закінчився",
+  "@proBannerEndsSoon": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "proBannerCoffee": "Dose назавжди — за ціною чашки кави. {price}, один раз, без підписки.",
+  "proTrialEndedCoffee": "14 днів минули. Одна покупка за {price}, як чашка кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.",
+  "@proBannerCoffee": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "@proTrialEndedCoffee": {
     "placeholders": {
       "price": {
         "type": "String"

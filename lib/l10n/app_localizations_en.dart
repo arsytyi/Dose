@@ -1219,7 +1219,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get proTitle => 'Dose Pro';
 
   @override
-  String get proTagline => 'One payment. No subscription, no ads.';
+  String get proTagline =>
+      'Everything free for 14 days, then one purchase for the price of a cup of coffee. No subscription, yours forever.';
 
   @override
   String get proFeatureAnalytics => 'Detailed analytics';
@@ -1250,15 +1251,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proFreeNote =>
-      'Free forever: reminders, the dose log, statistics, compatibility warnings and backups.';
+      'Without a purchase after the trial, only reminders for medicines you already added, marking doses and pausing schedules keep working. You can always save a backup.';
 
   @override
   String proBuy(String price) {
-    return 'Buy for $price';
+    return 'Buy forever for $price';
   }
 
   @override
-  String get proBuyNoPrice => 'Buy Dose Pro';
+  String get proBuyNoPrice => 'Buy Dose forever';
 
   @override
   String get proRestore => 'Restore purchase';
@@ -1275,7 +1276,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Couldn\'t reach Google Play. Check that you\'re signed in to Play and try again.';
 
   @override
-  String get proLocked => 'Available in Dose Pro';
+  String get proLocked => 'Available after buying Dose Pro';
 
   @override
   String get proLearnMore => 'About Dose Pro';
@@ -1285,4 +1286,73 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proSettingsInactive => 'Analytics, stock, guide and sounds';
+
+  @override
+  String proTrialLeft(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days left',
+      one: '1 day left',
+    );
+    return 'Free trial: $_temp0';
+  }
+
+  @override
+  String proTrialUntil(String date) {
+    return 'Your free trial runs until $date. After that, without a purchase, only reminders and marking doses keep working.';
+  }
+
+  @override
+  String get proTrialEndedTitle => 'Your free trial has ended';
+
+  @override
+  String get proTrialEndedBody =>
+      '14 days are over. One purchase for the price of a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.';
+
+  @override
+  String get proFeatureMeds => 'Medicines and schedules';
+
+  @override
+  String get proFeatureMedsHint =>
+      'Add new medicines, change doses and schedules.';
+
+  @override
+  String get proFeatureStats => 'Statistics and history';
+
+  @override
+  String get proFeatureStatsHint =>
+      'Share of doses taken over 7, 30 and 90 days, a log for every month.';
+
+  @override
+  String proBannerEndsSoon(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other:
+          'Your free trial ends in $n days. Then Dose is yours forever for the price of a cup of coffee.',
+      one: 'Your free trial ends in 1 day. Then Dose is yours forever for the price of a cup of coffee.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get proBannerEnded =>
+      'Dose forever for the price of a cup of coffee. Once, no subscription.';
+
+  @override
+  String get proBannerBuy => 'Buy';
+
+  @override
+  String get proSettingsTrialEnded => 'Free trial has ended';
+
+  @override
+  String proBannerCoffee(String price) {
+    return 'Dose forever for the price of a cup of coffee. $price, once, no subscription.';
+  }
+
+  @override
+  String proTrialEndedCoffee(String price) {
+    return '14 days are over. One purchase for $price, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.';
+  }
 }

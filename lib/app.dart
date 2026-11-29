@@ -9,6 +9,7 @@ import 'services/notification_service.dart';
 import 'services/settings.dart';
 import 'services/store.dart';
 import 'ui/medications_screen.dart';
+import 'ui/pro_screen.dart';
 import 'ui/settings_screen.dart';
 import 'ui/stats_screen.dart';
 import 'ui/theme.dart';
@@ -70,6 +71,7 @@ class _HomeShellState extends ConsumerState<HomeShell>
       await service.requestPermissions();
       ref.read(reminderSyncProvider);
       if (mounted) await _askForExactAlarmsOnce();
+      if (mounted) await _noticeTrialEndOnce();
       if (mounted && Store.selfUpdates) {
         await autoCheckForUpdate(context, ref.read(sharedPreferencesProvider));
       }
@@ -111,6 +113,44 @@ class _HomeShellState extends ConsumerState<HomeShell>
     }
   }
 
+  /// Says once that the free Pro trial is over and what stays free.
+  Future<void> _noticeTrialEndOnce() async {
+    final prefs = ref.read(sharedPreferencesProvider);
+    if (!Prefs.trialEnded(prefs)) return;
+    if (prefs.getBool(Prefs.proTrialEndShown) ?? false) return;
+    await prefs.setBool(Prefs.proTrialEndShown, true);
+    if (!mounted) return;
+    final l = AppLocalizations.of(context);
+    final more = await showDialog<bool>(
+      context: context,
+      builder: (dialog) => AlertDialog(
+        icon: const Icon(Icons.workspace_premium_outlined),
+        title: Text(l.proTrialEndedTitle),
+        content: Consumer(
+          builder: (context, ref, _) {
+            final price = ref.watch(proProvider).price;
+            return Text(
+              price == null
+                  ? l.proTrialEndedBody
+                  : l.proTrialEndedCoffee(price),
+            );
+          },
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialog).pop(false),
+            child: Text(l.later),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(dialog).pop(true),
+            child: Text(l.proLearnMore),
+          ),
+        ],
+      ),
+    );
+    if ((more ?? false) && mounted) await showPro(context);
+  }
+
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
@@ -120,7 +160,9 @@ class _HomeShellState extends ConsumerState<HomeShell>
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
+      ref.read(proProvider.notifier).refresh();
       ref.read(reminderSyncProvider).resync();
+      unawaited(_noticeTrialEndOnce());
     }
   }
 

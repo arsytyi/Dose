@@ -11,6 +11,8 @@ import 'analysis_widgets.dart';
 import 'history_screen.dart';
 import 'medication_stats_screen.dart';
 import 'pill_icon.dart';
+import 'pro_screen.dart';
+import '../services/pro.dart';
 import 'expressive.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -42,6 +44,15 @@ class _StatsScreenState extends ConsumerState<StatsScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
+    if (!ref.watch(isProProvider)) {
+      return Scaffold(
+        appBar: AppBar(
+          title: Text(l.navStats),
+          titleTextStyle: tabTitleStyle(context),
+        ),
+        body: ProLockedBody(feature: l.proFeatureStats),
+      );
+    }
     final plan = ref.watch(activePlanProvider);
     final log = ref.watch(yearLogProvider);
     final meds = ref.watch(allMedicationsProvider).value ?? const {};

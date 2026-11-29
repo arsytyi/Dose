@@ -7,10 +7,12 @@ import 'app.dart';
 import 'domain/notification_payload.dart';
 import 'providers.dart';
 import 'services/dose_actions.dart';
+import 'services/settings.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
+  await Prefs.startTrialOnce(prefs, DateTime.now());
   final container = ProviderContainer(
     overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
   );

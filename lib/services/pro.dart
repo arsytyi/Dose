@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../providers.dart';
 import 'settings.dart';
@@ -17,12 +18,23 @@ enum ProStatus { idle, buying, pending, error }
 class ProState {
   const ProState({
     required this.unlocked,
+    this.purchased = false,
+    this.trialEnd,
     this.price,
     this.status = ProStatus.idle,
     this.error,
   });
 
+  /// Whether Pro features are open: bought, or during the free trial.
   final bool unlocked;
+
+  /// Whether Google Play confirmed the purchase.
+  final bool purchased;
+
+  /// End of the free trial while it runs, otherwise null.
+  final DateTime? trialEnd;
+
+  bool get inTrial => unlocked && !purchased && trialEnd != null;
 
   /// Localized price from Google Play, once known.
   final String? price;
@@ -31,11 +43,15 @@ class ProState {
 
   ProState copyWith({
     bool? unlocked,
+    bool? purchased,
+    DateTime? Function()? trialEnd,
     String? price,
     ProStatus? status,
     String? error,
   }) => ProState(
     unlocked: unlocked ?? this.unlocked,
+    purchased: purchased ?? this.purchased,
+    trialEnd: trialEnd == null ? this.trialEnd : trialEnd(),
     price: price ?? this.price,
     status: status ?? this.status,
     error: error,
@@ -47,11 +63,53 @@ class ProState {
 class ProController extends Notifier<ProState> {
   StreamSubscription<List<PurchaseDetails>>? _sub;
   ProductDetails? _product;
+  Timer? _trialTimer;
 
   @override
   ProState build() {
-    ref.onDispose(() => _sub?.cancel());
-    return ProState(unlocked: Prefs.pro(ref.read(sharedPreferencesProvider)));
+    ref.onDispose(() {
+      _sub?.cancel();
+      _trialTimer?.cancel();
+    });
+    final prefs = ref.read(sharedPreferencesProvider);
+    _watchTrialEnd(prefs);
+    return _fromPrefs(prefs, const ProState(unlocked: false));
+  }
+
+  ProState _fromPrefs(SharedPreferences prefs, ProState base) {
+    final now = DateTime.now();
+    final until = Prefs.proUntil(prefs, now: now);
+    return base.copyWith(
+      unlocked: Prefs.pro(prefs, now: now),
+      purchased: Prefs.purchased(prefs),
+      trialEnd: () => until,
+    );
+  }
+
+  /// Closes Pro the moment the trial ends while the app is open.
+  void _watchTrialEnd(SharedPreferences prefs) {
+    _trialTimer?.cancel();
+    final until = Prefs.proUntil(prefs);
+    if (until == null) return;
+    _trialTimer = Timer(
+      until.difference(DateTime.now()) + const Duration(seconds: 1),
+      refresh,
+    );
+  }
+
+  /// Re-reads Pro from the phone, e.g. on return to the app after the trial
+  /// ended. Reminders follow when Pro opens or closes.
+  Future<void> refresh() async {
+    final prefs = ref.read(sharedPreferencesProvider);
+    final next = _fromPrefs(prefs, state);
+    final changed =
+        next.unlocked != state.unlocked || next.trialEnd != state.trialEnd;
+    state = next;
+    _watchTrialEnd(prefs);
+    if (changed) {
+      ref.invalidate(reminderSettingsProvider);
+      await ref.read(reminderSyncProvider).resync();
+    }
   }
 
   /// Connects to Google Play: listens for purchases, loads the price, and
@@ -138,17 +196,14 @@ class ProController extends Notifier<ProState> {
   static bool _isOwned(PurchaseStatus s) =>
       s == PurchaseStatus.purchased || s == PurchaseStatus.restored;
 
-  Future<void> _setUnlocked(bool unlocked) async {
+  Future<void> _setUnlocked(bool purchased) async {
     final prefs = ref.read(sharedPreferencesProvider);
-    if ((prefs.getBool(Prefs.proUnlocked) ?? false) == unlocked &&
-        state.unlocked == unlocked) {
+    if (Prefs.purchased(prefs) == purchased && state.purchased == purchased) {
       return;
     }
-    await prefs.setBool(Prefs.proUnlocked, unlocked);
-    state = state.copyWith(unlocked: Prefs.pro(prefs));
+    await prefs.setBool(Prefs.proUnlocked, purchased);
     // Restock reminders and the chosen sound depend on Pro.
-    ref.invalidate(reminderSettingsProvider);
-    await ref.read(reminderSyncProvider).resync();
+    await refresh();
   }
 
   void _fail(String? message) =>

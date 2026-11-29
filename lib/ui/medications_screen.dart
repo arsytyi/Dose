@@ -1,6 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'pro_screen.dart';
+
 import '../data/database.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
@@ -21,8 +23,12 @@ class MedicationsScreen extends ConsumerWidget {
     final meds = ref.watch(medicationsProvider);
     final archived = ref.watch(archivedMedicationsProvider).value ?? const [];
 
-    void add() => Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => const MedicationFormScreen()),
+    void add() => withPro(
+      context,
+      ref,
+      () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const MedicationFormScreen()),
+      ),
     );
 
     return Scaffold(

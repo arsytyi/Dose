@@ -400,7 +400,9 @@ class ReminderSync {
     final scheduled = await service.replaceAll(
       notifications,
       localizationsFor(prefs),
-      stock: Prefs.pro(prefs) ? _stockReminders(plan, now) : const {},
+      stock: Prefs.pro(prefs, now: now)
+          ? _stockReminders(plan, now, until: Prefs.proUntil(prefs, now: now))
+          : const {},
       previous: _decode(prefs.getString(Prefs.scheduledReminders)),
     );
     await prefs.setString(
@@ -425,10 +427,12 @@ class ReminderSync {
   void dispose() => _debounce?.cancel();
 
   /// Daily restock reminders: time -> (name, days left) for low medications.
+  /// [until] cuts them off where the free Pro trial ends.
   static Map<DateTime, List<String>> _stockReminders(
     List<PlannedSchedule> plan,
-    DateTime now,
-  ) {
+    DateTime now, {
+    DateTime? until,
+  }) {
     final meds = {
       for (final p in plan)
         if (p.medication.stock != null) p.medication.id: p.medication,
@@ -447,7 +451,8 @@ class ReminderSync {
     ];
     return {
       for (final e in planLowStockReminders(items: items, now: now).entries)
-        e.key: [for (final id in e.value) meds[id]!.name],
+        if (until == null || e.key.isBefore(until))
+          e.key: [for (final id in e.value) meds[id]!.name],
     };
   }
 }

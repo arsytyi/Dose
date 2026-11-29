@@ -1239,7 +1239,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get proTitle => 'Dose Pro';
 
   @override
-  String get proTagline => 'Один платіж. Без підписки й реклами.';
+  String get proTagline =>
+      '14 днів усе безкоштовно, далі одна покупка за ціною чашки кави. Без підписки, назавжди.';
 
   @override
   String get proFeatureAnalytics => 'Детальна аналітика';
@@ -1271,15 +1272,15 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get proFreeNote =>
-      'Безкоштовно назавжди: нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії.';
+      'Без покупки після пробного періоду працюють лише нагадування про вже додані препарати, відмітка прийомів і пауза розкладу. Резервну копію можна зберегти завжди.';
 
   @override
   String proBuy(String price) {
-    return 'Купити за $price';
+    return 'Купити назавжди за $price';
   }
 
   @override
-  String get proBuyNoPrice => 'Купити Dose Pro';
+  String get proBuyNoPrice => 'Купити Dose назавжди';
 
   @override
   String get proRestore => 'Відновити покупку';
@@ -1296,7 +1297,7 @@ class AppLocalizationsUk extends AppLocalizations {
       'Не вдалося зв\'язатися з Google Play. Перевірте, що ви увійшли в Play, і спробуйте ще раз.';
 
   @override
-  String get proLocked => 'Доступно в Dose Pro';
+  String get proLocked => 'Доступно після покупки Dose Pro';
 
   @override
   String get proLearnMore => 'Про Dose Pro';
@@ -1306,4 +1307,80 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get proSettingsInactive => 'Аналітика, запас, довідник і звуки';
+
+  @override
+  String proTrialLeft(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'ще $n дня',
+      many: 'ще $n днів',
+      few: 'ще $n дні',
+      one: 'ще $n день',
+    );
+    return 'Пробний період: $_temp0';
+  }
+
+  @override
+  String proTrialUntil(String date) {
+    return 'Пробний період діє до $date. Після нього без покупки працюватимуть лише нагадування і відмітка прийомів.';
+  }
+
+  @override
+  String get proTrialEndedTitle => 'Пробний період закінчився';
+
+  @override
+  String get proTrialEndedBody =>
+      '14 днів минули. Одна покупка за ціною чашки кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.';
+
+  @override
+  String get proFeatureMeds => 'Препарати і розклади';
+
+  @override
+  String get proFeatureMedsHint =>
+      'Додавати нові препарати, змінювати дози й розклади.';
+
+  @override
+  String get proFeatureStats => 'Статистика та історія';
+
+  @override
+  String get proFeatureStatsHint =>
+      'Відсоток прийомів за 7, 30 і 90 днів, журнал за кожен місяць.';
+
+  @override
+  String proBannerEndsSoon(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other:
+          'Пробний період закінчиться через $n дня. Далі Dose назавжди за ціною чашки кави.',
+      many:
+          'Пробний період закінчиться через $n днів. Далі Dose назавжди за ціною чашки кави.',
+      few:
+          'Пробний період закінчиться через $n дні. Далі Dose назавжди за ціною чашки кави.',
+      one:
+          'Пробний період закінчиться через $n день. Далі Dose назавжди за ціною чашки кави.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get proBannerEnded =>
+      'Dose назавжди — за ціною чашки кави. Один раз, без підписки.';
+
+  @override
+  String get proBannerBuy => 'Купити';
+
+  @override
+  String get proSettingsTrialEnded => 'Пробний період закінчився';
+
+  @override
+  String proBannerCoffee(String price) {
+    return 'Dose назавжди — за ціною чашки кави. $price, один раз, без підписки.';
+  }
+
+  @override
+  String proTrialEndedCoffee(String price) {
+    return '14 днів минули. Одна покупка за $price, як чашка кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.';
+  }
 }

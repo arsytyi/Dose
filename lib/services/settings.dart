@@ -17,6 +17,15 @@ abstract final class Prefs {
   /// Set once Google Play confirms the Dose Pro purchase.
   static const proUnlocked = 'proUnlocked';
 
+  /// When the free Pro trial started (milliseconds since epoch).
+  static const proTrialStart = 'proTrialStart';
+
+  /// Whether the "trial has ended" notice was shown.
+  static const proTrialEndShown = 'proTrialEndShown';
+
+  /// Every new install of the Play build gets full Pro for this long.
+  static const trialDays = 14;
+
   /// Whether the first-run request for exact reminders was shown.
   static const exactAlarmAsked = 'exactAlarmAsked';
 
@@ -49,9 +58,57 @@ abstract final class Prefs {
   static bool repeat(SharedPreferences p) => p.getBool(repeatReminders) ?? true;
 
   /// Pro features are open in builds that don't sell Pro, and in the Play
-  /// build after the purchase.
-  static bool pro(SharedPreferences p) =>
-      !Store.sellsPro || (p.getBool(proUnlocked) ?? false);
+  /// build during the free trial and after the purchase.
+  static bool pro(SharedPreferences p, {DateTime? now}) =>
+      !Store.sellsPro || purchased(p) || inTrial(p, now: now);
+
+  static bool purchased(SharedPreferences p) => p.getBool(proUnlocked) ?? false;
+
+  /// Starts the free trial on the first launch of the Play build. Medication
+  /// count is never limited: the trial is how people try Pro.
+  static Future<void> startTrialOnce(SharedPreferences p, DateTime now) async {
+    if (!Store.sellsPro || p.getInt(proTrialStart) != null) return;
+    await p.setInt(proTrialStart, now.millisecondsSinceEpoch);
+  }
+
+  /// When the trial ends, or null if it never started.
+  static DateTime? trialEnd(SharedPreferences p) {
+    final start = p.getInt(proTrialStart);
+    if (start == null) return null;
+    return DateTime.fromMillisecondsSinceEpoch(start)
+        .add(const Duration(days: trialDays));
+  }
+
+  static bool inTrial(SharedPreferences p, {DateTime? now}) {
+    final start = p.getInt(proTrialStart);
+    if (start == null) return false;
+    final t = now ?? DateTime.now();
+    // A clock set back before the start doesn't stretch the trial.
+    if (t.millisecondsSinceEpoch < start) return false;
+    return t.isBefore(trialEnd(p)!);
+  }
+
+  /// Until when Pro stays open: null when it doesn't end (bought, or a
+  /// build that doesn't sell Pro), the trial's end during the trial.
+  static DateTime? proUntil(SharedPreferences p, {DateTime? now}) {
+    if (!Store.sellsPro || purchased(p)) return null;
+    return inTrial(p, now: now) ? trialEnd(p) : null;
+  }
+
+  /// Whole days left in the trial, counting a started day as one.
+  static int trialDaysLeft(SharedPreferences p, {DateTime? now}) {
+    final end = trialEnd(p);
+    if (end == null || !inTrial(p, now: now)) return 0;
+    final left = end.difference(now ?? DateTime.now());
+    return (left.inMinutes / Duration.minutesPerDay).ceil();
+  }
+
+  /// The trial ran out without a purchase.
+  static bool trialEnded(SharedPreferences p, {DateTime? now}) =>
+      Store.sellsPro &&
+      !purchased(p) &&
+      p.getInt(proTrialStart) != null &&
+      !inTrial(p, now: now);
 
   /// A chosen sound is a Pro feature; without Pro the phone default plays.
   static String? soundKey(SharedPreferences p) =>

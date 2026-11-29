@@ -18,6 +18,8 @@ import 'package:bady/ui/history_screen.dart';
 import 'package:bady/ui/medication_detail_screen.dart';
 import 'package:bady/ui/medication_form_screen.dart';
 import 'package:bady/ui/medication_stats_screen.dart';
+import 'package:bady/services/settings.dart';
+import 'package:bady/services/store.dart';
 import 'package:bady/ui/pro_screen.dart';
 import 'package:bady/ui/schedule_editor_screen.dart';
 import 'package:drift/drift.dart' show Value;
@@ -35,6 +37,9 @@ const _fontsDir = String.fromEnvironment('SHOTS_FONTS');
 const _locale = String.fromEnvironment('SHOTS_LOCALE', defaultValue: 'ru');
 // SHOTS_ALL=true also renders detail screens (forms, analysis, guide...).
 const _all = bool.fromEnvironment('SHOTS_ALL');
+
+/// Play build with the free Pro trial: `on` (day 3 of 14) or `ended`.
+const _trial = String.fromEnvironment('SHOTS_TRIAL');
 const _uk = _locale == 'uk';
 
 Future<void> _loadFonts() async {
@@ -187,9 +192,17 @@ void main() {
       addTearDown(() => debugDisableShadows = true);
       addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
       await seed(tester);
+      if (_trial.isNotEmpty) {
+        Store.debugSellsPro = true;
+        addTearDown(() => Store.debugSellsPro = null);
+      }
       SharedPreferences.setMockInitialValues({
         'locale': _locale,
         'exactAlarmAsked': true,
+        if (_trial.isNotEmpty)
+          Prefs.proTrialStart: DateTime.now()
+              .subtract(Duration(days: _trial == 'ended' ? 20 : 2))
+              .millisecondsSinceEpoch,
       });
       final prefs = await SharedPreferences.getInstance();
       await tester.pumpWidget(
@@ -206,6 +219,22 @@ void main() {
       );
       final l = lookupAppLocalizations(Locale(_locale));
       final suffix = dark ? 'dark' : 'light';
+      if (_trial == 'ended') {
+        // The one-time notice, then Today with the banner and locked tabs.
+        await shot(tester, 'trialdialog_$suffix');
+        await tester.tap(find.text(l.later));
+        await settle(tester);
+        await shot(tester, 'today_$suffix');
+        await tester.tap(find.text(l.navStats));
+        await shot(tester, 'stats_$suffix');
+        await tester.tap(find.text(l.navMedications));
+        await shot(tester, 'meds_$suffix');
+        await tester.tap(find.text(l.addMedication));
+        await shot(tester, 'pro_$suffix');
+        await tester.pumpWidget(const SizedBox());
+        await tester.pump(Duration.zero);
+        return;
+      }
       await shot(tester, 'today_$suffix');
       if (_all) {
         await tester.tap(find.text(_uk ? 'Метформін' : 'Метформин').first);
