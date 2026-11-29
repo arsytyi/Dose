@@ -5,6 +5,7 @@ import '../domain/format.dart';
 import '../domain/interactions.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
+import 'expressive.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -48,10 +49,22 @@ class _IssueTile extends StatelessWidget {
     final l = AppLocalizations.of(context);
     final scheme = Theme.of(context).colorScheme;
     final warn = issue.isWarning;
+    // Red for a warning, green for a good pair; the text says which.
+    final color = warn ? scheme.error : Accents.of(context).good;
     return ListTile(
-      leading: Icon(
-        warn ? Icons.warning_amber_rounded : Icons.thumb_up_alt_outlined,
-        color: warn ? scheme.error : scheme.primary,
+      leading: Container(
+        width: 36,
+        height: 36,
+        decoration: BoxDecoration(
+          color: color.withValues(alpha: 0.14),
+          shape: BoxShape.circle,
+        ),
+        alignment: Alignment.center,
+        child: Icon(
+          warn ? Icons.warning_amber_rounded : Icons.thumb_up_alt_outlined,
+          size: 20,
+          color: color,
+        ),
       ),
       title: Text(compatText(issue, medicationId, l)),
     );
@@ -76,10 +89,19 @@ class CompatSection extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         SectionTitle(l.compatTitle),
-        for (final i in issues)
-          _IssueTile(issue: i, medicationId: medicationId),
+        TileGroup(
+          children: [
+            for (final i in issues)
+              _IssueTile(issue: i, medicationId: medicationId),
+          ],
+        ),
         Padding(
-          padding: const EdgeInsets.symmetric(horizontal: Spacing.lg),
+          padding: const EdgeInsets.fromLTRB(
+            Spacing.lg,
+            Spacing.sm,
+            Spacing.lg,
+            0,
+          ),
           child: Text(
             l.compatDisclaimer,
             style: Theme.of(context).textTheme.bodySmall?.copyWith(

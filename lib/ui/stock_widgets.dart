@@ -1,5 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../data/database.dart';
@@ -7,7 +8,7 @@ import '../domain/format.dart';
 import '../domain/stock.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
-import 'medication_detail_screen.dart';
+import 'expressive.dart';
 import 'theme.dart';
 import '../services/pro.dart';
 import 'pro_screen.dart';
@@ -24,15 +25,21 @@ String stockForecastText(
   if (f.isEmpty) return l.stockEmpty;
   final days = f.daysLeft;
   if (days == null) return '';
-  return '${l.stockDaysLeft(days)} · '
-      '${l.stockRunsOut(formatDate(f.runsOutOn(now)!, locale))}';
+  final end = f.runsOutOn(now)!;
+  // The year only when it differs, so the line fits on one row.
+  final date = end.year == now.year
+      ? DateFormat.MMMd(locale).format(end)
+      : formatDate(end, locale);
+  return '${l.stockDaysLeft(days)} · ${l.stockRunsOut(date)}';
 }
 
 /// A small "Running low" label with an icon, so color is never the only cue.
+/// With [days] it reads "Running low · 5 days".
 class LowStockChip extends StatelessWidget {
-  const LowStockChip({super.key, required this.empty});
+  const LowStockChip({super.key, required this.empty, this.days});
 
   final bool empty;
+  final int? days;
 
   @override
   Widget build(BuildContext context) {
@@ -53,10 +60,16 @@ class LowStockChip extends StatelessWidget {
             color: scheme.onErrorContainer,
           ),
           const SizedBox(width: Spacing.xs),
-          Text(
-            empty ? l.stockEmpty : l.stockLow,
-            style: Theme.of(context).textTheme.labelMedium
-                ?.copyWith(color: scheme.onErrorContainer),
+          Flexible(
+            child: Text(
+              empty
+                  ? l.stockEmpty
+                  : days == null
+                  ? l.stockLow
+                  : '${l.stockLow} · ${l.sumForDays(days!)}',
+              style: Theme.of(context).textTheme.labelMedium
+                  ?.copyWith(color: scheme.onErrorContainer),
+            ),
           ),
         ],
       ),
@@ -78,20 +91,28 @@ class StockSection extends ConsumerWidget {
     final locale = Localizations.localeOf(context).toLanguageTag();
 
     if (!ref.watch(isProProvider)) {
-      return ProLockedTile(
-        icon: Icons.inventory_2_outlined,
-        title: l.proFeatureStock,
+      return TileGroup(
+        children: [
+          ProLockedTile(
+            icon: Icons.inventory_2_outlined,
+            title: l.proFeatureStock,
+          ),
+        ],
       );
     }
 
     if (m.stock == null) {
-      return ListTile(
-        leading: const Icon(Icons.inventory_2_outlined),
-        title: Text(l.stockNotTracked),
-        trailing: TextButton(
-          onPressed: () => showStockSettings(context, ref, m),
-          child: Text(l.stockSetUp),
-        ),
+      return TileGroup(
+        children: [
+          ListTile(
+            leading: const Icon(Icons.inventory_2_outlined),
+            title: Text(l.stockNotTracked),
+            trailing: TextButton(
+              onPressed: () => showStockSettings(context, ref, m),
+              child: Text(l.stockSetUp),
+            ),
+          ),
+        ],
       );
     }
 
@@ -104,8 +125,8 @@ class StockSection extends ConsumerWidget {
       child: Padding(
         padding: const EdgeInsets.fromLTRB(
           Spacing.lg,
-          Spacing.md,
-          Spacing.sm,
+          Spacing.lg,
+          Spacing.lg,
           Spacing.sm,
         ),
         child: Column(
@@ -133,11 +154,6 @@ class StockSection extends ConsumerWidget {
                     ],
                   ),
                 ),
-                IconButton(
-                  tooltip: l.stockSettings,
-                  icon: const Icon(Icons.tune),
-                  onPressed: () => showStockSettings(context, ref, m),
-                ),
               ],
             ),
             if (f?.isLow ?? false) ...[
@@ -145,6 +161,8 @@ class StockSection extends ConsumerWidget {
               LowStockChip(empty: f!.isEmpty),
             ],
             const SizedBox(height: Spacing.sm),
+            // "Correct stock" opens the stock settings (amount, pack size,
+            // warning days), so no separate settings icon is needed.
             Wrap(
               spacing: Spacing.sm,
               children: [
@@ -389,67 +407,6 @@ class _StockSettingsSheetState extends ConsumerState<_StockSettingsSheet> {
             ),
           ),
         ),
-      ),
-    );
-  }
-}
-
-/// On Today: medications that are running low, each opening its screen.
-class RestockBanner extends ConsumerWidget {
-  const RestockBanner({super.key});
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l = AppLocalizations.of(context);
-    final theme = Theme.of(context);
-    final forecasts = ref.watch(stockForecastsProvider);
-    final meds = ref.watch(medicationsProvider).value ?? const [];
-    final low = [
-      for (final m in meds)
-        if (forecasts[m.id] case final f? when f.isLow) (m, f),
-    ];
-    if (low.isEmpty) return const SizedBox.shrink();
-    final locale = Localizations.localeOf(context).toLanguageTag();
-    final now = DateTime.now();
-    final onCard = theme.colorScheme.onErrorContainer;
-    return Card(
-      margin: const EdgeInsets.fromLTRB(Spacing.lg, Spacing.md, Spacing.lg, 0),
-      color: theme.colorScheme.errorContainer,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(
-              Spacing.lg,
-              Spacing.md,
-              Spacing.lg,
-              0,
-            ),
-            child: Row(
-              children: [
-                Icon(Icons.add_shopping_cart, color: onCard),
-                const SizedBox(width: Spacing.sm),
-                Text(
-                  l.stockBanner,
-                  style: theme.textTheme.titleSmall?.copyWith(color: onCard),
-                ),
-              ],
-            ),
-          ),
-          for (final (m, f) in low)
-            ListTile(
-              textColor: onCard,
-              iconColor: onCard,
-              title: Text(m.name),
-              subtitle: Text(stockForecastText(f, l, locale, now)),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => MedicationDetailScreen(id: m.id),
-                ),
-              ),
-            ),
-        ],
       ),
     );
   }

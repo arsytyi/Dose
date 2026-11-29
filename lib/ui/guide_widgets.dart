@@ -6,6 +6,7 @@ import '../domain/interactions.dart';
 import '../l10n/app_localizations.dart';
 import '../providers.dart';
 import '../services/files.dart';
+import 'expressive.dart';
 import 'pill_icon.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -45,25 +46,29 @@ class GuideSection extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         SectionTitle(l.guideTitle),
-        for (final s in substances)
-          ListTile(
-            leading: const Icon(Icons.menu_book_outlined),
-            title: Text(s.name(lang)),
-            subtitle: Text(
-              guideSummary(catalog, s, l),
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-            ),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => showSubstanceGuide(context, catalog, s),
-          ),
-        if (product?.url case final url?)
-          ListTile(
-            leading: const Icon(Icons.open_in_new),
-            title: Text(l.guideProductPage),
-            subtitle: Text(product!.amountIn(lang)),
-            onTap: () => DeviceFiles.openUrl(url),
-          ),
+        TileGroup(
+          children: [
+            for (final s in substances)
+              ListTile(
+                leading: const Icon(Icons.menu_book_outlined),
+                title: Text(s.name(lang)),
+                subtitle: Text(
+                  guideSummary(catalog, s, l),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => showSubstanceGuide(context, catalog, s),
+              ),
+            if (product?.url case final url?)
+              ListTile(
+                leading: const Icon(Icons.open_in_new),
+                title: Text(l.guideProductPage),
+                subtitle: Text(product!.amountIn(lang)),
+                onTap: () => DeviceFiles.openUrl(url),
+              ),
+          ],
+        ),
       ],
     );
   }
@@ -389,19 +394,13 @@ class _GuideListScreenState extends ConsumerState<GuideListScreen> {
               children: [
                 _SearchField(onChanged: (q) => setState(() => _query = q)),
                 const SizedBox(height: Spacing.md),
-                SegmentedButton<SubstanceKind>(
-                  segments: [
-                    ButtonSegment(
-                      value: SubstanceKind.supplement,
-                      label: Text(l.guideSupplements),
-                    ),
-                    ButtonSegment(
-                      value: SubstanceKind.drug,
-                      label: Text(l.guideDrugs),
-                    ),
+                ButtonGroup<SubstanceKind>(
+                  choices: [
+                    GroupChoice(SubstanceKind.supplement, l.guideSupplements),
+                    GroupChoice(SubstanceKind.drug, l.guideDrugs),
                   ],
-                  selected: {_kind},
-                  onSelectionChanged: (s) => setState(() => _kind = s.first),
+                  selected: _kind,
+                  onChanged: (k) => setState(() => _kind = k),
                 ),
               ],
             ),

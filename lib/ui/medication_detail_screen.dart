@@ -10,6 +10,7 @@ import 'medication_form_screen.dart';
 import 'medication_stats_screen.dart';
 import 'schedule_editor_screen.dart';
 import 'compat_widgets.dart';
+import 'expressive.dart';
 import 'guide_widgets.dart';
 import 'stock_widgets.dart';
 import 'pill_icon.dart';
@@ -114,16 +115,21 @@ class MedicationDetailScreen extends ConsumerWidget {
             ),
             subtitle: m.meal.index == 0 ? null : Text(l.mealName(m.meal.name)),
           ),
-          ListTile(
-            leading: const Icon(Icons.insights_outlined),
-            title: Text(l.medStatsTitle),
-            subtitle: Text(l.medStatsOpenHint),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => MedicationStatsScreen(medication: m),
+          const SizedBox(height: Spacing.sm),
+          TileGroup(
+            children: [
+              ListTile(
+                leading: const Icon(Icons.insights_outlined),
+                title: Text(l.medStatsTitle),
+                subtitle: Text(l.medStatsOpenHint),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => MedicationStatsScreen(medication: m),
+                  ),
+                ),
               ),
-            ),
+            ],
           ),
           SectionTitle(l.stockTitle),
           StockSection(medication: m),
@@ -131,9 +137,13 @@ class MedicationDetailScreen extends ConsumerWidget {
           GuideSection(medication: m),
           if (m.notes.isNotEmpty) ...[
             SectionTitle(l.notes),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: SelectableText(m.notes),
+            TileGroup(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.all(Spacing.lg),
+                  child: SelectableText(m.notes),
+                ),
+              ],
             ),
           ],
           SectionTitle(l.schedules),
@@ -147,26 +157,31 @@ class MedicationDetailScreen extends ConsumerWidget {
                 ),
               ),
             ),
-          for (final s in schedules)
-            ListTile(
-              leading: Icon(
-                s.active ? Icons.alarm : Icons.alarm_off,
-                color: s.active
-                    ? null
-                    : Theme.of(context).colorScheme.onSurfaceVariant,
-              ),
-              title: Text(describeSchedule(s.rule, l, locale, m.unit)),
-              subtitle: s.active ? null : Text(l.schedulePaused),
-              trailing: Switch(
-                value: s.active,
-                onChanged: (v) => db.setScheduleActive(s.id, v),
-              ),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) =>
-                      ScheduleEditorScreen(medication: m, existing: s),
-                ),
-              ),
+          if (schedules.isNotEmpty)
+            TileGroup(
+              children: [
+                for (final s in schedules)
+                  ListTile(
+                    leading: Icon(
+                      s.active ? Icons.alarm : Icons.alarm_off,
+                      color: s.active
+                          ? null
+                          : Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
+                    title: Text(describeSchedule(s.rule, l, locale, m.unit)),
+                    subtitle: s.active ? null : Text(l.schedulePaused),
+                    trailing: Switch(
+                      value: s.active,
+                      onChanged: (v) => db.setScheduleActive(s.id, v),
+                    ),
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) =>
+                            ScheduleEditorScreen(medication: m, existing: s),
+                      ),
+                    ),
+                  ),
+              ],
             ),
         ],
       ),
