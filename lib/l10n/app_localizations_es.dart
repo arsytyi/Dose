@@ -1222,7 +1222,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get proTitle => 'Dose Pro';
 
   @override
-  String get proTagline => 'Un solo pago. Sin suscripción ni anuncios.';
+  String get proTagline =>
+      'Todo gratis durante 14 días, después una sola compra. Sin suscripción ni anuncios.';
 
   @override
   String get proFeatureAnalytics => 'Análisis detallado';
@@ -1254,7 +1255,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proFreeNote =>
-      'Gratis para siempre: recordatorios, registro de tomas, estadísticas, avisos de compatibilidad y copias de seguridad.';
+      'Sin compra, tras la prueba solo siguen funcionando los recordatorios de los medicamentos ya añadidos, marcar tomas y pausar horarios. Siempre puedes guardar una copia de seguridad.';
 
   @override
   String proBuy(String price) {
@@ -1279,7 +1280,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'No se pudo conectar con Google Play. Comprueba que has iniciado sesión en Play e inténtalo de nuevo.';
 
   @override
-  String get proLocked => 'Disponible en Dose Pro';
+  String get proLocked => 'Disponible al comprar Dose Pro';
 
   @override
   String get proLearnMore => 'Sobre Dose Pro';
@@ -1303,13 +1304,48 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String proTrialUntil(String date) {
-    return 'Tu prueba gratis de Pro dura hasta el $date. Cómpralo ahora para conservarlo todo después.';
+    return 'Tu prueba gratis dura hasta el $date. Después, sin compra, solo seguirán funcionando los recordatorios y marcar tomas.';
   }
 
   @override
-  String get proTrialEndedTitle => 'Tu prueba de Pro ha terminado';
+  String get proTrialEndedTitle => 'Tu prueba gratis ha terminado';
 
   @override
   String get proTrialEndedBody =>
-      'Los recordatorios, el registro de tomas, las estadísticas, los avisos de compatibilidad y las copias de seguridad siguen siendo gratis. El análisis detallado, las existencias, la guía completa y tus propios sonidos ahora son parte de Dose Pro.';
+      'Los recordatorios de tus medicamentos siguen llegando y puedes marcar las tomas. Para añadir y cambiar medicamentos y ver estadísticas, análisis, existencias y la guía, compra Dose Pro. Es una sola compra, sin suscripción.';
+
+  @override
+  String get proFeatureMeds => 'Medicamentos y horarios';
+
+  @override
+  String get proFeatureMedsHint =>
+      'Añadir medicamentos nuevos, cambiar dosis y horarios.';
+
+  @override
+  String get proFeatureStats => 'Estadísticas e historial';
+
+  @override
+  String get proFeatureStatsHint =>
+      'Porcentaje de tomas en 7, 30 y 90 días, un registro de cada mes.';
+
+  @override
+  String proBannerEndsSoon(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Tu prueba gratis termina en $n días',
+      one: 'Tu prueba gratis termina en 1 día',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get proBannerEnded =>
+      'Tu prueba gratis ha terminado. Los recordatorios funcionan, lo demás tras la compra.';
+
+  @override
+  String get proBannerBuy => 'Comprar';
+
+  @override
+  String get proSettingsTrialEnded => 'La prueba gratis ha terminado';
 }

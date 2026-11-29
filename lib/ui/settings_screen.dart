@@ -144,6 +144,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
         Prefs.trialDaysLeft(ref.read(sharedPreferencesProvider)),
       );
     }
+    if (Prefs.trialEnded(ref.read(sharedPreferencesProvider))) {
+      return l.proSettingsTrialEnded;
+    }
     return l.proSettingsInactive;
   }
 

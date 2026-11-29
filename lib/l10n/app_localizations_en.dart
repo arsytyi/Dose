@@ -1219,7 +1219,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get proTitle => 'Dose Pro';
 
   @override
-  String get proTagline => 'One payment. No subscription, no ads.';
+  String get proTagline =>
+      'Everything free for 14 days, then one purchase. No subscription, no ads.';
 
   @override
   String get proFeatureAnalytics => 'Detailed analytics';
@@ -1250,7 +1251,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proFreeNote =>
-      'Free forever: reminders, the dose log, statistics, compatibility warnings and backups.';
+      'Without a purchase after the trial, only reminders for medicines you already added, marking doses and pausing schedules keep working. You can always save a backup.';
 
   @override
   String proBuy(String price) {
@@ -1275,7 +1276,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Couldn\'t reach Google Play. Check that you\'re signed in to Play and try again.';
 
   @override
-  String get proLocked => 'Available in Dose Pro';
+  String get proLocked => 'Available after buying Dose Pro';
 
   @override
   String get proLearnMore => 'About Dose Pro';
@@ -1299,13 +1300,48 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String proTrialUntil(String date) {
-    return 'Your free Pro trial runs until $date. Buy now to keep everything after that.';
+    return 'Your free trial runs until $date. After that, without a purchase, only reminders and marking doses keep working.';
   }
 
   @override
-  String get proTrialEndedTitle => 'Your Pro trial has ended';
+  String get proTrialEndedTitle => 'Your free trial has ended';
 
   @override
   String get proTrialEndedBody =>
-      'Reminders, the dose log, statistics, compatibility warnings and backups stay free. Detailed analytics, stock, the full guide and your own sounds are now part of Dose Pro.';
+      'Reminders for your medicines keep coming and you can still mark doses. To add and change medicines and see statistics, analytics, stock and the guide, buy Dose Pro. It is one purchase, not a subscription.';
+
+  @override
+  String get proFeatureMeds => 'Medicines and schedules';
+
+  @override
+  String get proFeatureMedsHint =>
+      'Add new medicines, change doses and schedules.';
+
+  @override
+  String get proFeatureStats => 'Statistics and history';
+
+  @override
+  String get proFeatureStatsHint =>
+      'Share of doses taken over 7, 30 and 90 days, a log for every month.';
+
+  @override
+  String proBannerEndsSoon(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Your free trial ends in $n days',
+      one: 'Your free trial ends in 1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get proBannerEnded =>
+      'Your free trial has ended. Reminders still work, everything else after purchase.';
+
+  @override
+  String get proBannerBuy => 'Buy';
+
+  @override
+  String get proSettingsTrialEnded => 'Free trial has ended';
 }

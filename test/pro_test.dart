@@ -122,7 +122,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.byType(ProLockedBody), findsOneWidget);
-    expect(find.text('Available in Dose Pro'), findsOneWidget);
+    expect(find.text('Available after buying Dose Pro'), findsOneWidget);
 
     await tester.tap(find.text('About Dose Pro'));
     await tester.pumpAndSettle();
@@ -178,7 +178,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    final note = find.textContaining('free Pro trial runs until');
+    final note = find.textContaining('free trial runs until');
     await tester.scrollUntilVisible(note, 200);
     expect(note, findsOneWidget);
     await tester.scrollUntilVisible(find.text('Restore purchase'), 200);

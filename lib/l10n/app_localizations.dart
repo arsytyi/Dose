@@ -1971,7 +1971,7 @@ abstract class AppLocalizations {
   /// No description provided for @proTagline.
   ///
   /// In uk, this message translates to:
-  /// **'Один платіж. Без підписки й реклами.'**
+  /// **'14 днів усе безкоштовно, далі одна покупка. Без підписки й реклами.'**
   String get proTagline;
 
   /// No description provided for @proFeatureAnalytics.
@@ -2025,7 +2025,7 @@ abstract class AppLocalizations {
   /// No description provided for @proFreeNote.
   ///
   /// In uk, this message translates to:
-  /// **'Безкоштовно назавжди: нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії.'**
+  /// **'Без покупки після пробного періоду працюють лише нагадування про вже додані препарати, відмітка прийомів і пауза розкладу. Резервну копію можна зберегти завжди.'**
   String get proFreeNote;
 
   /// No description provided for @proBuy.
@@ -2067,7 +2067,7 @@ abstract class AppLocalizations {
   /// No description provided for @proLocked.
   ///
   /// In uk, this message translates to:
-  /// **'Доступно в Dose Pro'**
+  /// **'Доступно після покупки Dose Pro'**
   String get proLocked;
 
   /// No description provided for @proLearnMore.
@@ -2097,20 +2097,68 @@ abstract class AppLocalizations {
   /// No description provided for @proTrialUntil.
   ///
   /// In uk, this message translates to:
-  /// **'Пробний Pro діє до {date}. Купіть зараз, щоб усе залишилося і після нього.'**
+  /// **'Пробний період діє до {date}. Після нього без покупки працюватимуть лише нагадування і відмітка прийомів.'**
   String proTrialUntil(String date);
 
   /// No description provided for @proTrialEndedTitle.
   ///
   /// In uk, this message translates to:
-  /// **'Пробний період Pro закінчився'**
+  /// **'Пробний період закінчився'**
   String get proTrialEndedTitle;
 
   /// No description provided for @proTrialEndedBody.
   ///
   /// In uk, this message translates to:
-  /// **'Нагадування, журнал прийомів, статистика, попередження про сумісність і резервні копії лишаються безкоштовними. Детальна аналітика, запас, повний довідник і свої звуки тепер у Dose Pro.'**
+  /// **'Нагадування про ваші препарати і далі приходять, а прийоми можна відмічати. Щоб додавати й змінювати препарати, бачити статистику, аналітику, запас і довідник, купіть Dose Pro. Це одна покупка, без підписки.'**
   String get proTrialEndedBody;
+
+  /// No description provided for @proFeatureMeds.
+  ///
+  /// In uk, this message translates to:
+  /// **'Препарати і розклади'**
+  String get proFeatureMeds;
+
+  /// No description provided for @proFeatureMedsHint.
+  ///
+  /// In uk, this message translates to:
+  /// **'Додавати нові препарати, змінювати дози й розклади.'**
+  String get proFeatureMedsHint;
+
+  /// No description provided for @proFeatureStats.
+  ///
+  /// In uk, this message translates to:
+  /// **'Статистика та історія'**
+  String get proFeatureStats;
+
+  /// No description provided for @proFeatureStatsHint.
+  ///
+  /// In uk, this message translates to:
+  /// **'Відсоток прийомів за 7, 30 і 90 днів, журнал за кожен місяць.'**
+  String get proFeatureStatsHint;
+
+  /// No description provided for @proBannerEndsSoon.
+  ///
+  /// In uk, this message translates to:
+  /// **'{n, plural, one{Пробний період закінчиться через {n} день} few{Пробний період закінчиться через {n} дні} many{Пробний період закінчиться через {n} днів} other{Пробний період закінчиться через {n} дня}}'**
+  String proBannerEndsSoon(int n);
+
+  /// No description provided for @proBannerEnded.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пробний період закінчився. Нагадування працюють, решта після покупки.'**
+  String get proBannerEnded;
+
+  /// No description provided for @proBannerBuy.
+  ///
+  /// In uk, this message translates to:
+  /// **'Купити'**
+  String get proBannerBuy;
+
+  /// No description provided for @proSettingsTrialEnded.
+  ///
+  /// In uk, this message translates to:
+  /// **'Пробний період закінчився'**
+  String get proSettingsTrialEnded;
 }
 
 class _AppLocalizationsDelegate

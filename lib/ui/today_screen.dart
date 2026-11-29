@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'pro_screen.dart';
+
 import '../data/database.dart';
 import '../domain/dose_plan.dart';
 import '../domain/format.dart';
@@ -148,6 +150,7 @@ class _TodayScreenState extends ConsumerState<TodayScreen> {
         children: [
           _WeekStrip(selected: _selected, today: _today, onSelect: _goTo),
           const Divider(height: 1),
+          const TrialBanner(),
           Expanded(
             child: PageView.builder(
               controller: _controller,

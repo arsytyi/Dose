@@ -3,6 +3,9 @@ import 'package:bady/data/database.dart';
 import 'package:bady/domain/enums.dart';
 import 'package:bady/domain/schedule_rule.dart';
 import 'package:bady/providers.dart';
+import 'package:bady/services/settings.dart';
+import 'package:bady/services/store.dart';
+import 'package:bady/ui/pro_screen.dart';
 import 'package:drift/drift.dart' show Value;
 import 'package:drift/native.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -531,5 +534,53 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     container.dispose();
     await tester.pump(Duration.zero);
+  });
+
+  testWidgets('after the trial without a purchase only reminders stay', (
+    tester,
+  ) async {
+    Store.debugSellsPro = true;
+    addTearDown(() => Store.debugSellsPro = null);
+    SharedPreferences.setMockInitialValues({
+      'locale': 'en',
+      Prefs.exactAlarmAsked: true,
+      Prefs.proTrialStart: DateTime.now()
+          .subtract(const Duration(days: 20))
+          .millisecondsSinceEpoch,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          sharedPreferencesProvider.overrideWithValue(prefs),
+          databaseProvider.overrideWithValue(db),
+        ],
+        child: const DoseApp(),
+      ),
+    );
+    await settle(tester);
+
+    // One honest notice, then a banner that doesn't cover the doses.
+    expect(find.text('Your free trial has ended'), findsOneWidget);
+    await tester.tap(find.text('Later'));
+    await settle(tester);
+    expect(prefs.getBool(Prefs.proTrialEndShown), isTrue);
+    expect(find.byType(TrialBanner), findsOneWidget);
+    expect(find.textContaining('Reminders still work'), findsOneWidget);
+
+    // Adding a medicine opens the purchase page.
+    await tester.tap(find.text('Medications').last);
+    await settle(tester);
+    await tester.tap(find.text('Add medication'));
+    await settle(tester);
+    expect(find.byType(ProScreen), findsOneWidget);
+    await tester.pageBack();
+    await settle(tester);
+
+    // Statistics are locked.
+    await tester.tap(find.text('Statistics').last);
+    await settle(tester);
+    expect(find.byType(ProLockedBody), findsOneWidget);
+    await unmount(tester);
   });
 }

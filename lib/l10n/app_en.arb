@@ -434,7 +434,7 @@
     "description": "First-run dialog asking to allow exact alarms."
   },
   "proTitle": "Dose Pro",
-  "proTagline": "One payment. No subscription, no ads.",
+  "proTagline": "Everything free for 14 days, then one purchase. No subscription, no ads.",
   "proFeatureAnalytics": "Detailed analytics",
   "proFeatureAnalyticsHint": "Each medication and each day in depth: streaks, timing, trends.",
   "proFeatureStock": "Stock and refill reminders",
@@ -443,7 +443,7 @@
   "proFeatureGuideHint": "How to take each supplement, with sources and ready-made products.",
   "proFeatureSounds": "Your own reminder sound",
   "proFeatureSoundsHint": "Dose sounds or any sound on your phone.",
-  "proFreeNote": "Free forever: reminders, the dose log, statistics, compatibility warnings and backups.",
+  "proFreeNote": "Without a purchase after the trial, only reminders for medicines you already added, marking doses and pausing schedules keep working. You can always save a backup.",
   "proBuy": "Buy for {price}",
   "@proBuy": {
     "placeholders": {
@@ -457,12 +457,20 @@
   "proUnlockedThanks": "Dose Pro is active. Thank you!",
   "proPending": "The purchase is waiting for payment. Pro opens as soon as Google Play confirms it.",
   "proError": "Couldn't reach Google Play. Check that you're signed in to Play and try again.",
-  "proLocked": "Available in Dose Pro",
+  "proLocked": "Available after buying Dose Pro",
   "proLearnMore": "About Dose Pro",
   "proSettingsActive": "Active. Thank you!",
   "proSettingsInactive": "Analytics, stock, guide and sounds",
   "proTrialLeft": "Free trial: {n, plural, one{1 day left} other{{n} days left}}",
-  "proTrialUntil": "Your free Pro trial runs until {date}. Buy now to keep everything after that.",
-  "proTrialEndedTitle": "Your Pro trial has ended",
-  "proTrialEndedBody": "Reminders, the dose log, statistics, compatibility warnings and backups stay free. Detailed analytics, stock, the full guide and your own sounds are now part of Dose Pro."
+  "proTrialUntil": "Your free trial runs until {date}. After that, without a purchase, only reminders and marking doses keep working.",
+  "proTrialEndedTitle": "Your free trial has ended",
+  "proTrialEndedBody": "Reminders for your medicines keep coming and you can still mark doses. To add and change medicines and see statistics, analytics, stock and the guide, buy Dose Pro. It is one purchase, not a subscription.",
+  "proFeatureMeds": "Medicines and schedules",
+  "proFeatureMedsHint": "Add new medicines, change doses and schedules.",
+  "proFeatureStats": "Statistics and history",
+  "proFeatureStatsHint": "Share of doses taken over 7, 30 and 90 days, a log for every month.",
+  "proBannerEndsSoon": "{n, plural, one{Your free trial ends in 1 day} other{Your free trial ends in {n} days}}",
+  "proBannerEnded": "Your free trial has ended. Reminders still work, everything else after purchase.",
+  "proBannerBuy": "Buy",
+  "proSettingsTrialEnded": "Free trial has ended"
 }

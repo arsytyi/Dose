@@ -1239,7 +1239,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get proTitle => 'Dose Pro';
 
   @override
-  String get proTagline => 'Один платёж. Без подписки и рекламы.';
+  String get proTagline =>
+      '14 дней всё бесплатно, дальше одна покупка. Без подписки и рекламы.';
 
   @override
   String get proFeatureAnalytics => 'Подробная аналитика';
@@ -1270,7 +1271,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get proFreeNote =>
-      'Бесплатно навсегда: напоминания, журнал приёма, статистика, предупреждения о совместимости и резервные копии.';
+      'Без покупки после пробного периода работают только напоминания о уже добавленных препаратах, отметка приёма и пауза расписания. Резервную копию можно сохранить всегда.';
 
   @override
   String proBuy(String price) {
@@ -1295,7 +1296,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Не удалось связаться с Google Play. Проверьте, что вы вошли в Play, и попробуйте ещё раз.';
 
   @override
-  String get proLocked => 'Доступно в Dose Pro';
+  String get proLocked => 'Доступно после покупки Dose Pro';
 
   @override
   String get proLearnMore => 'О Dose Pro';
@@ -1321,13 +1322,50 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String proTrialUntil(String date) {
-    return 'Пробный Pro действует до $date. Купите сейчас, чтобы всё осталось и после него.';
+    return 'Пробный период действует до $date. После него без покупки будут работать только напоминания и отметка приёма.';
   }
 
   @override
-  String get proTrialEndedTitle => 'Пробный период Pro закончился';
+  String get proTrialEndedTitle => 'Пробный период закончился';
 
   @override
   String get proTrialEndedBody =>
-      'Напоминания, журнал приёма, статистика, предупреждения о совместимости и резервные копии остаются бесплатными. Подробная аналитика, запас, полный справочник и свои звуки теперь в Dose Pro.';
+      'Напоминания о ваших препаратах продолжают приходить, а приёмы можно отмечать. Чтобы добавлять и менять препараты, видеть статистику, аналитику, запас и справочник, купите Dose Pro. Это одна покупка, без подписки.';
+
+  @override
+  String get proFeatureMeds => 'Препараты и расписания';
+
+  @override
+  String get proFeatureMedsHint =>
+      'Добавлять новые препараты, менять дозы и расписания.';
+
+  @override
+  String get proFeatureStats => 'Статистика и история';
+
+  @override
+  String get proFeatureStatsHint =>
+      'Процент приёмов за 7, 30 и 90 дней, журнал за каждый месяц.';
+
+  @override
+  String proBannerEndsSoon(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Пробный период закончится через $n дня',
+      many: 'Пробный период закончится через $n дней',
+      few: 'Пробный период закончится через $n дня',
+      one: 'Пробный период закончится через $n день',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get proBannerEnded =>
+      'Пробный период закончился. Напоминания работают, остальное после покупки.';
+
+  @override
+  String get proBannerBuy => 'Купить';
+
+  @override
+  String get proSettingsTrialEnded => 'Пробный период закончился';
 }

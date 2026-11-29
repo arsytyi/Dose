@@ -3,9 +3,87 @@ import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
+import '../providers.dart';
 import '../services/pro.dart';
+import '../services/settings.dart';
 import 'expressive.dart';
 import 'theme.dart';
+
+/// Runs [action] with Pro, otherwise opens the Pro page instead.
+void withPro(BuildContext context, WidgetRef ref, VoidCallback action) {
+  if (ref.read(isProProvider)) {
+    action();
+  } else {
+    showPro(context);
+  }
+}
+
+/// Honest note on "Today": the trial ends soon, or ended without a
+/// purchase. Never covers the doses; reminders keep working either way.
+class TrialBanner extends ConsumerWidget {
+  const TrialBanner({super.key});
+
+  /// Days before the end when the banner starts showing.
+  static const warnDays = 3;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final pro = ref.watch(proProvider);
+    final prefs = ref.read(sharedPreferencesProvider);
+    final l = AppLocalizations.of(context);
+    String? text;
+    if (pro.inTrial) {
+      final left = Prefs.trialDaysLeft(prefs);
+      if (left <= warnDays) text = l.proBannerEndsSoon(left);
+    } else if (Prefs.trialEnded(prefs)) {
+      text = l.proBannerEnded;
+    }
+    if (text == null) return const SizedBox.shrink();
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(Spacing.lg, Spacing.sm, Spacing.lg, 0),
+      child: Material(
+        color: scheme.secondaryContainer,
+        borderRadius: BorderRadius.circular(Radii.large),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(Radii.large),
+          onTap: () => showPro(context),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(
+              Spacing.lg,
+              Spacing.sm,
+              Spacing.sm,
+              Spacing.sm,
+            ),
+            child: Row(
+              children: [
+                Icon(
+                  Icons.workspace_premium_outlined,
+                  color: scheme.onSecondaryContainer,
+                ),
+                const SizedBox(width: Spacing.md),
+                Expanded(
+                  child: Text(
+                    text,
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      color: scheme.onSecondaryContainer,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: Spacing.sm),
+                TextButton(
+                  onPressed: () => showPro(context),
+                  child: Text(l.proBannerBuy),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 Future<void> showPro(BuildContext context) =>
     Navigator.of(context)
@@ -87,6 +165,16 @@ class _ProScreenState extends ConsumerState<ProScreen> {
             padding: EdgeInsets.zero,
             children: [
               _Feature(
+                icon: Icons.medication_outlined,
+                title: l.proFeatureMeds,
+                subtitle: l.proFeatureMedsHint,
+              ),
+              _Feature(
+                icon: Icons.bar_chart_outlined,
+                title: l.proFeatureStats,
+                subtitle: l.proFeatureStatsHint,
+              ),
+              _Feature(
                 icon: Icons.insights_outlined,
                 title: l.proFeatureAnalytics,
                 subtitle: l.proFeatureAnalyticsHint,
@@ -119,7 +207,7 @@ class _ProScreenState extends ConsumerState<ProScreen> {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(Icons.favorite_border, color: scheme.primary),
+                Icon(Icons.alarm_on_outlined, color: scheme.primary),
                 const SizedBox(width: Spacing.md),
                 Expanded(
                   child: Text(l.proFreeNote, style: theme.textTheme.bodyMedium),

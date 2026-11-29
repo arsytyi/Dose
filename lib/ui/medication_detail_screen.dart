@@ -2,6 +2,8 @@ import 'package:drift/drift.dart' show Value;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'pro_screen.dart';
+
 import '../data/database.dart';
 import '../domain/format.dart';
 import '../l10n/app_localizations.dart';
@@ -68,9 +70,13 @@ class MedicationDetailScreen extends ConsumerWidget {
           IconButton(
             tooltip: l.edit,
             icon: const Icon(Icons.edit_outlined),
-            onPressed: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => MedicationFormScreen(existing: m),
+            onPressed: () => withPro(
+              context,
+              ref,
+              () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => MedicationFormScreen(existing: m),
+                ),
               ),
             ),
           ),
@@ -94,9 +100,13 @@ class MedicationDetailScreen extends ConsumerWidget {
         ],
       ),
       floatingActionButton: FloatingActionButton.extended(
-        onPressed: () => Navigator.of(context).push(
-          MaterialPageRoute<void>(
-            builder: (_) => ScheduleEditorScreen(medication: m),
+        onPressed: () => withPro(
+          context,
+          ref,
+          () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => ScheduleEditorScreen(medication: m),
+            ),
           ),
         ),
         icon: const Icon(Icons.add_alarm),
@@ -174,10 +184,16 @@ class MedicationDetailScreen extends ConsumerWidget {
                       value: s.active,
                       onChanged: (v) => db.setScheduleActive(s.id, v),
                     ),
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute<void>(
-                        builder: (_) =>
-                            ScheduleEditorScreen(medication: m, existing: s),
+                    // Pausing stays free so a stopped medicine can be
+                    // silenced; changing the schedule needs Pro.
+                    onTap: () => withPro(
+                      context,
+                      ref,
+                      () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) =>
+                              ScheduleEditorScreen(medication: m, existing: s),
+                        ),
                       ),
                     ),
                   ),

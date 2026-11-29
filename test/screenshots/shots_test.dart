@@ -219,6 +219,22 @@ void main() {
       );
       final l = lookupAppLocalizations(Locale(_locale));
       final suffix = dark ? 'dark' : 'light';
+      if (_trial == 'ended') {
+        // The one-time notice, then Today with the banner and locked tabs.
+        await shot(tester, 'trialdialog_$suffix');
+        await tester.tap(find.text(l.later));
+        await settle(tester);
+        await shot(tester, 'today_$suffix');
+        await tester.tap(find.text(l.navStats));
+        await shot(tester, 'stats_$suffix');
+        await tester.tap(find.text(l.navMedications));
+        await shot(tester, 'meds_$suffix');
+        await tester.tap(find.text(l.addMedication));
+        await shot(tester, 'pro_$suffix');
+        await tester.pumpWidget(const SizedBox());
+        await tester.pump(Duration.zero);
+        return;
+      }
       await shot(tester, 'today_$suffix');
       if (_all) {
         await tester.tap(find.text(_uk ? 'Метформін' : 'Метформин').first);
