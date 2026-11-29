@@ -1359,4 +1359,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String proTrialEndedCoffee(String price) {
     return 'Pasaron 14 días. Una compra de $price, como un café, y Dose es tuyo para siempre. Los recordatorios de tus medicamentos siguen funcionando.';
   }
+
+  @override
+  String get proTitleFull => 'Dose Pro: versión completa';
+
+  @override
+  String get proTrialWelcome =>
+      'Todo es gratis los primeros 14 días. Después, una sola compra por el precio de un café y Dose es tuyo para siempre. Sin suscripción.';
+
+  @override
+  String get proTrialWelcomeOk => 'Entendido';
 }

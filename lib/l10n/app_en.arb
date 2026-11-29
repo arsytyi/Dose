@@ -474,5 +474,8 @@
   "proBannerBuy": "Buy",
   "proSettingsTrialEnded": "Free trial has ended",
   "proBannerCoffee": "Dose forever for the price of a cup of coffee. {price}, once, no subscription.",
-  "proTrialEndedCoffee": "14 days are over. One purchase for {price}, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working."
+  "proTrialEndedCoffee": "14 days are over. One purchase for {price}, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.",
+  "proTitleFull": "Dose Pro — full version",
+  "proTrialWelcome": "Everything is free for the first 14 days. Then one purchase for the price of a cup of coffee, and Dose is yours forever. No subscription.",
+  "proTrialWelcomeOk": "Got it"
 }

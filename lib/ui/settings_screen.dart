@@ -370,7 +370,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
               if (Store.sellsPro)
                 ListTile(
                   leading: const TonalIcon(Icons.workspace_premium_outlined),
-                  title: Text(l.proTitle),
+                  title: Text(l.proTitleFull),
                   subtitle: Text(_proSubtitle(l)),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => showPro(context),

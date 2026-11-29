@@ -583,4 +583,35 @@ void main() {
     expect(find.byType(ProLockedBody), findsOneWidget);
     await unmount(tester);
   });
+
+  testWidgets('from day one Today says what happens after the trial', (
+    tester,
+  ) async {
+    Store.debugSellsPro = true;
+    addTearDown(() => Store.debugSellsPro = null);
+    SharedPreferences.setMockInitialValues({
+      'locale': 'en',
+      Prefs.exactAlarmAsked: true,
+      Prefs.proTrialStart: DateTime.now()
+          .subtract(const Duration(hours: 2))
+          .millisecondsSinceEpoch,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          sharedPreferencesProvider.overrideWithValue(prefs),
+          databaseProvider.overrideWithValue(db),
+        ],
+        child: const DoseApp(),
+      ),
+    );
+    await settle(tester);
+    expect(find.textContaining('free for the first 14 days'), findsOneWidget);
+    await tester.tap(find.text('Got it'));
+    await settle(tester);
+    expect(find.textContaining('free for the first 14 days'), findsNothing);
+    expect(prefs.getBool(Prefs.trialWelcomeClosed), isTrue);
+    await unmount(tester);
+  });
 }
