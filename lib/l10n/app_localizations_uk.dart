@@ -1383,4 +1383,14 @@ class AppLocalizationsUk extends AppLocalizations {
   String proTrialEndedCoffee(String price) {
     return '14 днів минули. Одна покупка за $price, як чашка кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.';
   }
+
+  @override
+  String get proTitleFull => 'Dose Pro — повна версія';
+
+  @override
+  String get proTrialWelcome =>
+      'Перші 14 днів усе безкоштовно. Далі одна покупка за ціною чашки кави, і Dose ваш назавжди. Без підписки.';
+
+  @override
+  String get proTrialWelcomeOk => 'Зрозуміло';
 }

@@ -2171,6 +2171,24 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'14 днів минули. Одна покупка за {price}, як чашка кави, і Dose ваш назавжди. Нагадування про ваші ліки працюють і далі.'**
   String proTrialEndedCoffee(String price);
+
+  /// No description provided for @proTitleFull.
+  ///
+  /// In uk, this message translates to:
+  /// **'Dose Pro — повна версія'**
+  String get proTitleFull;
+
+  /// No description provided for @proTrialWelcome.
+  ///
+  /// In uk, this message translates to:
+  /// **'Перші 14 днів усе безкоштовно. Далі одна покупка за ціною чашки кави, і Dose ваш назавжди. Без підписки.'**
+  String get proTrialWelcome;
+
+  /// No description provided for @proTrialWelcomeOk.
+  ///
+  /// In uk, this message translates to:
+  /// **'Зрозуміло'**
+  String get proTrialWelcomeOk;
 }
 
 class _AppLocalizationsDelegate

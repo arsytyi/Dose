@@ -40,7 +40,16 @@ const _all = bool.fromEnvironment('SHOTS_ALL');
 
 /// Play build with the free Pro trial: `on` (day 3 of 14) or `ended`.
 const _trial = String.fromEnvironment('SHOTS_TRIAL');
-const _uk = _locale == 'uk';
+
+/// Demo medicine names per language: vitamin D3, omega-3, magnesium,
+/// metformin.
+const _names = {
+  'uk': ['Вітамін D3', 'Омега-3', 'Магній', 'Метформін'],
+  'ru': ['Витамин D3', 'Омега-3', 'Магний', 'Метформин'],
+  'en': ['Vitamin D3', 'Omega-3', 'Magnesium', 'Metformin'],
+  'es': ['Vitamina D3', 'Omega-3', 'Magnesio', 'Metformina'],
+};
+final _n = _names[_locale] ?? _names['en']!;
 
 Future<void> _loadFonts() async {
   final roboto = FontLoader('Roboto');
@@ -87,34 +96,47 @@ void main() {
       final today = dateOnly(DateTime.now());
       final first = addDays(today, -29);
       final rnd = Random(7);
+      // Ingredients make the compatibility section real: vitamin D and
+      // magnesium work together.
       final meds = [
         (
-          _uk ? 'Вітамін D3' : 'Витамин D3',
+          _n[0],
           MedKind.supplement,
           MedForm.capsule,
           0xFFF2B233,
           [9],
           0.95,
+          'vitamin_d',
         ),
-        ('Омега-3', MedKind.supplement, MedForm.capsule, 0xFF4F7DF3, [13], 0.8),
         (
-          _uk ? 'Магній' : 'Магний',
+          _n[1],
+          MedKind.supplement,
+          MedForm.capsule,
+          0xFF4F7DF3,
+          [13],
+          0.8,
+          'omega3',
+        ),
+        (
+          _n[2],
           MedKind.supplement,
           MedForm.tablet,
           0xFF8E6CEF,
           [21],
           0.7,
+          'magnesium',
         ),
         (
-          _uk ? 'Метформін' : 'Метформин',
+          _n[3],
           MedKind.medicine,
           MedForm.tablet,
           0xFFE8655A,
           [8, 20],
           0.9,
+          null,
         ),
       ];
-      for (final (name, kind, form, color, hours, rate) in meds) {
+      for (final (name, kind, form, color, hours, rate, ingredients) in meds) {
         final id = await db.insertMedication(
           MedicationsCompanion.insert(
             name: name,
@@ -122,8 +144,10 @@ void main() {
             form: form,
             color: Value(color),
             createdAt: Value(first),
+            ingredients: Value(ingredients),
+            // Omega-3 runs low, to show the restock label.
             stock: Value(
-              name == 'Омега-3'
+              name == _n[1]
                   ? 30
                   : kind == MedKind.medicine
                   ? 90
@@ -237,7 +261,7 @@ void main() {
       }
       await shot(tester, 'today_$suffix');
       if (_all) {
-        await tester.tap(find.text(_uk ? 'Метформін' : 'Метформин').first);
+        await tester.tap(find.text(_n[3]).first);
         await shot(tester, 'dosesheet_$suffix');
         await tester.tapAt(const Offset(200, 60));
         await settle(tester);
@@ -278,7 +302,15 @@ void main() {
           MaterialPageRoute<void>(builder: (_) => const GuideListScreen()),
         );
         await shot(tester, 'guide_$suffix');
-        await tester.tap(find.textContaining('Ашваганда'));
+        // The first substance in the list, whatever the language.
+        await tester.tap(
+          find
+              .descendant(
+                of: find.byType(ListView).last,
+                matching: find.byType(ListTile),
+              )
+              .first,
+        );
         await shot(tester, 'substance_$suffix');
         nav.popUntil((r) => r.isFirst);
         await settle(tester);

@@ -20,6 +20,9 @@ abstract final class Prefs {
   /// When the free Pro trial started (milliseconds since epoch).
   static const proTrialStart = 'proTrialStart';
 
+  /// Whether the first-days note about the trial was closed on Today.
+  static const trialWelcomeClosed = 'trialWelcomeClosed';
+
   /// Whether the "trial has ended" notice was shown.
   static const proTrialEndShown = 'proTrialEndShown';
 

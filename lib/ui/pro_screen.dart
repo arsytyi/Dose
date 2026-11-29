@@ -20,21 +20,34 @@ void withPro(BuildContext context, WidgetRef ref, VoidCallback action) {
 
 /// Honest note on "Today": the trial ends soon, or ended without a
 /// purchase. Never covers the doses; reminders keep working either way.
-class TrialBanner extends ConsumerWidget {
+class TrialBanner extends ConsumerStatefulWidget {
   const TrialBanner({super.key});
 
   /// Days before the end when the banner starts showing.
   static const warnDays = 3;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<TrialBanner> createState() => _TrialBannerState();
+}
+
+class _TrialBannerState extends ConsumerState<TrialBanner> {
+  @override
+  Widget build(BuildContext context) {
     final pro = ref.watch(proProvider);
     final prefs = ref.read(sharedPreferencesProvider);
     final l = AppLocalizations.of(context);
     String? text;
+    // The welcome note can be closed; the end-of-trial ones can't.
+    var closable = false;
     if (pro.inTrial) {
       final left = Prefs.trialDaysLeft(prefs);
-      if (left <= warnDays) text = l.proBannerEndsSoon(left);
+      if (left <= TrialBanner.warnDays) {
+        text = l.proBannerEndsSoon(left);
+      } else if (!(prefs.getBool(Prefs.trialWelcomeClosed) ?? false)) {
+        // Says from day one what happens after the trial.
+        text = l.proTrialWelcome;
+        closable = true;
+      }
     } else if (Prefs.trialEnded(prefs)) {
       text = pro.price == null
           ? l.proBannerEnded
@@ -74,10 +87,19 @@ class TrialBanner extends ConsumerWidget {
                   ),
                 ),
                 const SizedBox(width: Spacing.sm),
-                TextButton(
-                  onPressed: () => showPro(context),
-                  child: Text(l.proBannerBuy),
-                ),
+                if (closable)
+                  TextButton(
+                    onPressed: () async {
+                      await prefs.setBool(Prefs.trialWelcomeClosed, true);
+                      if (mounted) setState(() {});
+                    },
+                    child: Text(l.proTrialWelcomeOk),
+                  )
+                else
+                  TextButton(
+                    onPressed: () => showPro(context),
+                    child: Text(l.proBannerBuy),
+                  ),
               ],
             ),
           ),
@@ -140,7 +162,7 @@ class _ProScreenState extends ConsumerState<ProScreen> {
                 ),
                 const SizedBox(height: Spacing.md),
                 Text(
-                  l.proTitle,
+                  l.proTitleFull,
                   textAlign: TextAlign.center,
                   style: theme.textTheme.headlineSmall?.copyWith(
                     color: scheme.onSecondaryContainer,

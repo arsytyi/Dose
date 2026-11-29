@@ -1355,4 +1355,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String proTrialEndedCoffee(String price) {
     return '14 days are over. One purchase for $price, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.';
   }
+
+  @override
+  String get proTitleFull => 'Dose Pro — full version';
+
+  @override
+  String get proTrialWelcome =>
+      'Everything is free for the first 14 days. Then one purchase for the price of a cup of coffee, and Dose is yours forever. No subscription.';
+
+  @override
+  String get proTrialWelcomeOk => 'Got it';
 }
