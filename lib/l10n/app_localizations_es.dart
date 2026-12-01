@@ -1175,6 +1175,18 @@ class AppLocalizationsEs extends AppLocalizations {
       'Para los medicamentos solo mostramos la compatibilidad. Cómo y cuánto tomar lo indican su médico y el prospecto.';
 
   @override
+  String get guideAbout => 'Qué es';
+
+  @override
+  String get guideDrugDoseNote =>
+      'La dosis y la duración las decide su médico. Siga el prospecto de su medicamento.';
+
+  @override
+  String guideReviewed(String date) {
+    return 'Fuentes revisadas: $date';
+  }
+
+  @override
   String guideRuleCount(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,

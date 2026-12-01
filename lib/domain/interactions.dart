@@ -62,12 +62,17 @@ class Source {
 /// when translated, Russian and Spanish.
 class SubstanceInfo {
   const SubstanceInfo({
+    this.about = const {},
     required this.intake,
     required this.cautions,
     required this.sources,
   });
 
   factory SubstanceInfo.fromJson(Map<String, dynamic> json) => SubstanceInfo(
+    about: {
+      for (final lang in const ['uk', 'en', 'ru', 'es'])
+        if (json[lang] case {'about': final String t}) lang: t,
+    },
     intake: {
       for (final lang in const ['uk', 'en', 'ru', 'es'])
         if (json[lang] case final Map<String, dynamic> t)
@@ -84,9 +89,13 @@ class SubstanceInfo {
     ],
   );
 
+  /// What it is and why people take it.
+  final Map<String, String> about;
   final Map<String, String> intake;
   final Map<String, String> cautions;
   final List<Source> sources;
+
+  String? aboutIn(String languageCode) => about[languageCode] ?? about['en'];
 
   String intakeIn(String languageCode) => intake[languageCode] ?? intake['en']!;
 
@@ -187,6 +196,7 @@ class InteractionCatalog {
     required this.substances,
     required this.rules,
     this.products = const [],
+    this.reviewed,
   }) : _byKey = {for (final s in substances) s.key: s};
 
   factory InteractionCatalog.fromJson(Map<String, dynamic> json) =>
@@ -226,11 +236,18 @@ class InteractionCatalog {
           for (final p in (json['products'] as List?) ?? const [])
             Product.fromJson(p as Map<String, dynamic>),
         ],
+        reviewed: switch (json['reviewed']) {
+          final String r => DateTime.parse('$r-01'),
+          _ => null,
+        },
       );
 
   final List<Substance> substances;
   final List<InteractionRule> rules;
   final List<Product> products;
+
+  /// Month when the sources were last checked.
+  final DateTime? reviewed;
   final Map<String, Substance> _byKey;
 
   Substance? substance(String key) => _byKey[key];

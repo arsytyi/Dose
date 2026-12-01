@@ -1190,6 +1190,18 @@ class AppLocalizationsRu extends AppLocalizations {
       'Для лекарств показываем только совместимость. Как и сколько принимать — по назначению врача и инструкции.';
 
   @override
+  String get guideAbout => 'Что это';
+
+  @override
+  String get guideDrugDoseNote =>
+      'Дозу и длительность приёма определяет врач. Следуйте инструкции к вашему препарату.';
+
+  @override
+  String guideReviewed(String date) {
+    return 'Источники проверены: $date';
+  }
+
+  @override
   String guideRuleCount(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,

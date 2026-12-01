@@ -28,18 +28,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Мінерал, з якого організм робить гемоглобін, що переносить кисень у крові. Добавки приймають для профілактики й лікування дефіциту заліза та анемії.",
           "intake": "Краще засвоюється натщесерце, але якщо болить шлунок — з їжею. Вітамін C разом допомагає засвоєнню. Чай, кава, молочне й кальцій — окремо (див. правила).",
           "cautions": "Не перевищуйте 45 мг заліза на день без лікаря: надлишок шкодить печінці й шлунку. Зберігайте подалі від дітей — передозування заліза небезпечне для них. Може темніти кал і бути закреп."
         },
         "en": {
+          "about": "A mineral the body needs to make haemoglobin, which carries oxygen in the blood. Supplements are used to prevent or treat iron deficiency and anaemia.",
           "intake": "Absorbed best on an empty stomach, but take with food if it upsets your stomach. Vitamin C helps absorption. Keep tea, coffee, dairy and calcium apart (see rules).",
           "cautions": "Don't exceed 45 mg of iron a day without a doctor: too much harms the gut and liver. Keep away from children — iron overdose is dangerous for them. Dark stools and constipation are common."
         },
         "ru": {
+          "about": "Минерал, из которого организм делает гемоглобин, переносящий кислород в крови. Добавки принимают для профилактики и лечения дефицита железа и анемии.",
           "intake": "Лучше усваивается натощак, но если болит желудок — во время еды. Витамин C вместе помогает усвоению. Чай, кофе, молочное и кальций — отдельно (см. правила).",
           "cautions": "Не превышайте 45 мг железа в день без врача: избыток вредит печени и желудку. Храните подальше от детей — передозировка железа для них опасна. Возможны тёмный стул и запор."
         },
         "es": {
+          "about": "Mineral que el cuerpo necesita para producir hemoglobina, que transporta el oxígeno en la sangre. Los suplementos se usan para prevenir o tratar la falta de hierro y la anemia.",
           "intake": "Se absorbe mejor en ayunas, pero tómelo con comida si le molesta el estómago. La vitamina C ayuda a absorberlo. Separe el té, el café, los lácteos y el calcio (ver reglas).",
           "cautions": "No supere 45 mg de hierro al día sin un médico: el exceso daña el intestino y el hígado. Manténgalo lejos de los niños: una sobredosis de hierro es peligrosa para ellos. Son frecuentes las heces oscuras y el estreñimiento."
         },
@@ -71,18 +75,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Мінерал, з якого складаються кістки й зуби; він також потрібен м'язам і нервам. Добавки допомагають, коли з їжі його мало. Часто продається разом із вітаміном D, але дані про те, що ця пара береже кістки, суперечливі.",
           "intake": "Карбонат — з їжею, цитрат — будь-коли. Організм краще засвоює до 500 мг за раз, тож більші дози діліть. Разом із вітаміном D.",
           "cautions": "Верхня межа з їжею й добавками — 2000–2500 мг на день залежно від віку. Надлишок — ризик каменів у нирках і закрепів. Окремо від заліза, L-тироксину й деяких антибіотиків."
         },
         "en": {
+          "about": "A mineral that builds bones and teeth and helps muscles and nerves work. Supplements help when food doesn't provide enough. It is often sold with vitamin D, but evidence that the pair protects bones is mixed.",
           "intake": "Carbonate with food, citrate at any time. The body absorbs up to 500 mg at once best, so split larger doses. Pairs well with vitamin D.",
           "cautions": "Upper limit from food and supplements is 2000–2500 mg a day depending on age. Too much raises the risk of kidney stones and constipation. Keep apart from iron, levothyroxine and some antibiotics."
         },
         "ru": {
+          "about": "Минерал, из которого состоят кости и зубы; он также нужен мышцам и нервам. Добавки помогают, когда с едой его мало. Часто продаётся вместе с витамином D, но данные о том, что эта пара бережёт кости, противоречивы.",
           "intake": "Карбонат — во время еды, цитрат — в любое время. Организм лучше усваивает до 500 мг за раз, поэтому большие дозы делите. Вместе с витамином D.",
           "cautions": "Верхний предел из еды и добавок — 2000–2500 мг в день в зависимости от возраста. Избыток — риск камней в почках и запоров. Отдельно от железа, L-тироксина и некоторых антибиотиков."
         },
         "es": {
+          "about": "Mineral que forma los huesos y los dientes y ayuda a que funcionen los músculos y los nervios. Los suplementos ayudan cuando la dieta no aporta suficiente. Suele venderse con vitamina D, pero las pruebas de que la pareja proteja los huesos son contradictorias.",
           "intake": "El carbonato con comida, el citrato en cualquier momento. El cuerpo absorbe mejor hasta 500 mg de una vez, así que divida dosis mayores. Combina bien con la vitamina D.",
           "cautions": "El límite superior entre comida y suplementos es 2000–2500 mg al día según la edad. El exceso aumenta el riesgo de cálculos renales y estreñimiento. Separe del hierro, la levotiroxina y algunos antibióticos."
         },
@@ -113,18 +121,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Мінерал, який допомагає працювати понад 300 ферментам, зокрема для м'язів, нервів і утворення енергії. Багато людей отримують його з їжею менше за норму.",
           "intake": "З їжею: так менше розладів шлунка. Багато хто приймає ввечері. Окремо від антибіотиків і L-тироксину (див. правила сумісності).",
           "cautions": "Верхня межа магнію з добавок — 350 мг на день: більші дози (особливо оксид і цитрат) часто дають діарею. Без лікаря не приймати при тяжкій хворобі нирок."
         },
         "en": {
+          "about": "A mineral that helps more than 300 enzymes work, including for muscles, nerves and energy production. Many people get less than recommended from food.",
           "intake": "With food, to avoid an upset stomach. Many take it in the evening. Keep apart from antibiotics and levothyroxine (see compatibility rules).",
           "cautions": "Upper limit for magnesium from supplements is 350 mg a day: higher doses (especially oxide and citrate) often cause diarrhoea. Avoid without a doctor with severe kidney disease."
         },
         "ru": {
+          "about": "Минерал, который помогает работать более чем 300 ферментам, в том числе для мышц, нервов и выработки энергии. Многие получают его с едой меньше нормы.",
           "intake": "Во время еды: так меньше расстройств желудка. Многие принимают вечером. Отдельно от антибиотиков и L-тироксина (см. правила совместимости).",
           "cautions": "Верхний предел магния из добавок — 350 мг в день: большие дозы (особенно оксид и цитрат) часто вызывают диарею. Не принимать без врача при тяжёлой болезни почек."
         },
         "es": {
+          "about": "Mineral que ayuda a funcionar a más de 300 enzimas, entre ellas las de músculos, nervios y producción de energía. Mucha gente obtiene menos de lo recomendado con la comida.",
           "intake": "Con comida, para evitar molestias de estómago. Muchas personas lo toman por la noche. Separado de los antibióticos y la levotiroxina (ver reglas de compatibilidad).",
           "cautions": "El límite superior de magnesio de suplementos es 350 mg al día: dosis mayores (sobre todo óxido y citrato) suelen causar diarrea. No tomar sin médico con enfermedad renal grave."
         },
@@ -149,19 +161,23 @@
       ],
       "info": {
         "uk": {
-          "intake": "З їжею, якщо натщесерце нудить. Окремо від заліза, міді й антибіотиків.",
+          "about": "Мінерал, потрібний для імунітету, загоєння ран, смаку й нюху. Пастилки з цинком приймають при застуді: за деякими дослідженнями вона минає трохи швидше, але дані суперечливі.",
+          "intake": "З їжею, якщо натщесерце нудить. Окремо від заліза й антибіотиків.",
           "cautions": "Верхня межа для дорослих — 40 мг на день. Тривалий щоденний прийом більших доз (наприклад, 50 мг) може спричинити нестачу міді та знизити імунітет. Краще курсами або через день; уточніть дозу в лікаря."
         },
         "en": {
-          "intake": "With food if it makes you nauseous on an empty stomach. Keep apart from iron, copper and antibiotics.",
+          "about": "A mineral needed for immunity, wound healing, taste and smell. Zinc lozenges are taken for colds: some studies show colds pass a little faster, but results are mixed.",
+          "intake": "With food if it makes you nauseous on an empty stomach. Keep apart from iron and antibiotics.",
           "cautions": "Upper limit for adults is 40 mg a day. Long-term daily higher doses (such as 50 mg) can cause copper deficiency and weaken immunity. Better in courses or every other day; check the dose with a doctor."
         },
         "ru": {
-          "intake": "Во время еды, если натощак подташнивает. Отдельно от железа, меди и антибиотиков.",
+          "about": "Минерал, нужный для иммунитета, заживления ран, вкуса и обоняния. Пастилки с цинком принимают при простуде: по некоторым исследованиям она проходит чуть быстрее, но данные противоречивы.",
+          "intake": "Во время еды, если натощак подташнивает. Отдельно от железа и антибиотиков.",
           "cautions": "Верхний предел для взрослых — 40 мг в день. Длительный ежедневный приём больших доз (например, 50 мг) может вызвать дефицит меди и ослабить иммунитет. Лучше курсами или через день; дозу согласуйте с врачом."
         },
         "es": {
-          "intake": "Con comida si en ayunas te da náuseas. Separado del hierro, el cobre y los antibióticos.",
+          "about": "Mineral necesario para la inmunidad, la cicatrización, el gusto y el olfato. Las pastillas de zinc se toman para el resfriado: algunos estudios muestran que pasa un poco antes, pero los resultados son dispares.",
+          "intake": "Con comida si en ayunas te da náuseas. Separado del hierro y los antibióticos.",
           "cautions": "El límite superior para adultos es 40 mg al día. Tomar a diario dosis mayores durante mucho tiempo (como 50 mg) puede causar falta de cobre y debilitar las defensas. Mejor en ciclos o en días alternos; consulta la dosis con un médico."
         },
         "sources": [
@@ -184,7 +200,35 @@
         "copper",
         "cu",
         "cobre"
-      ]
+      ],
+      "info": {
+        "uk": {
+          "about": "Мінерал, потрібний організму для утворення енергії, сполучної тканини та обміну заліза. Дефіцит нечастий; одна з причин — тривалий прийом високих доз цинку.",
+          "intake": "Зазвичай достатньо міді з їжею; вона також є в багатьох мультивітамінах.",
+          "cautions": "Верхня межа для дорослих — 10 мг на день: більше може пошкодити печінку. При хворобі Вільсона мідь накопичується в організмі, тому добавки з міддю — лише за рішенням лікаря. Тривалий прийом високих доз цинку може спричинити нестачу міді."
+        },
+        "en": {
+          "about": "A mineral the body needs for energy production, connective tissue and handling iron. Deficiency is uncommon; one cause is long-term use of high-dose zinc.",
+          "intake": "Food usually provides enough; copper is also in many multivitamins.",
+          "cautions": "Upper limit for adults is 10 mg a day: more can damage the liver. In Wilson disease copper builds up in the body, so copper supplements only if a doctor says so. Long-term high-dose zinc can cause copper deficiency."
+        },
+        "ru": {
+          "about": "Минерал, нужный организму для выработки энергии, соединительной ткани и обмена железа. Дефицит нечаст; одна из причин — длительный приём высоких доз цинка.",
+          "intake": "Обычно меди достаточно с едой; она также есть во многих мультивитаминах.",
+          "cautions": "Верхний предел для взрослых — 10 мг в день: больше может повредить печень. При болезни Вильсона медь накапливается в организме, поэтому добавки с медью — только по решению врача. Длительный приём высоких доз цинка может вызвать дефицит меди."
+        },
+        "es": {
+          "about": "Mineral que el cuerpo necesita para producir energía, formar tejido conectivo y aprovechar el hierro. La falta es poco común; una causa es tomar mucho zinc durante largo tiempo.",
+          "intake": "La comida suele aportar suficiente; el cobre también está en muchos multivitamínicos.",
+          "cautions": "El límite superior para adultos es 10 mg al día: más puede dañar el hígado. En la enfermedad de Wilson el cobre se acumula en el cuerpo, así que suplementos de cobre solo si lo indica un médico. Tomar mucho zinc durante largo tiempo puede causar falta de cobre."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Copper",
+            "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
+          }
+        ]
+      }
     },
     {
       "key": "vitamin_c",
@@ -205,18 +249,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін, потрібний для колагену, загоєння ран та імунітету; він також допомагає засвоювати залізо з рослинної їжі. Регулярний прийом більшості людей не захищає від застуди, але може трохи її скоротити.",
           "intake": "З їжею або без. Великі дози краще ділити на кілька прийомів протягом дня. Разом із залізом покращує його засвоєння.",
           "cautions": "Верхня межа для дорослих — 2000 мг на день: більше може спричиняти розлад шлунка й діарею. Обережно при каменях у нирках і гемохроматозі (надлишку заліза)."
         },
         "en": {
+          "about": "A vitamin needed for collagen, wound healing and immunity; it also helps absorb iron from plant foods. Taking it regularly doesn't prevent colds for most people, but may make them slightly shorter.",
           "intake": "With or without food. Split large doses over the day. Taken with iron it improves iron absorption.",
           "cautions": "Upper limit for adults is 2000 mg a day: more can upset the stomach and cause diarrhoea. Be careful with kidney stones and haemochromatosis (iron overload)."
         },
         "ru": {
+          "about": "Витамин, нужный для коллагена, заживления ран и иммунитета; он также помогает усваивать железо из растительной пищи. Регулярный приём большинство людей от простуды не защищает, но может немного её сократить.",
           "intake": "Во время еды или без. Большие дозы лучше разделить на день. Вместе с железом улучшает его усвоение.",
           "cautions": "Верхний предел для взрослых — 2000 мг в день: больше может раздражать желудок и вызывать диарею. Осторожно при камнях в почках и гемохроматозе (избытке железа)."
         },
         "es": {
+          "about": "Vitamina necesaria para el colágeno, la cicatrización y la inmunidad; también ayuda a absorber el hierro de los vegetales. Tomarla a diario no evita los resfriados en la mayoría de personas, pero puede acortarlos un poco.",
           "intake": "Con o sin comida. Reparte las dosis grandes a lo largo del día. Tomada con hierro mejora su absorción.",
           "cautions": "El límite superior para adultos es 2000 mg al día: más puede irritar el estómago y causar diarrea. Precaución con cálculos renales y hemocromatosis (exceso de hierro)."
         },
@@ -257,18 +305,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін, що допомагає засвоювати кальцій і зберігати кістки міцними. Шкіра виробляє його на сонці, і скільки саме — залежить від пори року, часу доби та інших чинників. Найкраще рівень показує аналіз крові на 25(OH)D.",
           "intake": "З найбільшим прийомом їжі, де є жири: так засвоюється краще. Добре поєднується з магнієм і вітаміном K2.",
           "cautions": "Верхня межа для дорослих — 4000 МО на день. Тривалий прийом більших доз (наприклад, 5000 МО) варто погодити з лікарем і перевіряти рівень 25(OH)D у крові. Обережно при підвищеному кальції, каменях у нирках і саркоїдозі."
         },
         "en": {
+          "about": "A vitamin that helps the body absorb calcium and keep bones strong. The skin makes it in sunlight, and how much depends on the season, the time of day and other factors. A 25(OH)D blood test shows your level best.",
           "intake": "With the biggest meal of the day that has some fat, for better absorption. Goes well with magnesium and vitamin K2.",
           "cautions": "Upper limit for adults is 4000 IU a day. Agree long-term higher doses (such as 5000 IU) with a doctor and check your blood 25(OH)D level. Be careful with high calcium, kidney stones and sarcoidosis."
         },
         "ru": {
+          "about": "Витамин, который помогает усваивать кальций и сохранять кости крепкими. Кожа вырабатывает его на солнце, и сколько именно — зависит от времени года, времени суток и других факторов. Лучше всего уровень показывает анализ крови на 25(OH)D.",
           "intake": "С самым сытным приёмом пищи, где есть жиры, для лучшего усвоения. Хорошо сочетается с магнием и витамином K2.",
           "cautions": "Верхний предел для взрослых — 4000 МЕ в день. Длительный приём больших доз (например, 5000 МЕ) согласуйте с врачом и проверяйте уровень 25(OH)D в крови. Осторожно при высоком кальции, камнях в почках и саркоидозе."
         },
         "es": {
+          "about": "Vitamina que ayuda a absorber el calcio y mantener los huesos fuertes. La piel la produce con el sol, y la cantidad depende de la estación, la hora del día y otros factores. El análisis de sangre de 25(OH)D muestra mejor su nivel.",
           "intake": "Con la comida más abundante del día que tenga algo de grasa, para absorberla mejor. Combina bien con magnesio y vitamina K2.",
           "cautions": "El límite superior para adultos es 4000 UI al día. Acuerda con un médico dosis mayores a largo plazo (como 5000 UI) y controla el nivel de 25(OH)D en sangre. Precaución con calcio alto, cálculos renales y sarcoidosis."
         },
@@ -299,18 +351,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін, потрібний для згортання крові; також бере участь в обміні речовин у кістках. K1 надходить переважно із зеленого листя, K2 — з ферментованих і тваринних продуктів.",
           "intake": "З їжею, де є жири (жиророзчинний вітамін). Часто поєднують із вітаміном D.",
           "cautions": "Якщо приймаєте варфарин — не починайте й не кидайте вітамін K без лікаря: він змінює дію варфарину. Для прямих антикоагулянтів (ривароксабан, апіксабан) такої взаємодії немає."
         },
         "en": {
+          "about": "A vitamin needed for blood clotting and involved in bone metabolism. K1 comes mostly from green leafy vegetables, K2 from fermented and animal foods.",
           "intake": "With a meal that has some fat (fat-soluble vitamin). Often combined with vitamin D.",
           "cautions": "If you take warfarin, don't start or stop vitamin K without your doctor: it changes how warfarin works. Direct anticoagulants (rivaroxaban, apixaban) don't have this interaction."
         },
         "ru": {
+          "about": "Витамин, нужный для свёртывания крови; также участвует в обмене веществ в костях. K1 поступает в основном из зелёных листовых овощей, K2 — из ферментированных и животных продуктов.",
           "intake": "Во время еды с жирами (жирорастворимый витамин). Часто сочетают с витамином D.",
           "cautions": "Если принимаете варфарин — не начинайте и не бросайте витамин K без врача: он меняет действие варфарина. У прямых антикоагулянтов (ривароксабан, апиксабан) такого взаимодействия нет."
         },
         "es": {
+          "about": "Vitamina necesaria para la coagulación de la sangre que también participa en el metabolismo óseo. La K1 viene sobre todo de verduras de hoja verde, la K2 de alimentos fermentados y de origen animal.",
           "intake": "Con una comida que tenga algo de grasa (vitamina liposoluble). Suele combinarse con vitamina D.",
           "cautions": "Si toma warfarina, no empiece ni deje la vitamina K sin su médico: cambia el efecto de la warfarina. Los anticoagulantes directos (rivaroxabán, apixabán) no tienen esta interacción."
         },
@@ -343,18 +399,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Жири, що входять до оболонки кожної клітини: EPA і DHA надходять з риби й морепродуктів, ALA — з рослинних олій, як-от лляна. Більше EPA і DHA знижує тригліцериди. Риба в раціоні пов'язана зі здоров'ям серця, але не доведено, що добавки захищають від хвороб серця.",
           "intake": "З їжею, де є жири: так краще засвоюється й менше відрижки «рибою».",
           "cautions": "Високі дози можуть посилювати кровоточивість, особливо разом із варфарином. Перед операцією скажіть лікарю, що приймаєте. При алергії на рибу — обережно."
         },
         "en": {
+          "about": "Fats that are part of the membrane around every cell: EPA and DHA come from fish and seafood, ALA from plant oils such as flaxseed. More EPA and DHA lowers triglycerides. Eating fish is linked to heart health, but supplements haven't been shown to protect against heart disease.",
           "intake": "With a meal that has some fat: better absorbed and fewer fishy burps.",
           "cautions": "High doses may increase bleeding, especially with warfarin. Tell your doctor before surgery. Be careful with a fish allergy."
         },
         "ru": {
+          "about": "Жиры, входящие в оболочку каждой клетки: EPA и DHA поступают из рыбы и морепродуктов, ALA — из растительных масел, например льняного. Больше EPA и DHA снижает триглицериды. Рыба в рационе связана со здоровьем сердца, но не доказано, что добавки защищают от болезней сердца.",
           "intake": "Во время еды с жирами: так лучше усваивается и меньше «рыбной» отрыжки.",
           "cautions": "Высокие дозы могут усиливать кровоточивость, особенно с варфарином. Перед операцией скажите врачу, что принимаете. При аллергии на рыбу — осторожно."
         },
         "es": {
+          "about": "Grasas que forman parte de la membrana de cada célula: el EPA y el DHA vienen del pescado y el marisco, el ALA de aceites vegetales como el de linaza. Más EPA y DHA baja los triglicéridos. Comer pescado se asocia a un corazón sano, pero no se ha demostrado que los suplementos protejan de las enfermedades del corazón.",
           "intake": "Con una comida que tenga algo de grasa: se absorbe mejor y hay menos eructos a pescado.",
           "cautions": "Las dosis altas pueden aumentar el sangrado, sobre todo con warfarina. Avise a su médico antes de una cirugía. Cuidado si es alérgico al pescado."
         },
@@ -362,6 +422,14 @@
           {
             "name": "NIH ODS: Omega-3 fatty acids",
             "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Omega-3 (consumer)",
+            "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+          },
+          {
+            "name": "NCCIH: Omega-3 supplements and heart disease",
+            "url": "https://www.nccih.nih.gov/health/tips/things-to-know-about-omegas-for-heart-disease"
           }
         ]
       }
@@ -462,18 +530,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Рослинний флавоноїд, що є в цибулі, яблуках і чаї. Його продають «від алергії» та для спорту, але досліджень на людях мало, і їхні результати суперечливі.",
           "intake": "З їжею, що містить жири: так засвоюється краще. Типово 500–1000 мг на день. Окремо від заліза щонайменше на 2 години.",
           "cautions": "Без лікаря не приймати при хворобах нирок: дуже великі дози шкодили ниркам. Під час вагітності й годування безпека не вивчена. Може змінювати дію деяких ліків (зокрема антибіотиків-хінолонів і циклоспорину): якщо приймаєте рецептурні ліки, порадьтеся з лікарем."
         },
         "en": {
+          "about": "A plant flavonoid found in onions, apples and tea. It is sold for allergies and exercise, but human studies are few and their results are mixed.",
           "intake": "With a meal that has some fat, which helps absorption. Usually 500–1000 mg a day. Keep at least 2 hours away from iron.",
           "cautions": "Avoid without a doctor if you have kidney disease: very high doses have harmed the kidneys. Safety in pregnancy and breastfeeding is unknown. May change how some drugs work (including quinolone antibiotics and ciclosporin): ask a doctor if you take prescription drugs."
         },
         "ru": {
+          "about": "Растительный флавоноид, который есть в луке, яблоках и чае. Его продают «от аллергии» и для спорта, но исследований на людях мало, и их результаты противоречивы.",
           "intake": "Во время еды с жирами: так он лучше усваивается. Обычно 500–1000 мг в день. Не менее чем за 2 часа до или после железа.",
           "cautions": "Не принимать без врача при болезнях почек: очень высокие дозы вредили почкам. Безопасность при беременности и кормлении грудью неизвестна. Может менять действие некоторых лекарств (включая антибиотики-хинолоны и циклоспорин): спросите врача, если принимаете рецептурные препараты."
         },
         "es": {
+          "about": "Flavonoide vegetal presente en la cebolla, la manzana y el té. Se vende para alergias y deporte, pero hay pocos estudios en personas y sus resultados son contradictorios.",
           "intake": "Con una comida que tenga algo de grasa, que ayuda a absorberla. Normalmente 500–1000 mg al día. Al menos 2 horas separada del hierro.",
           "cautions": "No tomar sin médico si tienes enfermedad renal: dosis muy altas han dañado los riñones. Se desconoce su seguridad en el embarazo y la lactancia. Puede cambiar el efecto de algunos fármacos (incluidos los antibióticos quinolonas y la ciclosporina): consulta a un médico si tomas medicamentos con receta."
         },
@@ -506,18 +578,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Трава з аюрведичної медицини, яку рекламують від стресу, тривоги та для сну. Деякі препарати можуть допомагати при стресі й безсонні; вплив на тривогу неясний. Дослідження невеликі, безпечність тривалого прийому невідома.",
           "intake": "Зазвичай 300–600 мг екстракту кореня на день, з їжею; багато хто приймає ввечері. Курсами до 3 місяців: безпеку довшого прийому не досліджено.",
           "cautions": "Не приймати під час вагітності. Обережно при хворобах щитоподібної залози (може підвищувати рівень її гормонів), автоімунних хворобах і хворобах печінки (описані рідкісні випадки ураження печінки). Може посилювати дію снодійних і заспокійливих, а також ліків від діабету й тиску."
         },
         "en": {
+          "about": "A herb from Ayurvedic medicine, promoted for stress, anxiety and sleep. Some preparations may help with stress and sleep; the effect on anxiety is unclear. Studies are small, and long-term safety is unknown.",
           "intake": "Usually 300–600 mg of root extract a day, with food; many take it in the evening. Use in courses of up to 3 months: longer use hasn't been studied.",
           "cautions": "Don't take during pregnancy. Be careful with thyroid disease (it may raise thyroid hormone levels), autoimmune disease and liver disease (rare cases of liver injury are reported). May add to the effect of sleeping pills and sedatives and of drugs for diabetes and blood pressure."
         },
         "ru": {
+          "about": "Трава из аюрведической медицины, которую рекламируют от стресса, тревоги и для сна. Некоторые препараты могут помогать при стрессе и бессоннице; влияние на тревогу неясно. Исследования небольшие, безопасность длительного приёма неизвестна.",
           "intake": "Обычно 300–600 мг экстракта корня в день, во время еды; многие принимают вечером. Курсами до 3 месяцев: более долгий приём не изучен.",
           "cautions": "Не принимать при беременности. Осторожно при болезнях щитовидной железы (может повышать уровень её гормонов), аутоиммунных болезнях и болезнях печени (описаны редкие случаи повреждения печени). Может усиливать действие снотворных и успокоительных, а также лекарств от диабета и давления."
         },
         "es": {
+          "about": "Hierba de la medicina ayurvédica que se promociona para el estrés, la ansiedad y el sueño. Algunos preparados pueden ayudar con el estrés y el sueño; el efecto sobre la ansiedad no está claro. Los estudios son pequeños y se desconoce su seguridad a largo plazo.",
           "intake": "Normalmente 300–600 mg de extracto de raíz al día, con comida; muchas personas la toman por la noche. En ciclos de hasta 3 meses: no se ha estudiado un uso más largo.",
           "cautions": "No tomar durante el embarazo. Precaución con enfermedades de tiroides (puede subir las hormonas tiroideas), autoinmunes y del hígado (se han descrito casos raros de daño hepático). Puede sumarse al efecto de somníferos y sedantes, y de fármacos para la diabetes y la tensión."
         },
@@ -550,18 +626,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Речовина, яку організм виробляє сам; вона потрібна клітинам для утворення енергії. Її приймають при хворобах серця, але результати неоднозначні, а полегшення м'язового болю від статинів дослідження не підтверджують.",
           "intake": "З їжею, що містить жири: Q10 жиророзчинний. Типово 100–200 мг на день; дозу понад 100 мг краще розділити на два прийоми. Вранці або вдень: у деяких людей увечері заважає сну.",
           "cautions": "Може послаблювати дію варфарину. Може трохи знижувати тиск і цукор крові. Даних про безпеку під час вагітності недостатньо."
         },
         "en": {
+          "about": "A substance the body makes itself; cells need it to produce energy. It is taken for heart conditions, but results are inconclusive, and studies don't show that it relieves muscle pain from statins.",
           "intake": "With a meal that has some fat: CoQ10 is fat-soluble. Usually 100–200 mg a day; split doses above 100 mg in two. Morning or daytime: for some people it disturbs sleep in the evening.",
           "cautions": "May weaken the effect of warfarin. May slightly lower blood pressure and blood sugar. Not enough data on safety in pregnancy."
         },
         "ru": {
+          "about": "Вещество, которое организм вырабатывает сам; оно нужно клеткам для выработки энергии. Его принимают при болезнях сердца, но результаты неоднозначны, а облегчение мышечной боли от статинов исследования не подтверждают.",
           "intake": "Во время еды с жирами: Q10 жирорастворим. Обычно 100–200 мг в день; дозу больше 100 мг разделите на два приёма. Утром или днём: у некоторых вечером мешает сну.",
           "cautions": "Может ослаблять действие варфарина. Может немного снижать давление и сахар в крови. Недостаточно данных о безопасности при беременности."
         },
         "es": {
+          "about": "Sustancia que el cuerpo produce por sí mismo; las células la necesitan para obtener energía. Se toma para problemas del corazón, pero los resultados no son concluyentes, y los estudios no muestran que alivie el dolor muscular por estatinas.",
           "intake": "Con una comida que tenga algo de grasa: la CoQ10 es liposoluble. Normalmente 100–200 mg al día; divide en dos las dosis de más de 100 mg. Por la mañana o de día: a algunas personas les quita el sueño por la noche.",
           "cautions": "Puede reducir el efecto de la warfarina. Puede bajar un poco la tensión y el azúcar en sangre. No hay datos suficientes sobre su seguridad en el embarazo."
         },
@@ -593,18 +673,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Речовина з чорного перцю. Її додають у деякі добавки з куркуміном, щоб куркумін краще засвоювався. Вона також може сповільнювати виведення деяких ліків.",
           "intake": "Екстракт чорного перцю (BioPerine), який додають у добавки, щоб вони краще засвоювались (зокрема куркумін і Q10).",
           "cautions": "Підсилює засвоєння не лише добавок, а й деяких ліків (наприклад, фенітоїну, пропранололу, теофіліну), тож їх рівень у крові може зрости. Якщо приймаєте рецептурні ліки, порадьтеся з лікарем."
         },
         "en": {
+          "about": "A compound from black pepper. It is added to some curcumin supplements to increase how much curcumin is absorbed. It can also slow the breakdown of some medicines.",
           "intake": "Black pepper extract (BioPerine) added to supplements to improve absorption (for example of curcumin and CoQ10).",
           "cautions": "Boosts absorption not only of supplements but also of some drugs (such as phenytoin, propranolol and theophylline), so their blood levels may rise. Ask a doctor if you take prescription drugs."
         },
         "ru": {
+          "about": "Вещество из чёрного перца. Его добавляют в некоторые добавки с куркумином, чтобы куркумин лучше усваивался. Оно также может замедлять выведение некоторых лекарств.",
           "intake": "Экстракт чёрного перца (BioPerine), который добавляют в добавки для лучшего усвоения (например, куркумина и коэнзима Q10).",
           "cautions": "Усиливает всасывание не только добавок, но и некоторых лекарств (например, фенитоина, пропранолола и теофиллина), поэтому их уровень в крови может вырасти. Спросите врача, если принимаете рецептурные препараты."
         },
         "es": {
+          "about": "Compuesto de la pimienta negra. Se añade a algunos suplementos de curcumina para que se absorba mejor. También puede frenar la eliminación de algunos medicamentos.",
           "intake": "Extracto de pimienta negra (BioPerine) que se añade a los suplementos para mejorar la absorción (por ejemplo, de curcumina y CoQ10).",
           "cautions": "Aumenta la absorción no solo de suplementos, sino también de algunos fármacos (como fenitoína, propranolol y teofilina), por lo que su nivel en sangre puede subir. Consulta a un médico si tomas medicamentos con receta."
         },
@@ -631,18 +715,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Головна активна речовина куркуми. Її приймають від болю в суглобах і запалення, але надійних доказів мало, а сама по собі вона погано засвоюється.",
           "intake": "З їжею, що містить жири; з піперином засвоюється в рази краще. Типово 500–1000 мг на день. Окремо від заліза щонайменше на 2 години.",
           "cautions": "Не приймати при жовчнокам'яній хворобі чи непрохідності жовчних проток. Обережно з ліками, що розріджують кров (варфарин, аспірин): підвищує ризик кровотечі. Припиніть за 2 тижні до операції. Може знижувати засвоєння заліза. Описані рідкісні випадки ураження печінки. Під час вагітності лише в кількостях, як у їжі."
         },
         "en": {
+          "about": "The main active compound of turmeric. It is taken for joint pain and inflammation, but reliable evidence is limited, and on its own it is poorly absorbed.",
           "intake": "With a meal that has some fat; with piperine it is absorbed many times better. Usually 500–1000 mg a day. Keep at least 2 hours away from iron.",
           "cautions": "Don't take with gallstones or a blocked bile duct. Be careful with blood thinners (warfarin, aspirin): it raises the risk of bleeding. Stop 2 weeks before surgery. May lower iron absorption. Rare cases of liver injury are reported. In pregnancy, only food amounts."
         },
         "ru": {
+          "about": "Главное активное вещество куркумы. Его принимают от боли в суставах и воспаления, но надёжных доказательств мало, а сам по себе он плохо усваивается.",
           "intake": "Во время еды с жирами; с пиперином усваивается во много раз лучше. Обычно 500–1000 мг в день. Не менее чем за 2 часа до или после железа.",
           "cautions": "Не принимать при камнях в желчном пузыре или закупорке желчных протоков. Осторожно с препаратами, разжижающими кровь (варфарин, аспирин): повышает риск кровотечения. Прекратить за 2 недели до операции. Может снижать усвоение железа. Описаны редкие случаи повреждения печени. При беременности — только в количествах, как в еде."
         },
         "es": {
+          "about": "Principal compuesto activo de la cúrcuma. Se toma para el dolor articular y la inflamación, pero las pruebas fiables son escasas y por sí sola se absorbe mal.",
           "intake": "Con una comida que tenga algo de grasa; con piperina se absorbe muchas veces mejor. Normalmente 500–1000 mg al día. Al menos 2 horas separada del hierro.",
           "cautions": "No tomar con cálculos biliares u obstrucción de las vías biliares. Precaución con anticoagulantes (warfarina, aspirina): aumenta el riesgo de sangrado. Suspender 2 semanas antes de una cirugía. Puede reducir la absorción del hierro. Se han descrito casos raros de daño hepático. En el embarazo, solo en cantidades de alimento."
         },
@@ -673,18 +761,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Амінокислота, яку організм виробляє сам; важливе «паливо» для клітин, зокрема в кишківнику. Популярна для набору м'язів, але дані не показують, що вона збільшує м'язову масу чи силу.",
           "intake": "Можна натщесерце або між прийомами їжі, з водою чи соком. Типово від 500 мг до 5 г на день. Зазвичай добре переноситься.",
           "cautions": "Без лікаря не приймати при тяжких хворобах печінки (цироз, печінкова енцефалопатія) і нирок. Обережно при епілепсії й біполярному розладі."
         },
         "en": {
+          "about": "An amino acid the body makes itself and a major fuel for cells, including in the gut. It is popular for building muscle, but evidence doesn't show it increases muscle mass or strength.",
           "intake": "On an empty stomach or between meals, with water or juice. Usually 500 mg to 5 g a day. Generally well tolerated.",
           "cautions": "Avoid without a doctor with severe liver disease (cirrhosis, hepatic encephalopathy) or kidney disease. Be careful with epilepsy and bipolar disorder."
         },
         "ru": {
+          "about": "Аминокислота, которую организм вырабатывает сам; важное «топливо» для клеток, в том числе в кишечнике. Популярна для набора мышц, но данные не показывают, что она увеличивает мышечную массу или силу.",
           "intake": "Натощак или между приёмами пищи, с водой или соком. Обычно от 500 мг до 5 г в день. Как правило, хорошо переносится.",
           "cautions": "Не принимать без врача при тяжёлых болезнях печени (цирроз, печёночная энцефалопатия) или почек. Осторожно при эпилепсии и биполярном расстройстве."
         },
         "es": {
+          "about": "Aminoácido que el cuerpo produce por sí mismo y una fuente importante de energía para las células, también en el intestino. Es popular para ganar músculo, pero las pruebas no muestran que aumente la masa o la fuerza muscular.",
           "intake": "En ayunas o entre comidas, con agua o zumo. Normalmente de 500 mg a 5 g al día. Suele tolerarse bien.",
           "cautions": "No tomar sin médico con enfermedad hepática grave (cirrosis, encefalopatía hepática) o renal. Precaución con epilepsia y trastorno bipolar."
         },
@@ -719,18 +811,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Антиоксидант, який організм виробляє сам. Найчастіше його приймають при ураженні нервів при діабеті (нейропатії); деякі дослідження свідчать, що він може допомагати, але результати суперечливі.",
           "intake": "Натщесерце: за 30–60 хвилин до їжі або через 2 години після, бо їжа знижує засвоєння. Бажано окремо від мінералів (залізо, магній, цинк). Типово 150–600 мг на день.",
           "cautions": "Може знижувати цукор крові: обережно при діабеті й прийомі ліків від нього. Може впливати на гормони щитоподібної залози. Даних про безпеку під час вагітності недостатньо."
         },
         "en": {
+          "about": "An antioxidant the body makes itself. It is mostly taken for nerve symptoms in diabetes (neuropathy); some trials suggest it may help, but results are mixed.",
           "intake": "On an empty stomach: 30–60 minutes before a meal or 2 hours after, as food lowers absorption. Best taken apart from minerals (iron, magnesium, zinc). Usually 150–600 mg a day.",
           "cautions": "May lower blood sugar: be careful with diabetes and diabetes drugs. May affect thyroid hormones. Not enough data on safety in pregnancy."
         },
         "ru": {
+          "about": "Антиоксидант, который организм вырабатывает сам. Чаще всего его принимают при поражении нервов при диабете (нейропатии); некоторые исследования говорят, что он может помогать, но результаты противоречивы.",
           "intake": "Натощак: за 30–60 минут до еды или через 2 часа после, потому что еда снижает усвоение. Лучше отдельно от минералов (железа, магния, цинка). Обычно 150–600 мг в день.",
           "cautions": "Может снижать сахар в крови: осторожно при диабете и лекарствах от диабета. Может влиять на гормоны щитовидной железы. Недостаточно данных о безопасности при беременности."
         },
         "es": {
+          "about": "Antioxidante que el cuerpo produce por sí mismo. Se toma sobre todo para los síntomas de los nervios en la diabetes (neuropatía); algunos ensayos sugieren que puede ayudar, pero los resultados son contradictorios.",
           "intake": "En ayunas: 30–60 minutos antes de comer o 2 horas después, porque la comida reduce la absorción. Mejor separado de los minerales (hierro, magnesio, zinc). Normalmente 150–600 mg al día.",
           "cautions": "Puede bajar el azúcar en sangre: precaución con diabetes y fármacos para la diabetes. Puede afectar a las hormonas tiroideas. No hay datos suficientes sobre su seguridad en el embarazo."
         },
@@ -769,18 +865,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін, потрібний нервам і еритроцитам; у природі він є лише в тваринній їжі. Його частіше бракує веганам, літнім людям і тим, хто довго приймає метформін або ліки від печії.",
           "intake": "Будь-коли, з їжею або без. Добре засвоюється й у таблетках для розсмоктування.",
           "cautions": "Верхньої межі немає: надлишок виводиться. Метформін і препарати від печії (омепразол тощо) при довгому прийомі знижують рівень B12 — варто перевіряти аналізи."
         },
         "en": {
+          "about": "A vitamin needed for nerves and red blood cells; it occurs naturally only in animal foods. Vegans, older people and people on long-term metformin or heartburn drugs lack it more often.",
           "intake": "Any time, with or without food. Chewable and sublingual forms work too.",
           "cautions": "No upper limit: the excess is excreted. Long-term metformin or heartburn drugs (omeprazole etc.) lower B12 levels — worth checking blood tests."
         },
         "ru": {
+          "about": "Витамин, нужный нервам и эритроцитам; в природе он есть только в животной пище. Его чаще не хватает веганам, пожилым людям и тем, кто долго принимает метформин или лекарства от изжоги.",
           "intake": "В любое время, с едой или без. Хорошо усваивается и в таблетках для рассасывания.",
           "cautions": "Верхнего предела нет: избыток выводится. Метформин и препараты от изжоги (омепразол и др.) при долгом приёме снижают уровень B12 — стоит проверять анализы."
         },
         "es": {
+          "about": "Vitamina necesaria para los nervios y los glóbulos rojos; de forma natural solo está en alimentos de origen animal. Falta más a menudo en veganos, personas mayores y quienes toman mucho tiempo metformina o fármacos para la acidez.",
           "intake": "En cualquier momento, con o sin comida. Las formas masticables y sublinguales también sirven.",
           "cautions": "No hay límite superior: el exceso se elimina. La metformina o los fármacos para la acidez (omeprazol, etc.) a largo plazo bajan la B12: conviene hacerse análisis."
         },
@@ -815,18 +915,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін групи B, потрібний для росту клітин і синтезу ДНК. Фолієва кислота до і на початку вагітності знижує ризик вад нервової трубки в дитини.",
           "intake": "Будь-коли, з їжею або без. При плануванні вагітності — за порадою лікаря заздалегідь.",
           "cautions": "Верхня межа синтетичної фолієвої кислоти — 1000 мкг на день. Великі дози можуть маскувати дефіцит B12. З метотрексатом — лише за схемою лікаря."
         },
         "en": {
+          "about": "A B vitamin needed for cell growth and making DNA. Folic acid before and in early pregnancy lowers the risk of neural tube defects in the baby.",
           "intake": "Any time, with or without food. When planning a pregnancy, start in advance as your doctor advises.",
           "cautions": "Upper limit of synthetic folic acid is 1000 mcg a day. High doses can mask B12 deficiency. With methotrexate, only as your doctor prescribes."
         },
         "ru": {
+          "about": "Витамин группы B, нужный для роста клеток и синтеза ДНК. Фолиевая кислота до и в начале беременности снижает риск пороков нервной трубки у ребёнка.",
           "intake": "В любое время, с едой или без. При планировании беременности — заранее, по совету врача.",
           "cautions": "Верхний предел синтетической фолиевой кислоты — 1000 мкг в день. Большие дозы могут маскировать дефицит B12. С метотрексатом — только по схеме врача."
         },
         "es": {
+          "about": "Vitamina del grupo B necesaria para el crecimiento de las células y la formación del ADN. El ácido fólico antes y al inicio del embarazo reduce el riesgo de defectos del tubo neural en el bebé.",
           "intake": "En cualquier momento, con o sin comida. Si planea un embarazo, empiece con antelación según le indique su médico.",
           "cautions": "El límite superior del ácido fólico sintético es 1000 mcg al día. Las dosis altas pueden ocultar un déficit de B12. Con metotrexato, solo según lo indique su médico."
         },
@@ -862,18 +966,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін групи B, що допомагає засвоювати білок і потрібен нервовій системі. Ізольований дефіцит нечастий. Лікарі іноді радять його при нудоті під час вагітності, хоча дані суперечливі.",
           "intake": "Будь-коли, з їжею або без. Часто входить у комплекси з магнієм.",
           "cautions": "Верхня межа — 100 мг на день. Тривалий прийом великих доз може пошкоджувати нерви (оніміння, поколювання). Перевіряйте, скільки B6 у всіх ваших комплексах разом."
         },
         "en": {
+          "about": "A B vitamin that helps the body use protein and is needed for the nervous system. Deficiency on its own is uncommon. Doctors sometimes recommend it for nausea in pregnancy, though the evidence is mixed.",
           "intake": "Any time, with or without food. Often combined with magnesium.",
           "cautions": "Upper limit is 100 mg a day. Long-term high doses can damage nerves (numbness, tingling). Add up B6 across all your multi-products."
         },
         "ru": {
+          "about": "Витамин группы B, который помогает усваивать белок и нужен нервной системе. Изолированный дефицит нечаст. Врачи иногда советуют его при тошноте во время беременности, хотя данные противоречивы.",
           "intake": "В любое время, с едой или без. Часто входит в комплексы с магнием.",
           "cautions": "Верхний предел — 100 мг в день. Длительный приём больших доз может повреждать нервы (онемение, покалывание). Считайте B6 во всех ваших комплексах вместе."
         },
         "es": {
+          "about": "Vitamina del grupo B que ayuda a aprovechar las proteínas y es necesaria para el sistema nervioso. La falta aislada es poco común. A veces los médicos la recomiendan para las náuseas del embarazo, aunque las pruebas son contradictorias.",
           "intake": "En cualquier momento, con o sin comida. Suele combinarse con magnesio.",
           "cautions": "El límite superior es 100 mg al día. Las dosis altas prolongadas pueden dañar los nervios (entumecimiento, hormigueo). Sume la B6 de todos sus multivitamínicos."
         },
@@ -901,18 +1009,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін групи B, що допомагає засвоювати жири, вуглеводи й білки. Його продають для волосся й нігтів, але доказів користі без дефіциту мало. Великі дози можуть спотворювати аналізи, зокрема на гормони щитоподібної залози.",
           "intake": "Будь-коли, з їжею або без.",
           "cautions": "Високі дози біотину спотворюють результати аналізів (гормони щитоподібної залози, тропонін). Скажіть лікарю й лабораторії, що приймаєте біотин, і запитайте, за скільки днів до аналізу його зупинити."
         },
         "en": {
+          "about": "A B vitamin that helps the body process fats, sugars and proteins. It is sold for hair and nails, but evidence of benefit in people who aren't deficient is weak. High doses can distort lab tests, including thyroid tests.",
           "intake": "Any time, with or without food.",
           "cautions": "High-dose biotin skews lab tests (thyroid hormones, troponin). Tell your doctor and the lab you take biotin and ask how many days before the test to stop it."
         },
         "ru": {
+          "about": "Витамин группы B, который помогает усваивать жиры, углеводы и белки. Его продают для волос и ногтей, но доказательств пользы без дефицита мало. Большие дозы могут искажать анализы, в том числе на гормоны щитовидной железы.",
           "intake": "В любое время, с едой или без.",
           "cautions": "Высокие дозы биотина искажают результаты анализов (гормоны щитовидной железы, тропонин). Скажите врачу и лаборатории, что принимаете биотин, и спросите, за сколько дней до анализа его остановить."
         },
         "es": {
+          "about": "Vitamina del grupo B que ayuda a procesar grasas, azúcares y proteínas. Se vende para el pelo y las uñas, pero hay pocas pruebas de beneficio si no hay carencia. Las dosis altas pueden alterar análisis, incluidos los de tiroides.",
           "intake": "En cualquier momento, con o sin comida.",
           "cautions": "La biotina en dosis altas altera los análisis (hormonas tiroideas, troponina). Avise a su médico y al laboratorio y pregunte cuántos días antes del análisis debe dejarla."
         },
@@ -948,18 +1060,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Жиророзчинна речовина, що діє як антиоксидант. У здорових людей дефіцит дуже рідкісний. Дослідження не показують, що добавки запобігають хворобам серця чи раку, а в одному великому дослідженні вони підвищили ризик раку простати в чоловіків.",
           "intake": "З їжею, де є жири (жиророзчинний вітамін).",
           "cautions": "Верхня межа — 1000 мг (≈1500 МО природної форми) на день. Великі дози можуть посилювати кровоточивість, особливо з антикоагулянтами й антиагрегантами."
         },
         "en": {
+          "about": "A fat-soluble nutrient that acts as an antioxidant. Deficiency is very rare in healthy people. Studies don't show that supplements prevent heart disease or cancer, and in one large study they raised the risk of prostate cancer in men.",
           "intake": "With a meal that has some fat (fat-soluble vitamin).",
           "cautions": "Upper limit is 1000 mg (≈1500 IU natural form) a day. High doses may increase bleeding, especially with anticoagulants and antiplatelet drugs."
         },
         "ru": {
+          "about": "Жирорастворимое вещество, действующее как антиоксидант. У здоровых людей дефицит очень редок. Исследования не показывают, что добавки предотвращают болезни сердца или рак, а в одном большом исследовании они повысили риск рака простаты у мужчин.",
           "intake": "Во время еды с жирами (жирорастворимый витамин).",
           "cautions": "Верхний предел — 1000 мг (≈1500 МЕ природной формы) в день. Большие дозы могут усиливать кровоточивость, особенно с антикоагулянтами и антиагрегантами."
         },
         "es": {
+          "about": "Nutriente liposoluble que actúa como antioxidante. La carencia es muy rara en personas sanas. Los estudios no muestran que los suplementos prevengan las enfermedades del corazón ni el cáncer, y en un gran estudio aumentaron el riesgo de cáncer de próstata en hombres.",
           "intake": "Con una comida que tenga algo de grasa (vitamina liposoluble).",
           "cautions": "El límite superior es 1000 mg (≈1500 UI de forma natural) al día. Las dosis altas pueden aumentar el sangrado, sobre todo con anticoagulantes y antiagregantes."
         },
@@ -967,6 +1083,10 @@
           {
             "name": "NIH ODS: Vitamin E",
             "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Vitamin E (consumer)",
+            "url": "https://ods.od.nih.gov/factsheets/VitaminE-Consumer/"
           }
         ]
       }
@@ -994,18 +1114,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Вітамін, потрібний для зору, імунітету, росту й репродукції. Готовим він надходить з тваринних продуктів, а з рослин — як бета-каротин, який організм перетворює. Дефіцит рідкісний у США, але поширений у багатьох бідних країнах.",
           "intake": "З їжею, де є жири (жиророзчинний вітамін).",
           "cautions": "Верхня межа готового вітаміну A (ретинолу) — 3000 мкг (10 000 МО) на день. Надлишок шкодить печінці й кісткам, а у вагітних — плоду. Курцям не варто приймати великі дози бета-каротину."
         },
         "en": {
+          "about": "A vitamin needed for vision, immunity, growth and reproduction. It comes ready-made from animal foods and as beta-carotene from plants, which the body converts. Deficiency is rare in the US but common in many low-income countries.",
           "intake": "With a meal that has some fat (fat-soluble vitamin).",
           "cautions": "Upper limit of preformed vitamin A (retinol) is 3000 mcg (10,000 IU) a day. Too much harms the liver and bones, and the baby in pregnancy. Smokers should avoid high-dose beta-carotene."
         },
         "ru": {
+          "about": "Витамин, нужный для зрения, иммунитета, роста и репродукции. В готовом виде он поступает из животных продуктов, а из растений — как бета-каротин, который организм превращает в витамин. Дефицит редок в США, но распространён во многих бедных странах.",
           "intake": "Во время еды с жирами (жирорастворимый витамин).",
           "cautions": "Верхний предел готового витамина A (ретинола) — 3000 мкг (10 000 МЕ) в день. Избыток вредит печени и костям, а у беременных — плоду. Курящим не стоит принимать большие дозы бета-каротина."
         },
         "es": {
+          "about": "Vitamina necesaria para la vista, las defensas, el crecimiento y la reproducción. Llega ya formada en alimentos de origen animal y como betacaroteno en plantas, que el cuerpo convierte. La carencia es rara en EE. UU., pero común en muchos países de bajos ingresos.",
           "intake": "Con una comida que tenga algo de grasa (vitamina liposoluble).",
           "cautions": "El límite superior de vitamina A preformada (retinol) es 3000 mcg (10 000 UI) al día. El exceso daña el hígado y los huesos, y al bebé en el embarazo. Los fumadores deben evitar dosis altas de betacaroteno."
         },
@@ -1034,18 +1158,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Необхідний мінерал, що входить до селенопротеїнів, зокрема антиоксидантних ферментів, і потрібен для гормонів щитоподібної залози. Більшість людей у США отримують його достатньо з їжею; дослідження не показали, що добавки запобігають раку чи хворобам серця.",
           "intake": "Будь-коли, з їжею або без.",
           "cautions": "Верхня межа — 400 мкг на день. Надлишок дає ламкість нігтів і волосся, часниковий запах з рота. Враховуйте селен у мультивітамінах."
         },
         "en": {
+          "about": "An essential mineral that is part of selenoproteins, including antioxidant enzymes, and is needed to make thyroid hormones. Most people in the US get enough from food; trials haven't shown that supplements prevent cancer or heart disease.",
           "intake": "Any time, with or without food.",
           "cautions": "Upper limit is 400 mcg a day. Too much causes brittle hair and nails and garlic breath. Count the selenium in your multivitamins too."
         },
         "ru": {
+          "about": "Необходимый минерал, входящий в селенопротеины, в том числе антиоксидантные ферменты, и нужный для гормонов щитовидной железы. Большинство людей в США получают его достаточно с едой; исследования не показали, что добавки предотвращают рак или болезни сердца.",
           "intake": "В любое время, с едой или без.",
           "cautions": "Верхний предел — 400 мкг в день. Избыток даёт ломкость ногтей и волос, чесночный запах изо рта. Учитывайте селен в мультивитаминах."
         },
         "es": {
+          "about": "Mineral esencial que forma parte de las selenoproteínas, como algunas enzimas antioxidantes, y que se necesita para las hormonas tiroideas. La mayoría de la gente en EE. UU. obtiene suficiente con la comida; los ensayos no han mostrado que los suplementos prevengan el cáncer ni las enfermedades del corazón.",
           "intake": "En cualquier momento, con o sin comida.",
           "cautions": "El límite superior es 400 mcg al día. El exceso causa pelo y uñas frágiles y aliento a ajo. Cuente también el selenio de sus multivitamínicos."
         },
@@ -1077,18 +1205,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Мінерал, з якого щитоподібна залоза робить свої гормони. Під час вагітності й годування груддю потреба зростає, і Американська тиреоїдна асоціація радить тоді добавку йоду.",
           "intake": "Будь-коли, з їжею або без.",
           "cautions": "Верхня межа — 1100 мкг на день. При хворобах щитоподібної залози (вузли, тиреоїдит, гіпертиреоз) — лише за порадою ендокринолога. Добавки з келпу можуть містити дуже багато йоду."
         },
         "en": {
+          "about": "A mineral the thyroid uses to make its hormones. The need grows in pregnancy and breastfeeding, and the American Thyroid Association recommends an iodine supplement then.",
           "intake": "Any time, with or without food.",
           "cautions": "Upper limit is 1100 mcg a day. With thyroid disease (nodules, thyroiditis, hyperthyroidism) only on an endocrinologist's advice. Kelp products can contain a lot of iodine."
         },
         "ru": {
+          "about": "Минерал, из которого щитовидная железа делает свои гормоны. Во время беременности и кормления грудью потребность растёт, и Американская тиреоидная ассоциация советует тогда добавку йода.",
           "intake": "В любое время, с едой или без.",
           "cautions": "Верхний предел — 1100 мкг в день. При болезнях щитовидной железы (узлы, тиреоидит, гипертиреоз) — только по совету эндокринолога. Добавки из келпа могут содержать очень много йода."
         },
         "es": {
+          "about": "Mineral que la tiroides usa para fabricar sus hormonas. La necesidad aumenta en el embarazo y la lactancia, y la Asociación Americana de Tiroides recomienda entonces un suplemento de yodo.",
           "intake": "En cualquier momento, con o sin comida.",
           "cautions": "El límite superior es 1100 mcg al día. Con enfermedad tiroidea (nódulos, tiroiditis, hipertiroidismo), solo por consejo del endocrinólogo. Los productos de kelp pueden tener mucho yodo."
         },
@@ -1125,18 +1257,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Мінерал, потрібний для нервів, скорочення м'язів і роботи нирок. Більше калію в раціоні може допомагати знижувати тиск. Потребу краще покривати їжею; добавки зазвичай не потрібні.",
           "intake": "З їжею й водою, щоб не подразнювати шлунок.",
           "cautions": "Без лікаря не приймайте калій при хворобі нирок і разом із ліками від тиску типу АПФ-інгібіторів, сартанів чи спіронолактону: можлива небезпечна гіперкаліємія."
         },
         "en": {
+          "about": "A mineral needed for nerves, muscle contraction and the kidneys. Higher potassium intake may help lower blood pressure. Needs are best met from food; supplements are not routinely needed.",
           "intake": "With food and water, to avoid an upset stomach.",
           "cautions": "Don't take potassium without a doctor if you have kidney disease or take ACE inhibitors, ARBs or spironolactone: dangerous hyperkalaemia is possible."
         },
         "ru": {
+          "about": "Минерал, нужный для нервов, сокращения мышц и работы почек. Больше калия в рационе может помогать снижать давление. Потребность лучше покрывать едой; добавки обычно не нужны.",
           "intake": "Во время еды и с водой, чтобы не раздражать желудок.",
           "cautions": "Не принимайте калий без врача при болезни почек и вместе с лекарствами от давления типа ингибиторов АПФ, сартанов или спиронолактона: возможна опасная гиперкалиемия."
         },
         "es": {
+          "about": "Mineral necesario para los nervios, la contracción muscular y los riñones. Tomar más potasio puede ayudar a bajar la presión arterial. Lo mejor es obtenerlo de la comida; normalmente no hacen falta suplementos.",
           "intake": "Con comida y agua, para no irritar el estómago.",
           "cautions": "No tome potasio sin un médico si tiene enfermedad renal o toma IECA, ARA-II o espironolactona: puede producirse una hiperpotasemia peligrosa."
         },
@@ -1178,18 +1314,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Живі бактерії або дріжджі, які можуть бути корисними. Деякі штами, як-от LGG і S. boulardii, знижують ризик діареї від антибіотиків; ефект залежить від штаму, а користь багатьох продуктів не доведена.",
           "intake": "Зазвичай раз на день; з антибіотиком — через 2–3 години після його прийому, щоб бактерії не загинули.",
           "cautions": "Здоровим людям зазвичай безпечні. При тяжкому імунодефіциті, центральному венозному катетері або у недоношених дітей — лише за порадою лікаря."
         },
         "en": {
+          "about": "Live bacteria or yeasts that may benefit health. Some strains, such as LGG and S. boulardii, lower the risk of diarrhoea from antibiotics; the effect depends on the strain, and many products have no proven benefit.",
           "intake": "Usually once a day; with an antibiotic, take them 2–3 hours after it so the bacteria survive.",
           "cautions": "Usually safe for healthy people. With severe immune deficiency, a central line, or in premature babies, only on a doctor's advice."
         },
         "ru": {
+          "about": "Живые бактерии или дрожжи, которые могут быть полезны. Некоторые штаммы, например LGG и S. boulardii, снижают риск диареи от антибиотиков; эффект зависит от штамма, а польза многих продуктов не доказана.",
           "intake": "Обычно раз в день; с антибиотиком — через 2–3 часа после него, чтобы бактерии не погибли.",
           "cautions": "Здоровым людям обычно безопасны. При тяжёлом иммунодефиците, центральном венозном катетере или у недоношенных детей — только по совету врача."
         },
         "es": {
+          "about": "Bacterias o levaduras vivas que pueden ser beneficiosas. Algunas cepas, como LGG y S. boulardii, reducen el riesgo de diarrea por antibióticos; el efecto depende de la cepa y muchos productos no tienen beneficio demostrado.",
           "intake": "Normalmente una vez al día; con un antibiótico, tómelos 2–3 horas después para que las bacterias sobrevivan.",
           "cautions": "Suelen ser seguros en personas sanas. Con inmunodeficiencia grave, un catéter venoso central o en bebés prematuros, solo por consejo médico."
         },
@@ -1215,18 +1355,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Речовина, яку м'язи використовують для коротких потужних зусиль. Одна з найкраще вивчених спортивних добавок: допомагає силі й інтенсивним тренуванням.",
           "intake": "Щодня, у будь-який час, краще з їжею. Пийте достатньо води.",
           "cautions": "Добре вивчений і зазвичай безпечний. Може трохи збільшити вагу через воду в м'язах. При хворобі нирок — лише за порадою лікаря."
         },
         "en": {
+          "about": "A compound muscles use for short bursts of energy. It is one of the best-studied sports supplements and helps strength and high-intensity exercise.",
           "intake": "Daily, at any time, preferably with food. Drink enough water.",
           "cautions": "Well studied and usually safe. May add a little water weight. With kidney disease, only on a doctor's advice."
         },
         "ru": {
+          "about": "Вещество, которое мышцы используют для коротких мощных усилий. Одна из лучше всего изученных спортивных добавок: помогает силе и интенсивным тренировкам.",
           "intake": "Ежедневно, в любое время, лучше с едой. Пейте достаточно воды.",
           "cautions": "Хорошо изучен и обычно безопасен. Может немного увеличить вес из-за воды в мышцах. При болезни почек — только по совету врача."
         },
         "es": {
+          "about": "Compuesto que usan los músculos para esfuerzos cortos e intensos. Es uno de los suplementos deportivos más estudiados y ayuda a la fuerza y al ejercicio de alta intensidad.",
           "intake": "A diario, a cualquier hora, mejor con comida. Beba suficiente agua.",
           "cautions": "Bien estudiada y normalmente segura. Puede aumentar un poco el peso por retención de agua. Con enfermedad renal, solo por consejo médico."
         },
@@ -1255,18 +1399,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Гормон, який мозок виробляє в темряві; він допомагає налаштувати час сну. Може допомагати при зміні часових поясів; для хронічного безсоння доказів недостатньо, щоб його рекомендувати.",
           "intake": "За 30–60 хвилин до сну. Почніть із найменшої дози.",
           "cautions": "При короткому прийомі зазвичай безпечний; можливі сонливість зранку, головний біль. Не сідайте за кермо після прийому. Вагітним, дітям і людям з епілепсією — лише за порадою лікаря."
         },
         "en": {
+          "about": "A hormone the brain makes in the dark that helps time sleep. It may help with jet lag; for chronic insomnia the evidence isn't strong enough to recommend it.",
           "intake": "30–60 minutes before bed. Start with the lowest dose.",
           "cautions": "Usually safe short term; may cause morning drowsiness or headache. Don't drive after taking it. Pregnant women, children and people with epilepsy only on a doctor's advice."
         },
         "ru": {
+          "about": "Гормон, который мозг вырабатывает в темноте; он помогает настроить время сна. Может помогать при смене часовых поясов; для хронической бессонницы доказательств недостаточно, чтобы его рекомендовать.",
           "intake": "За 30–60 минут до сна. Начните с самой малой дозы.",
           "cautions": "При коротком приёме обычно безопасен; возможны сонливость утром, головная боль. Не садитесь за руль после приёма. Беременным, детям и людям с эпилепсией — только по совету врача."
         },
         "es": {
+          "about": "Hormona que el cerebro produce en la oscuridad y que ayuda a regular el sueño. Puede ayudar con el desfase horario; para el insomnio crónico no hay pruebas suficientes para recomendarla.",
           "intake": "30–60 minutos antes de dormir. Empiece con la dosis más baja.",
           "cautions": "Suele ser segura a corto plazo; puede causar somnolencia matutina o dolor de cabeza. No conduzca después de tomarla. Embarazadas, niños y personas con epilepsia, solo por consejo médico."
         },
@@ -1297,18 +1445,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Екстракт листя зеленого чаю з катехінами й кофеїном. Його продають для схуднення й зниження холестерину; вплив на вагу помірний і непевний. Екстракти пов'язували з ураженням печінки.",
           "intake": "З їжею: натщесерце екстракт сильніше навантажує печінку.",
           "cautions": "Концентровані екстракти зеленого чаю пов'язані з рідкими випадками ураження печінки. Зупиніться й зверніться до лікаря при пожовтінні шкіри, темній сечі, болю в животі. Містить кофеїн."
         },
         "en": {
+          "about": "An extract of green tea leaves with catechins and caffeine. It is sold for weight loss and cholesterol; the effect on weight is modest and uncertain. Extracts have been linked to liver injury.",
           "intake": "With food: on an empty stomach the extract stresses the liver more.",
           "cautions": "Concentrated green tea extracts are linked to rare cases of liver injury. Stop and see a doctor if you notice yellow skin, dark urine or belly pain. Contains caffeine."
         },
         "ru": {
+          "about": "Экстракт листьев зелёного чая с катехинами и кофеином. Его продают для похудения и снижения холестерина; влияние на вес умеренное и неопределённое. Экстракты связывали с поражением печени.",
           "intake": "Во время еды: натощак экстракт сильнее нагружает печень.",
           "cautions": "Концентрированные экстракты зелёного чая связаны с редкими случаями поражения печени. Прекратите приём и обратитесь к врачу при пожелтении кожи, тёмной моче, боли в животе. Содержит кофеин."
         },
         "es": {
+          "about": "Extracto de hojas de té verde con catequinas y cafeína. Se vende para adelgazar y bajar el colesterol; el efecto sobre el peso es modesto e incierto. Los extractos se han relacionado con daño hepático.",
           "intake": "Con comida: en ayunas el extracto sobrecarga más el hígado.",
           "cautions": "Los extractos concentrados de té verde se asocian a casos raros de daño hepático. Déjelo y consulte al médico si nota piel amarilla, orina oscura o dolor abdominal. Contiene cafeína."
         },
@@ -1344,18 +1496,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Речовина з хрящів суглобів, яку приймають при остеоартриті колін і стегон. Результати досліджень суперечливі, а настанова Американського коледжу ревматології 2019 року не радить її приймати.",
           "intake": "З їжею. Ефект, якщо є, помітний не раніше ніж за кілька тижнів.",
           "cautions": "Може посилювати дію варфарину (ризик кровотечі). При алергії на молюсків — обережно з глюкозаміном."
         },
         "en": {
+          "about": "A substance found in joint cartilage, taken for knee and hip osteoarthritis. Study results are inconsistent, and the 2019 American College of Rheumatology guideline advises against it.",
           "intake": "With food. Any effect shows only after several weeks.",
           "cautions": "May boost warfarin's effect (bleeding risk). Be careful with glucosamine if you're allergic to shellfish."
         },
         "ru": {
+          "about": "Вещество из хрящей суставов, которое принимают при остеоартрите колен и бёдер. Результаты исследований противоречивы, а рекомендации Американской коллегии ревматологов 2019 года не советуют её принимать.",
           "intake": "Во время еды. Эффект, если есть, заметен не раньше чем через несколько недель.",
           "cautions": "Может усиливать действие варфарина (риск кровотечения). При аллергии на моллюсков — осторожно с глюкозамином."
         },
         "es": {
+          "about": "Sustancia presente en el cartílago de las articulaciones que se toma para la artrosis de rodilla y cadera. Los resultados de los estudios son contradictorios, y la guía de 2019 del Colegio Americano de Reumatología desaconseja su uso.",
           "intake": "Con comida. Si hay efecto, se nota solo tras varias semanas.",
           "cautions": "Puede potenciar el efecto de la warfarina (riesgo de sangrado). Cuidado con la glucosamina si es alérgico al marisco."
         },
@@ -1385,18 +1541,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Екстракт листя гінкго, який рекламують для пам'яті, від деменції та хвороб серця. Великі дослідження показали, що він не знижує ризик деменції, а користь при симптомах деменції непостійна.",
           "intake": "З їжею.",
           "cautions": "Може підвищувати ризик кровотеч, особливо з антикоагулянтами й аспірином. Зупиніть за 2 тижні до операції. Не їжте сире насіння гінкго — воно отруйне."
         },
         "en": {
+          "about": "An extract of ginkgo leaves, promoted for memory, dementia and heart disease. Large studies found it didn't lower the risk of dementia, and its benefit for dementia symptoms is inconsistent.",
           "intake": "With food.",
           "cautions": "May raise the risk of bleeding, especially with anticoagulants and aspirin. Stop 2 weeks before surgery. Don't eat raw ginkgo seeds — they are poisonous."
         },
         "ru": {
+          "about": "Экстракт листьев гинкго, который рекламируют для памяти, от деменции и болезней сердца. Большие исследования показали, что он не снижает риск деменции, а польза при симптомах деменции непостоянна.",
           "intake": "Во время еды.",
           "cautions": "Может повышать риск кровотечений, особенно с антикоагулянтами и аспирином. Прекратите за 2 недели до операции. Не ешьте сырые семена гинкго — они ядовиты."
         },
         "es": {
+          "about": "Extracto de hojas de ginkgo que se promociona para la memoria, la demencia y el corazón. Grandes estudios vieron que no reduce el riesgo de demencia, y su beneficio sobre los síntomas de la demencia es irregular.",
           "intake": "Con comida.",
           "cautions": "Puede aumentar el riesgo de sangrado, sobre todo con anticoagulantes y aspirina. Déjelo 2 semanas antes de una cirugía. No coma semillas crudas de ginkgo: son tóxicas."
         },
@@ -1430,18 +1590,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Трава, яку приймають при пригніченому настрої. Може допомагати при легкій або помірній депресії, але взаємодіє з багатьма ліками, тож поєднувати її з ними ризиковано.",
           "intake": "За інструкцією препарату. Під час прийому уникайте засмаги: шкіра чутливіша до сонця.",
           "cautions": "Послаблює дію багатьох ліків: протизаплідних таблеток, варфарину, антикоагулянтів, деяких ліків від серця й ВІЛ. З антидепресантами може викликати серотоніновий синдром. Обов'язково скажіть лікарю."
         },
         "en": {
+          "about": "A herb taken for low mood. It may help mild or moderate depression, but it interacts with many medicines, which makes it risky to combine with them.",
           "intake": "As the product label says. Avoid tanning while taking it: skin is more sensitive to the sun.",
           "cautions": "Weakens many medicines: birth control pills, warfarin, anticoagulants, some heart and HIV drugs. With antidepressants it can cause serotonin syndrome. Always tell your doctor."
         },
         "ru": {
+          "about": "Трава, которую принимают при подавленном настроении. Может помогать при лёгкой или умеренной депрессии, но взаимодействует со многими лекарствами, поэтому сочетать её с ними рискованно.",
           "intake": "По инструкции препарата. Во время приёма избегайте загара: кожа чувствительнее к солнцу.",
           "cautions": "Ослабляет действие многих лекарств: противозачаточных таблеток, варфарина, антикоагулянтов, некоторых лекарств для сердца и от ВИЧ. С антидепрессантами может вызвать серотониновый синдром. Обязательно скажите врачу."
         },
         "es": {
+          "about": "Hierba que se toma para el ánimo bajo. Puede ayudar en la depresión leve o moderada, pero interactúa con muchos medicamentos y combinarla con ellos es arriesgado.",
           "intake": "Según la etiqueta del producto. Evite broncearse mientras lo toma: la piel es más sensible al sol.",
           "cautions": "Debilita muchos medicamentos: anticonceptivos, warfarina, anticoagulantes, algunos fármacos para el corazón y el VIH. Con antidepresivos puede causar síndrome serotoninérgico. Avise siempre a su médico."
         },
@@ -1473,18 +1637,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Рис, ферментований пліснявим грибом Monascus purpureus, що утворює монаколін K — речовину, ідентичну статину ловастатину. Продукти з достатньою кількістю монаколіну K можуть знижувати холестерин, але його вміст у різних продуктах відрізняється понад у 60 разів.",
           "intake": "Увечері з їжею.",
           "cautions": "Містить монаколін K — ту саму речовину, що й статин ловастатин. Тому не поєднуйте зі статинами. Можливі ті самі побічні ефекти: біль у м'язах, ураження печінки. Не для вагітних."
         },
         "en": {
+          "about": "Rice fermented with a mould, Monascus purpureus, that makes monacolin K, which is identical to the statin lovastatin. Products with enough monacolin K may lower cholesterol, but its amount varies more than 60-fold between products.",
           "intake": "In the evening with food.",
           "cautions": "Contains monacolin K — the same compound as the statin lovastatin. So don't combine it with statins. The same side effects are possible: muscle pain, liver damage. Not for pregnancy."
         },
         "ru": {
+          "about": "Рис, ферментированный плесневым грибом Monascus purpureus, который образует монаколин K — вещество, идентичное статину ловастатину. Продукты с достаточным количеством монаколина K могут снижать холестерин, но его содержание в разных продуктах различается более чем в 60 раз.",
           "intake": "Вечером во время еды.",
           "cautions": "Содержит монаколин K — то же вещество, что и статин ловастатин. Поэтому не сочетайте со статинами. Возможны те же побочные эффекты: боль в мышцах, поражение печени. Не для беременных."
         },
         "es": {
+          "about": "Arroz fermentado con un moho, Monascus purpureus, que produce monacolina K, idéntica a la estatina lovastatina. Los productos con suficiente monacolina K pueden bajar el colesterol, pero su cantidad varía más de 60 veces entre productos.",
           "intake": "Por la noche con comida.",
           "cautions": "Contiene monacolina K, el mismo compuesto que la estatina lovastatina. Por eso no la combine con estatinas. Puede tener los mismos efectos secundarios: dolor muscular, daño hepático. No en el embarazo."
         },
@@ -1511,18 +1679,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Рослина з холодних гірських районів, яку приймають від втоми й стресу. Якісних досліджень мало, тому її дія неясна.",
           "intake": "Зранку або вдень: увечері може заважати сну.",
           "cautions": "Даних про безпеку мало. Можливі запаморочення, сухість у роті. Вагітним і при біполярному розладі — лише за порадою лікаря."
         },
         "en": {
+          "about": "A herb from cold mountain regions, taken for fatigue and stress. There is little high-quality research, so its effect is unclear.",
           "intake": "In the morning or afternoon: in the evening it may disturb sleep.",
           "cautions": "Safety data are limited. Dizziness or dry mouth are possible. Pregnant women and people with bipolar disorder only on a doctor's advice."
         },
         "ru": {
+          "about": "Растение из холодных горных районов, которое принимают от усталости и стресса. Качественных исследований мало, поэтому её действие неясно.",
           "intake": "Утром или днём: вечером может мешать сну.",
           "cautions": "Данных о безопасности мало. Возможны головокружение, сухость во рту. Беременным и при биполярном расстройстве — только по совету врача."
         },
         "es": {
+          "about": "Planta de zonas frías de montaña que se toma para el cansancio y el estrés. Hay poca investigación de calidad, así que su efecto no está claro.",
           "intake": "Por la mañana o la tarde: por la noche puede alterar el sueño.",
           "cautions": "Hay pocos datos de seguridad. Puede causar mareo o boca seca. Embarazadas y personas con trastorno bipolar, solo por consejo médico."
         },
@@ -1556,18 +1728,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Рослина, екстракт якої складається переважно із силімарину. Її приймають при проблемах із печінкою, але результати досліджень суперечливі або їх замало, щоб показати явну користь.",
           "intake": "За інструкцією, зазвичай з їжею.",
           "cautions": "Зазвичай добре переноситься; можливі розлади травлення. При алергії на рослини родини айстрових (амброзія, ромашка) — обережно. Не замінює лікування хвороб печінки."
         },
         "en": {
+          "about": "A plant whose extract consists mainly of silymarin. It is taken for liver problems, but trial results have been conflicting or too limited to show a clear benefit.",
           "intake": "As the label says, usually with food.",
           "cautions": "Usually well tolerated; may upset digestion. Be careful if allergic to the daisy family (ragweed, chamomile). It doesn't replace treatment of liver disease."
         },
         "ru": {
+          "about": "Растение, экстракт которого состоит в основном из силимарина. Его принимают при проблемах с печенью, но результаты исследований противоречивы или их слишком мало, чтобы показать явную пользу.",
           "intake": "По инструкции, обычно во время еды.",
           "cautions": "Обычно хорошо переносится; возможны расстройства пищеварения. При аллергии на растения семейства астровых (амброзия, ромашка) — осторожно. Не заменяет лечение болезней печени."
         },
         "es": {
+          "about": "Planta cuyo extracto se compone sobre todo de silimarina. Se toma para problemas de hígado, pero los ensayos han dado resultados contradictorios o demasiado limitados para mostrar un beneficio claro.",
           "intake": "Según la etiqueta, normalmente con comida.",
           "cautions": "Suele tolerarse bien; puede alterar la digestión. Cuidado si es alérgico a las compuestas (ambrosía, manzanilla). No sustituye el tratamiento de enfermedades del hígado."
         },
@@ -1596,18 +1772,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Рослина, споріднена з ромашками й соняшником, яку рекламують від застуди. Вона може трохи знижувати шанс застудитися, але потрібні додаткові дослідження.",
           "intake": "Короткими курсами, за інструкцією препарату.",
           "cautions": "Можливі алергії, особливо при алергії на айстрові (амброзія, ромашка). Розлади травлення. При автоімунних хворобах — порадьтеся з лікарем."
         },
         "en": {
+          "about": "A plant related to daisies and sunflowers, promoted for colds. It may slightly lower the chance of catching a cold, but more research is needed.",
           "intake": "In short courses, as the product label says.",
           "cautions": "Allergic reactions are possible, especially with a daisy-family allergy (ragweed, chamomile). May upset digestion. With autoimmune disease, ask your doctor."
         },
         "ru": {
+          "about": "Растение, родственное ромашкам и подсолнечнику, которое рекламируют от простуды. Оно может немного снижать шанс простудиться, но нужны дополнительные исследования.",
           "intake": "Короткими курсами, по инструкции препарата.",
           "cautions": "Возможны аллергии, особенно при аллергии на астровые (амброзия, ромашка). Расстройства пищеварения. При аутоиммунных болезнях — посоветуйтесь с врачом."
         },
         "es": {
+          "about": "Planta emparentada con las margaritas y el girasol que se promociona para los resfriados. Puede reducir un poco la probabilidad de resfriarse, pero hacen falta más estudios.",
           "intake": "En ciclos cortos, según la etiqueta del producto.",
           "cautions": "Puede causar alergias, sobre todo si es alérgico a las compuestas (ambrosía, manzanilla). Puede alterar la digestión. Con enfermedad autoinmune, consulte a su médico."
         },
@@ -1638,18 +1818,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Продукти з журавлини, які приймають для профілактики повторних інфекцій сечовивідних шляхів. Вони можуть допомагати деяким жінкам, але дані суперечливі, і журавлина не лікує вже наявну інфекцію.",
           "intake": "Щодня, з водою.",
           "cautions": "Зазвичай безпечна; великі кількості можуть розладнати шлунок. Може впливати на дію варфарину. Не лікує вже наявну інфекцію сечових шляхів — зверніться до лікаря."
         },
         "en": {
+          "about": "Cranberry products taken to help prevent repeat urinary tract infections. They may help some women, but findings are inconsistent, and cranberry is not a treatment for an existing infection.",
           "intake": "Daily, with water.",
           "cautions": "Usually safe; large amounts can upset the stomach. May affect how warfarin works. It doesn't treat an existing urinary infection — see a doctor."
         },
         "ru": {
+          "about": "Продукты из клюквы, которые принимают для профилактики повторных инфекций мочевыводящих путей. Они могут помогать некоторым женщинам, но данные противоречивы, и клюква не лечит уже имеющуюся инфекцию.",
           "intake": "Ежедневно, с водой.",
           "cautions": "Обычно безопасна; большие количества могут расстроить желудок. Может влиять на действие варфарина. Не лечит уже имеющуюся инфекцию мочевых путей — обратитесь к врачу."
         },
         "es": {
+          "about": "Productos de arándano rojo que se toman para prevenir infecciones urinarias repetidas. Pueden ayudar a algunas mujeres, pero los datos son contradictorios y no tratan una infección ya presente.",
           "intake": "A diario, con agua.",
           "cautions": "Suele ser seguro; en grandes cantidades puede molestar al estómago. Puede afectar al efecto de la warfarina. No trata una infección urinaria ya presente: consulte al médico."
         },
@@ -1675,18 +1859,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Речовина з рослин, як-от барбарис, яку досліджують для схуднення, рівня цукру та чинників ризику хвороб серця. Огляд 2022 року знайшов певне зниження ваги, але доказів недостатньо, і багато досліджень мали високий ризик упередженості.",
           "intake": "З їжею, часто ділять на 2–3 прийоми.",
           "cautions": "Можливі закреп, діарея, здуття. Впливає на ферменти печінки, що розщеплюють багато ліків, і може знижувати цукор — якщо приймаєте ліки (особливо від діабету), спершу порадьтеся з лікарем. Не для вагітних і годуючих."
         },
         "en": {
+          "about": "A compound found in plants such as barberry, studied for weight, blood sugar and heart-disease risk factors. A 2022 review found some weight loss, but the evidence is not conclusive and many studies had a high risk of bias.",
           "intake": "With food, often split into 2–3 doses.",
           "cautions": "May cause constipation, diarrhoea or bloating. It affects liver enzymes that break down many drugs and can lower blood sugar — if you take medicines (especially for diabetes), ask your doctor first. Not for pregnancy or breastfeeding."
         },
         "ru": {
+          "about": "Вещество из растений, например барбариса, которое изучают для похудения, уровня сахара и факторов риска болезней сердца. Обзор 2022 года нашёл некоторое снижение веса, но доказательств недостаточно, и многие исследования имели высокий риск предвзятости.",
           "intake": "Во время еды, часто делят на 2–3 приёма.",
           "cautions": "Возможны запор, диарея, вздутие. Влияет на ферменты печени, расщепляющие многие лекарства, и может снижать сахар — если принимаете лекарства (особенно от диабета), сначала посоветуйтесь с врачом. Не для беременных и кормящих."
         },
         "es": {
+          "about": "Compuesto de plantas como el agracejo que se estudia para el peso, el azúcar en sangre y los factores de riesgo cardíaco. Una revisión de 2022 halló cierta pérdida de peso, pero las pruebas no son concluyentes y muchos estudios tenían alto riesgo de sesgo.",
           "intake": "Con comida, a menudo en 2–3 tomas.",
           "cautions": "Puede causar estreñimiento, diarrea o hinchazón. Afecta a enzimas del hígado que descomponen muchos fármacos y puede bajar el azúcar: si toma medicamentos (sobre todo para la diabetes), consulte antes a su médico. No en el embarazo ni la lactancia."
         },
@@ -1729,18 +1917,22 @@
       ],
       "info": {
         "uk": {
+          "about": "Ліки, що зв'язують речовини в кишечнику: активоване вугілля, смектит (Смекта), поліметилсилоксан (Ентеросгель). Їх застосовують при діареї та деяких отруєннях, як зазначено в інструкції.",
           "intake": "Окремо від їжі та інших ліків: щонайменше за 1–2 години до або після них.",
           "cautions": "Зв'язують у кишківнику не лише токсини, а й ліки та вітаміни — тому інші препарати приймайте окремо. Тривалий прийом може викликати закреп."
         },
         "en": {
+          "about": "Medicines that bind substances in the gut, such as activated charcoal, smectite (Smecta) or polymethylsiloxane (Enterosgel). They are used for diarrhoea and some poisonings, as the leaflet says.",
           "intake": "Apart from food and other medicines: at least 1–2 hours before or after them.",
           "cautions": "They bind not only toxins but also medicines and vitamins in the gut — so take other drugs separately. Long use can cause constipation."
         },
         "ru": {
+          "about": "Лекарства, которые связывают вещества в кишечнике: активированный уголь, смектит (Смекта), полиметилсилоксан (Энтеросгель). Их применяют при диарее и некоторых отравлениях, как указано в инструкции.",
           "intake": "Отдельно от еды и других лекарств: минимум за 1–2 часа до или после них.",
           "cautions": "Связывают в кишечнике не только токсины, но и лекарства и витамины — поэтому другие препараты принимайте отдельно. Длительный приём может вызвать запор."
         },
         "es": {
+          "about": "Medicamentos que retienen sustancias en el intestino, como el carbón activado, la esmectita (Smecta) o el polimetilsiloxano (Enterosgel). Se usan para la diarrea y algunas intoxicaciones, según el prospecto.",
           "intake": "Separado de la comida y de otros medicamentos: al menos 1–2 horas antes o después.",
           "cautions": "Retienen en el intestino no solo toxinas, también medicamentos y vitaminas: tome los demás fármacos por separado. El uso prolongado puede causar estreñimiento."
         },
@@ -2304,33 +2496,24 @@
       "b": "calcium",
       "type": "separate",
       "hours": 2,
-      "uk": "Кальцій заважає засвоєнню заліза.",
-      "en": "Calcium reduces iron absorption.",
-      "ru": "Кальций мешает усвоению железа.",
-      "es": "El calcio reduce la absorción del hierro.",
-      "source": "NIH Office of Dietary Supplements, Iron fact sheet"
+      "uk": "Кальцій може знижувати засвоєння заліза, тому краще приймати їх у різний час.",
+      "en": "Calcium may reduce iron absorption, so take them at different times.",
+      "ru": "Кальций может снижать усвоение железа, поэтому лучше принимать их в разное время.",
+      "es": "El calcio puede reducir la absorción del hierro, así que tómelos en momentos distintos.",
+      "source": "NIH Office of Dietary Supplements, Iron fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
     },
     {
       "a": "iron",
       "b": "zinc",
       "type": "separate",
       "hours": 2,
-      "uk": "У великих дозах залізо і цинк заважають засвоєнню одне одного.",
-      "en": "In large doses iron and zinc reduce each other's absorption.",
-      "ru": "В больших дозах железо и цинк мешают усвоению друг друга.",
-      "es": "En dosis altas, el hierro y el zinc reducen la absorción el uno del otro.",
-      "source": "NIH Office of Dietary Supplements, Zinc fact sheet"
-    },
-    {
-      "a": "zinc",
-      "b": "copper",
-      "type": "separate",
-      "hours": 2,
-      "uk": "Цинк знижує засвоєння міді; тривалий прийом великих доз цинку може спричинити її нестачу.",
-      "en": "Zinc lowers copper absorption; long-term high-dose zinc can cause copper deficiency.",
-      "ru": "Цинк снижает усвоение меди; долгий приём больших доз цинка может вызвать дефицит меди.",
-      "es": "El zinc reduce la absorción del cobre; tomar mucho zinc durante mucho tiempo puede causar falta de cobre.",
-      "source": "NIH Office of Dietary Supplements, Zinc fact sheet"
+      "uk": "Залізо від 25 мг знижує засвоєння цинку.",
+      "en": "Iron at 25 mg or more reduces zinc absorption.",
+      "ru": "Железо от 25 мг снижает усвоение цинка.",
+      "es": "El hierro a partir de 25 mg reduce la absorción del zinc.",
+      "source": "NIH Office of Dietary Supplements, Iron fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
     },
     {
       "a": "iron",
@@ -2340,7 +2523,8 @@
       "en": "Vitamin C improves iron absorption.",
       "ru": "Витамин C улучшает усвоение железа.",
       "es": "La vitamina C mejora la absorción del hierro.",
-      "source": "NIH Office of Dietary Supplements, Iron fact sheet"
+      "source": "NIH Office of Dietary Supplements, Iron fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
     },
     {
       "a": "vitamin_d",
@@ -2350,27 +2534,19 @@
       "en": "Vitamin D helps the body absorb calcium.",
       "ru": "Витамин D помогает организму усваивать кальций.",
       "es": "La vitamina D ayuda al cuerpo a absorber el calcio.",
-      "source": "NIH Office of Dietary Supplements, Calcium fact sheet"
+      "source": "NIH Office of Dietary Supplements, Vitamin D fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
     },
     {
       "a": "vitamin_d",
       "b": "magnesium",
       "type": "together",
-      "uk": "Магній потрібен для перетворення вітаміну D в організмі.",
-      "en": "Magnesium is needed to process vitamin D in the body.",
-      "ru": "Магний нужен организму, чтобы перерабатывать витамин D.",
-      "es": "El magnesio es necesario para procesar la vitamina D en el cuerpo.",
-      "source": "NIH Office of Dietary Supplements, Magnesium fact sheet"
-    },
-    {
-      "a": "vitamin_d",
-      "b": "vitamin_k",
-      "type": "together",
-      "uk": "Можна приймати разом.",
-      "en": "Fine to take together.",
-      "ru": "Можно принимать вместе.",
-      "es": "Se pueden tomar juntos.",
-      "source": "Common combination; no known conflict"
+      "uk": "Магній регулює ферменти, які перетворюють вітамін D в організмі.",
+      "en": "Magnesium regulates the enzymes that process vitamin D in the body.",
+      "ru": "Магний регулирует ферменты, которые перерабатывают витамин D в организме.",
+      "es": "El magnesio regula las enzimas que procesan la vitamina D en el cuerpo.",
+      "source": "Linus Pauling Institute, Vitamin D",
+      "url": "https://lpi.oregonstate.edu/mic/vitamins/vitamin-D"
     },
     {
       "a": "levothyroxine",
@@ -2381,7 +2557,8 @@
       "en": "Calcium reduces levothyroxine absorption.",
       "ru": "Кальций мешает усвоению левотироксина.",
       "es": "El calcio reduce la absorción de la levotiroxina.",
-      "source": "Levothyroxine prescribing information (FDA label)"
+      "source": "Levothyroxine (Levoxyl) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174"
     },
     {
       "a": "levothyroxine",
@@ -2392,7 +2569,8 @@
       "en": "Iron reduces levothyroxine absorption.",
       "ru": "Железо мешает усвоению левотироксина.",
       "es": "El hierro reduce la absorción de la levotiroxina.",
-      "source": "Levothyroxine prescribing information (FDA label)"
+      "source": "Levothyroxine (Levoxyl) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174"
     },
     {
       "a": "levothyroxine",
@@ -2403,7 +2581,8 @@
       "en": "Magnesium products (like antacids) reduce levothyroxine absorption.",
       "ru": "Препараты магния (как и антациды) мешают усвоению левотироксина.",
       "es": "Los productos con magnesio (como los antiácidos) reducen la absorción de la levotiroxina.",
-      "source": "Levothyroxine prescribing information (FDA label)"
+      "source": "Levothyroxine (Levoxyl) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174"
     },
     {
       "a": "fluoroquinolone",
@@ -2414,7 +2593,8 @@
       "en": "Take the antibiotic at least 2 h before or 6 h after calcium.",
       "ru": "Принимайте антибиотик минимум за 2 ч до или через 6 ч после кальция.",
       "es": "Toma el antibiótico al menos 2 h antes o 6 h después del calcio.",
-      "source": "Ciprofloxacin prescribing information (FDA label)"
+      "source": "Ciprofloxacin (Cipro) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
     },
     {
       "a": "fluoroquinolone",
@@ -2425,7 +2605,8 @@
       "en": "Take the antibiotic at least 2 h before or 6 h after iron.",
       "ru": "Принимайте антибиотик минимум за 2 ч до или через 6 ч после железа.",
       "es": "Toma el antibiótico al menos 2 h antes o 6 h después del hierro.",
-      "source": "Ciprofloxacin prescribing information (FDA label)"
+      "source": "Ciprofloxacin (Cipro) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
     },
     {
       "a": "fluoroquinolone",
@@ -2436,7 +2617,8 @@
       "en": "Take the antibiotic at least 2 h before or 6 h after magnesium.",
       "ru": "Принимайте антибиотик минимум за 2 ч до или через 6 ч после магния.",
       "es": "Toma el antibiótico al menos 2 h antes o 6 h después del magnesio.",
-      "source": "Ciprofloxacin prescribing information (FDA label)"
+      "source": "Ciprofloxacin (Cipro) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
     },
     {
       "a": "fluoroquinolone",
@@ -2447,51 +2629,56 @@
       "en": "Take the antibiotic at least 2 h before or 6 h after zinc.",
       "ru": "Принимайте антибиотик минимум за 2 ч до или через 6 ч после цинка.",
       "es": "Toma el antibiótico al menos 2 h antes o 6 h después del zinc.",
-      "source": "Ciprofloxacin prescribing information (FDA label)"
+      "source": "Ciprofloxacin (Cipro) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
     },
     {
       "a": "tetracycline",
       "b": "calcium",
       "type": "separate",
-      "hours": 3,
-      "uk": "Кальцій зв'язує антибіотик і знижує його дію.",
-      "en": "Calcium binds the antibiotic and weakens it.",
-      "ru": "Кальций связывает антибиотик и ослабляет его.",
-      "es": "El calcio se une al antibiótico y lo debilita.",
-      "source": "Doxycycline prescribing information (FDA label)"
+      "hours": 4,
+      "uk": "Кальцій зв'язує антибіотик і знижує його дію. Приймайте антибіотик за 2 год до або через 4–6 год після.",
+      "en": "Calcium binds the antibiotic and weakens it. Take the antibiotic 2 h before or 4–6 h after it.",
+      "ru": "Кальций связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.",
+      "es": "El calcio se une al antibiótico y lo debilita. Tome el antibiótico 2 h antes o 4–6 h después.",
+      "source": "Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4"
     },
     {
       "a": "tetracycline",
       "b": "iron",
       "type": "separate",
-      "hours": 3,
-      "uk": "Залізо зв'язує антибіотик і знижує його дію.",
-      "en": "Iron binds the antibiotic and weakens it.",
-      "ru": "Железо связывает антибиотик и ослабляет его.",
-      "es": "El hierro se une al antibiótico y lo debilita.",
-      "source": "Doxycycline prescribing information (FDA label)"
+      "hours": 4,
+      "uk": "Залізо зв'язує антибіотик і знижує його дію. Приймайте антибіотик за 2 год до або через 4–6 год після.",
+      "en": "Iron binds the antibiotic and weakens it. Take the antibiotic 2 h before or 4–6 h after it.",
+      "ru": "Железо связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.",
+      "es": "El hierro se une al antibiótico y lo debilita. Tome el antibiótico 2 h antes o 4–6 h después.",
+      "source": "Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4"
     },
     {
       "a": "tetracycline",
       "b": "magnesium",
       "type": "separate",
-      "hours": 3,
-      "uk": "Магній зв'язує антибіотик і знижує його дію.",
-      "en": "Magnesium binds the antibiotic and weakens it.",
-      "ru": "Магний связывает антибиотик и ослабляет его.",
-      "es": "El magnesio se une al antibiótico y lo debilita.",
-      "source": "Doxycycline prescribing information (FDA label)"
+      "hours": 4,
+      "uk": "Магній зв'язує антибіотик і знижує його дію. Приймайте антибіотик за 2 год до або через 4–6 год після.",
+      "en": "Magnesium binds the antibiotic and weakens it. Take the antibiotic 2 h before or 4–6 h after it.",
+      "ru": "Магний связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.",
+      "es": "El magnesio se une al antibiótico y lo debilita. Tome el antibiótico 2 h antes o 4–6 h después.",
+      "source": "NIH Office of Dietary Supplements, Magnesium fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
     },
     {
       "a": "tetracycline",
       "b": "zinc",
       "type": "separate",
-      "hours": 3,
-      "uk": "Цинк зв'язує антибіотик і знижує його дію.",
-      "en": "Zinc binds the antibiotic and weakens it.",
-      "ru": "Цинк связывает антибиотик и ослабляет его.",
-      "es": "El zinc se une al antibiótico y lo debilita.",
-      "source": "Doxycycline prescribing information (FDA label)"
+      "hours": 4,
+      "uk": "Цинк зв'язує антибіотик і знижує його дію. Приймайте антибіотик за 2 год до або через 4–6 год після.",
+      "en": "Zinc binds the antibiotic and weakens it. Take the antibiotic 2 h before or 4–6 h after it.",
+      "ru": "Цинк связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.",
+      "es": "El zinc se une al antibiótico y lo debilita. Tome el antibiótico 2 h antes o 4–6 h después.",
+      "source": "NIH Office of Dietary Supplements, Zinc fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
     },
     {
       "a": "warfarin",
@@ -2501,7 +2688,8 @@
       "en": "Vitamin K weakens warfarin. Don't start or change it without your doctor.",
       "ru": "Витамин K ослабляет варфарин. Не начинайте и не меняйте его приём без врача.",
       "es": "La vitamina K debilita la warfarina. No la empieces ni la cambies sin tu médico.",
-      "source": "NIH Office of Dietary Supplements, Vitamin K fact sheet"
+      "source": "NIH Office of Dietary Supplements, Vitamin K fact sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
     },
     {
       "a": "warfarin",
@@ -2511,7 +2699,8 @@
       "en": "May raise the risk of bleeding. Talk to your doctor.",
       "ru": "Может повышать риск кровотечения. Посоветуйтесь с врачом.",
       "es": "Puede aumentar el riesgo de sangrado. Habla con tu médico.",
-      "source": "NIH Office of Dietary Supplements, Omega-3 fact sheet"
+      "source": "NCCIH, 5 things to know about omega-3s",
+      "url": "https://www.nccih.nih.gov/health/tips/things-to-know-about-omegas-for-heart-disease"
     },
     {
       "a": "quercetin",
@@ -2657,7 +2846,8 @@
       "en": "Take the bisphosphonate on an empty stomach, apart from minerals: they block its absorption.",
       "ru": "Бисфосфонат принимают натощак отдельно от минералов: они блокируют его усвоение.",
       "es": "Tome el bifosfonato en ayunas, separado de los minerales: bloquean su absorción.",
-      "source": "Alendronate prescribing information (FDA label)"
+      "source": "Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56"
     },
     {
       "a": "iron",
@@ -2668,7 +2858,8 @@
       "en": "Take the bisphosphonate on an empty stomach, apart from minerals: they block its absorption.",
       "ru": "Бисфосфонат принимают натощак отдельно от минералов: они блокируют его усвоение.",
       "es": "Tome el bifosfonato en ayunas, separado de los minerales: bloquean su absorción.",
-      "source": "Alendronate prescribing information (FDA label)"
+      "source": "Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56"
     },
     {
       "a": "vitamin_e",
@@ -2810,7 +3001,8 @@
       "en": "St. John's wort lowers blood levels of direct anticoagulants, so they protect less against clots.",
       "ru": "Зверобой снижает уровень прямых антикоагулянтов в крови: они хуже защищают от тромбов.",
       "es": "La hierba de San Juan reduce el nivel de los anticoagulantes directos en sangre, así que protegen menos contra los trombos.",
-      "source": "Rivaroxaban and apixaban prescribing information (FDA labels)"
+      "source": "Rivaroxaban (Xarelto) and apixaban (Eliquis) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
     },
     {
       "a": "red_yeast_rice",
@@ -2864,7 +3056,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Sertraline (Zoloft) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
     },
     {
       "a": "snri",
@@ -2874,7 +3067,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Venlafaxine (Effexor XR) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
     },
     {
       "a": "ssri",
@@ -2884,7 +3078,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Sertraline (Zoloft) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
     },
     {
       "a": "snri",
@@ -2894,7 +3089,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Venlafaxine (Effexor XR) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
     },
     {
       "a": "ssri",
@@ -2904,7 +3100,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Sertraline (Zoloft) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7"
     },
     {
       "a": "snri",
@@ -2914,7 +3111,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Venlafaxine (Effexor XR) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
     },
     {
       "a": "ssri",
@@ -2924,7 +3122,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Rivaroxaban (Xarelto) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
     },
     {
       "a": "snri",
@@ -2934,7 +3133,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Rivaroxaban (Xarelto) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
     },
     {
       "a": "ssri",
@@ -2944,7 +3144,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Clopidogrel (Plavix) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
     },
     {
       "a": "snri",
@@ -2954,7 +3155,8 @@
       "en": "This antidepressant together with this drug raises the risk of bleeding (including stomach bleeding).",
       "ru": "Антидепрессант вместе с этим препаратом повышает риск кровотечений (в том числе желудочных).",
       "es": "Este antidepresivo junto con este fármaco aumenta el riesgo de sangrado (también de estómago).",
-      "source": "Sertraline and venlafaxine prescribing information (FDA labels)"
+      "source": "Clopidogrel (Plavix) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
     },
     {
       "a": "tramadol",
@@ -2964,27 +3166,30 @@
       "en": "Tramadol with antidepressants can cause serotonin syndrome and seizures.",
       "ru": "Трамадол с антидепрессантами может вызвать серотониновый синдром и судороги.",
       "es": "El tramadol con antidepresivos puede causar síndrome serotoninérgico y convulsiones.",
-      "source": "Tramadol prescribing information (FDA label)"
+      "source": "Tramadol prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4ae0017-5050-4b92-9944-340385152b95"
     },
     {
       "a": "tramadol",
       "b": "snri",
       "type": "avoid",
-      "uk": "Трамадол з антидепресантами може викликати серотоніновий синдром і судоми.",
-      "en": "Tramadol with antidepressants can cause serotonin syndrome and seizures.",
-      "ru": "Трамадол с антидепрессантами может вызвать серотониновый синдром и судороги.",
-      "es": "El tramadol con antidepresivos puede causar síndrome serotoninérgico y convulsiones.",
-      "source": "Tramadol prescribing information (FDA label)"
+      "uk": "Трамадол разом із цим антидепресантом може викликати серотоніновий синдром — небезпечну реакцію.",
+      "en": "Tramadol with this antidepressant can cause serotonin syndrome, a dangerous reaction.",
+      "ru": "Трамадол вместе с этим антидепрессантом может вызвать серотониновый синдром — опасную реакцию.",
+      "es": "El tramadol con este antidepresivo puede causar síndrome serotoninérgico, una reacción peligrosa.",
+      "source": "Tramadol prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4ae0017-5050-4b92-9944-340385152b95"
     },
     {
       "a": "tramadol",
       "b": "trazodone",
       "type": "avoid",
-      "uk": "Трамадол з антидепресантами може викликати серотоніновий синдром і судоми.",
-      "en": "Tramadol with antidepressants can cause serotonin syndrome and seizures.",
-      "ru": "Трамадол с антидепрессантами может вызвать серотониновый синдром и судороги.",
-      "es": "El tramadol con antidepresivos puede causar síndrome serotoninérgico y convulsiones.",
-      "source": "Tramadol prescribing information (FDA label)"
+      "uk": "Трамадол разом із цим антидепресантом може викликати серотоніновий синдром — небезпечну реакцію.",
+      "en": "Tramadol with this antidepressant can cause serotonin syndrome, a dangerous reaction.",
+      "ru": "Трамадол вместе с этим антидепрессантом может вызвать серотониновый синдром — опасную реакцию.",
+      "es": "El tramadol con este antidepresivo puede causar síndrome serotoninérgico, una reacción peligrosa.",
+      "source": "Trazodone prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1510cf89-a2ec-4ed5-80cb-bae84f9ec0a7"
     },
     {
       "a": "nsaid",
@@ -2994,7 +3199,8 @@
       "en": "NSAID painkillers with anticoagulants sharply raise the risk of bleeding.",
       "ru": "Противовоспалительные обезболивающие вместе с антикоагулянтами резко повышают риск кровотечений.",
       "es": "Los analgésicos AINE con anticoagulantes aumentan mucho el riesgo de sangrado.",
-      "source": "Ibuprofen and rivaroxaban prescribing information (FDA labels)"
+      "source": "Ibuprofen prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24731405-219c-79b4-ecf0-7d5fbfda94ba"
     },
     {
       "a": "nsaid",
@@ -3004,7 +3210,8 @@
       "en": "NSAID painkillers with anticoagulants sharply raise the risk of bleeding.",
       "ru": "Противовоспалительные обезболивающие вместе с антикоагулянтами резко повышают риск кровотечений.",
       "es": "Los analgésicos AINE con anticoagulantes aumentan mucho el riesgo de sangrado.",
-      "source": "Ibuprofen and rivaroxaban prescribing information (FDA labels)"
+      "source": "Rivaroxaban (Xarelto) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
     },
     {
       "a": "nsaid",
@@ -3014,7 +3221,8 @@
       "en": "NSAID painkillers with anticoagulants sharply raise the risk of bleeding.",
       "ru": "Противовоспалительные обезболивающие вместе с антикоагулянтами резко повышают риск кровотечений.",
       "es": "Los analgésicos AINE con anticoagulantes aumentan mucho el riesgo de sangrado.",
-      "source": "Ibuprofen and rivaroxaban prescribing information (FDA labels)"
+      "source": "Clopidogrel (Plavix) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
     },
     {
       "a": "nsaid",
@@ -3024,7 +3232,8 @@
       "en": "Two NSAID-type drugs together harm the stomach; ibuprofen also weakens aspirin's heart protection.",
       "ru": "Два препарата группы НПВП вместе вредят желудку; ибупрофен ещё и ослабляет защитное действие аспирина для сердца.",
       "es": "Dos fármacos de tipo AINE juntos dañan el estómago; el ibuprofeno además reduce la protección cardíaca de la aspirina.",
-      "source": "FDA: Concomitant use of ibuprofen and aspirin"
+      "source": "FDA: Concomitant use of ibuprofen and aspirin",
+      "url": "https://www.fda.gov/media/76636/download"
     },
     {
       "a": "nsaid",
@@ -3034,7 +3243,8 @@
       "en": "Two NSAID painkillers at once don't work better but harm the stomach and kidneys more.",
       "ru": "Два противовоспалительных обезболивающих одновременно не действуют лучше, но сильнее вредят желудку и почкам.",
       "es": "Dos analgésicos AINE a la vez no funcionan mejor, pero dañan más el estómago y los riñones.",
-      "source": "Ibuprofen OTC Drug Facts label (FDA)"
+      "source": "Ibuprofen (Advil) OTC Drug Facts label, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f55d1c51-67ec-459c-b120-b563b97c71ff"
     },
     {
       "a": "nsaid",
@@ -3044,7 +3254,8 @@
       "en": "NSAIDs weaken blood pressure medicines and together they can harm the kidneys. Ask your doctor before regular use.",
       "ru": "НПВП ослабляют действие лекарств от давления, и вместе они могут вредить почкам. Для частого приёма посоветуйтесь с врачом.",
       "es": "Los AINE debilitan los medicamentos para la tensión y juntos pueden dañar los riñones. Consulte a su médico antes de usarlos con regularidad.",
-      "source": "Ibuprofen prescribing information (FDA label)"
+      "source": "Ibuprofen prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24731405-219c-79b4-ecf0-7d5fbfda94ba"
     },
     {
       "a": "nsaid",
@@ -3054,7 +3265,8 @@
       "en": "NSAIDs weaken blood pressure medicines and together they can harm the kidneys. Ask your doctor before regular use.",
       "ru": "НПВП ослабляют действие лекарств от давления, и вместе они могут вредить почкам. Для частого приёма посоветуйтесь с врачом.",
       "es": "Los AINE debilitan los medicamentos para la tensión y juntos pueden dañar los riñones. Consulte a su médico antes de usarlos con regularidad.",
-      "source": "Ibuprofen prescribing information (FDA label)"
+      "source": "Losartan (Cozaar) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39"
     },
     {
       "a": "aspirin",
@@ -3064,7 +3276,8 @@
       "en": "Aspirin with an anticoagulant raises the risk of bleeding — only if your doctor prescribed both.",
       "ru": "Аспирин с антикоагулянтом повышает риск кровотечений — только если так назначил врач.",
       "es": "La aspirina con un anticoagulante aumenta el riesgo de sangrado: solo si su médico recetó ambos.",
-      "source": "Rivaroxaban prescribing information (FDA label)"
+      "source": "Warfarin (Jantoven) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
     },
     {
       "a": "aspirin",
@@ -3074,7 +3287,8 @@
       "en": "Aspirin with an anticoagulant raises the risk of bleeding — only if your doctor prescribed both.",
       "ru": "Аспирин с антикоагулянтом повышает риск кровотечений — только если так назначил врач.",
       "es": "La aspirina con un anticoagulante aumenta el riesgo de sangrado: solo si su médico recetó ambos.",
-      "source": "Rivaroxaban prescribing information (FDA label)"
+      "source": "Rivaroxaban (Xarelto) prescribing information, FDA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
     },
     {
       "a": "paracetamol",
@@ -3084,7 +3298,8 @@
       "en": "Both products contain paracetamol (common in cold remedies): it's easy to exceed the daily limit and damage the liver.",
       "ru": "В обоих препаратах есть парацетамол (часто в порошках от простуды): легко превысить суточную дозу и повредить печень.",
       "es": "Ambos productos contienen paracetamol (frecuente en antigripales): es fácil superar el límite diario y dañar el hígado.",
-      "source": "Acetaminophen OTC Drug Facts label (FDA): liver warning"
+      "source": "Acetaminophen (Tylenol) OTC Drug Facts label, FDA: liver warning",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6533e5-e6a9-488c-b8ab-a6a06e87ede9"
     }
   ],
   "products": [
@@ -3289,5 +3504,6 @@
       "meal": "emptyStomach",
       "url": "https://ua.iherb.com/pr/doctor-s-best-alpha-lipoic-acid-150-150-mg-120-veggie-caps/2"
     }
-  ]
+  ],
+  "reviewed": "2026-12"
 }
