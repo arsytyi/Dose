@@ -1617,8 +1617,6 @@
         "терафлекс",
         "дона",
         "артра",
-        "мсм",
-        "msm",
         "glucosamina",
         "condroitina"
       ],
@@ -2010,6 +2008,987 @@
           {
             "name": "NCCIH: Berberine",
             "url": "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know"
+          }
+        ]
+      }
+    },
+    {
+      "key": "multivitamin",
+      "uk": "Мультивітаміни",
+      "en": "Multivitamin",
+      "ru": "Мультивитамины",
+      "es": "Multivitamínico",
+      "aliases": [
+        "мультивітамін",
+        "мультивитамин",
+        "multivitamin",
+        "multi-vitamin",
+        "multivitamínico",
+        "multivitaminico",
+        "компливіт",
+        "компливит",
+        "complivit",
+        "супрадин",
+        "supradyn",
+        "центрум",
+        "centrum",
+        "вітрум",
+        "витрум",
+        "vitrum",
+        "ундевіт",
+        "ундевит",
+        "теравіт",
+        "теравит",
+        "theravit"
+      ],
+      "info": {
+        "uk": {
+          "about": "Добавка з кількома вітамінами, часто й мінералами. Допомагає отримати поживні речовини, яких бракує в їжі. Дослідження не показали, що вона надійно запобігає хворобам серця, а користь щодо раку невелика й непевна.",
+          "intake": "Зазвичай раз на день, як написано на етикетці. Якщо в складі є залізо, кальцій, магній чи цинк, приймайте окремо від ліків, які мінерали блокують (див. сумісність).",
+          "cautions": "Рахуйте всі добавки й збагачені продукти разом, щоб не перевищити верхні межі, особливо вітаміну A під час вагітності. Курцям і колишнім курцям слід уникати засобів із великою кількістю бета-каротину чи вітаміну A. Якщо приймаєте варфарин, спитайте лікаря перед будь-яким засобом із вітаміном K. Засоби із залізом зберігайте подалі від дітей."
+        },
+        "en": {
+          "about": "A supplement with several vitamins and often minerals. It can help you get nutrients your food doesn't provide. Studies haven't shown that it reliably prevents heart disease, and any benefit against cancer is small and uncertain.",
+          "intake": "Usually once a day, as the label says. If it contains iron, calcium, magnesium or zinc, keep it apart from medicines that minerals block (see the compatibility list).",
+          "cautions": "Add up all your supplements and fortified foods so you don't go over the upper limits, especially for vitamin A in pregnancy. Smokers and former smokers should avoid products with large amounts of beta-carotene or vitamin A. With warfarin, ask your doctor before taking any product with vitamin K. Keep iron-containing products away from children."
+        },
+        "ru": {
+          "about": "Добавка с несколькими витаминами, часто и минералами. Помогает получить питательные вещества, которых не хватает в еде. Исследования не показали, что она надёжно предотвращает болезни сердца, а польза в отношении рака небольшая и неопределённая.",
+          "intake": "Обычно раз в день, как написано на этикетке. Если в составе есть железо, кальций, магний или цинк, принимайте отдельно от лекарств, которые минералы блокируют (см. совместимость).",
+          "cautions": "Считайте все добавки и обогащённые продукты вместе, чтобы не превысить верхние пределы, особенно витамина A во время беременности. Курящим и бросившим курить следует избегать средств с большим количеством бета-каротина или витамина A. Если принимаете варфарин, спросите врача перед любым средством с витамином K. Средства с железом храните подальше от детей."
+        },
+        "es": {
+          "about": "Suplemento con varias vitaminas y a menudo minerales. Ayuda a obtener nutrientes que faltan en la dieta. Los estudios no han demostrado que prevenga de forma fiable las enfermedades del corazón, y cualquier beneficio frente al cáncer es pequeño e incierto.",
+          "intake": "Normalmente una vez al día, según indique la etiqueta. Si contiene hierro, calcio, magnesio o zinc, sepárelo de los medicamentos que los minerales bloquean (vea la compatibilidad).",
+          "cautions": "Sume todos sus suplementos y alimentos enriquecidos para no superar los límites máximos, sobre todo de vitamina A en el embarazo. Fumadores y exfumadores deben evitar productos con mucho betacaroteno o vitamina A. Si toma warfarina, consulte a su médico antes de cualquier producto con vitamina K. Guarde los productos con hierro fuera del alcance de los niños."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Multivitamin/mineral supplements",
+            "url": "https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Iron",
+            "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b_complex",
+      "uk": "Вітаміни групи B",
+      "en": "Vitamin B complex",
+      "ru": "Витамины группы B",
+      "es": "Complejo B",
+      "aliases": [
+        "b-комплекс",
+        "в-комплекс",
+        "комплекс b",
+        "комплекс в",
+        "b complex",
+        "b-complex",
+        "b-50",
+        "b-100",
+        "complejo b",
+        "нейровітан",
+        "нейровитан",
+        "neurovitan",
+        "нейробіон",
+        "нейробион",
+        "neurobion",
+        "вітаміни групи b",
+        "витамины группы b",
+        "вітаміни групи в",
+        "витамины группы в"
+      ],
+      "info": {
+        "uk": {
+          "about": "Добавка з кількома вітамінами групи B: B1, B2, B3, B6, B12, фолатом і біотином. Вони допомагають організму отримувати енергію з їжі. Дефіцит рідкісний, але частіше буває при зловживанні алкоголем, після баріатричних операцій і в деяких літніх людей.",
+          "intake": "Як написано на етикетці. Прийом з їжею зменшує почервоніння шкіри від ніацину (нікотинової кислоти). B2 може забарвити сечу в яскраво-жовтий колір — це нешкідливо.",
+          "cautions": "Перевірте етикетку: ніацину з добавок — не більше 35 мг на день, а тривалі високі дози B6 можуть пошкоджувати нерви. Біотин може спотворювати результати аналізів, зокрема на гормони щитоподібної залози."
+        },
+        "en": {
+          "about": "A supplement with several B vitamins, such as B1, B2, B3, B6, B12, folate and biotin. They help the body release energy from food. Deficiency is rare, but more likely with heavy drinking, after weight-loss surgery and in some older people.",
+          "intake": "As the label says. Taking it with food reduces flushing from niacin (nicotinic acid). B2 can turn urine bright yellow; this is harmless.",
+          "cautions": "Check the label: niacin from supplements should stay within 35 mg a day, and long-term high doses of B6 can damage nerves. Biotin can distort lab tests, including thyroid tests."
+        },
+        "ru": {
+          "about": "Добавка с несколькими витаминами группы B: B1, B2, B3, B6, B12, фолатом и биотином. Они помогают организму получать энергию из пищи. Дефицит редок, но чаще бывает при злоупотреблении алкоголем, после бариатрических операций и у некоторых пожилых людей.",
+          "intake": "Как написано на этикетке. Приём с едой уменьшает покраснение кожи от ниацина (никотиновой кислоты). B2 может окрасить мочу в ярко-жёлтый цвет — это безвредно.",
+          "cautions": "Проверьте этикетку: ниацина из добавок — не больше 35 мг в день, а длительные высокие дозы B6 могут повреждать нервы. Биотин может искажать результаты анализов, в том числе на гормоны щитовидной железы."
+        },
+        "es": {
+          "about": "Suplemento con varias vitaminas del grupo B: B1, B2, B3, B6, B12, folato y biotina. Ayudan al cuerpo a obtener energía de los alimentos. La carencia es rara, pero más probable con consumo excesivo de alcohol, tras cirugía bariátrica y en algunas personas mayores.",
+          "intake": "Según indique la etiqueta. Tomarlo con comida reduce el enrojecimiento de la piel por la niacina (ácido nicotínico). La B2 puede teñir la orina de amarillo intenso; es inofensivo.",
+          "cautions": "Revise la etiqueta: la niacina de suplementos no debe pasar de 35 mg al día, y dosis altas de B6 durante mucho tiempo pueden dañar los nervios. La biotina puede alterar análisis, incluidos los de tiroides."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Thiamin",
+            "url": "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Riboflavin",
+            "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Niacin",
+            "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Vitamin B6",
+            "url": "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+          },
+          {
+            "name": "NIH ODS: Biotin",
+            "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "thiamin",
+      "uk": "Вітамін B1 (тіамін)",
+      "en": "Vitamin B1 (thiamine)",
+      "ru": "Витамин B1 (тиамин)",
+      "es": "Vitamina B1 (tiamina)",
+      "aliases": [
+        "тіамін",
+        "тиамин",
+        "thiamine",
+        "thiamin",
+        "tiamina",
+        "benfotiamine",
+        "бенфотіамін",
+        "бенфотиамин",
+        "b1",
+        "в1"
+      ],
+      "info": {
+        "uk": {
+          "about": "Вітамін B1. Допомагає організму отримувати енергію з їжі; при дефіциті страждають нерви. Дефіцит нечастий, але ймовірніший при зловживанні алкоголем, після баріатричних операцій і в деяких літніх людей.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Верхню межу не встановлено, але дуже великі кількості все одно можуть зашкодити. Фуросемід і протипухлинний препарат фторурацил можуть знижувати рівень тіаміну: якщо приймаєте їх, порадьтеся з лікарем."
+        },
+        "en": {
+          "about": "Vitamin B1. It helps the body release energy from food; deficiency damages nerves. Deficiency is uncommon, but more likely with heavy drinking, after weight-loss surgery and in some older people.",
+          "intake": "As the label says.",
+          "cautions": "No upper limit has been set, but very high intakes could still cause harm. Furosemide and the cancer drug fluorouracil can lower thiamin: if you take them, ask your doctor about it."
+        },
+        "ru": {
+          "about": "Витамин B1. Помогает организму получать энергию из пищи; при дефиците страдают нервы. Дефицит нечаст, но вероятнее при злоупотреблении алкоголем, после бариатрических операций и у некоторых пожилых людей.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Верхний предел не установлен, но очень большие количества всё же могут навредить. Фуросемид и противоопухолевый препарат фторурацил могут снижать уровень тиамина: если принимаете их, посоветуйтесь с врачом."
+        },
+        "es": {
+          "about": "Vitamina B1. Ayuda al cuerpo a obtener energía de los alimentos; su carencia daña los nervios. La carencia es poco común, pero más probable con consumo excesivo de alcohol, tras cirugía bariátrica y en algunas personas mayores.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "No hay límite máximo establecido, pero cantidades muy altas aún podrían causar daño. La furosemida y el fármaco contra el cáncer fluorouracilo pueden bajar la tiamina: si los toma, consulte a su médico."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Thiamin",
+            "url": "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "riboflavin",
+      "uk": "Вітамін B2 (рибофлавін)",
+      "en": "Vitamin B2 (riboflavin)",
+      "ru": "Витамин B2 (рибофлавин)",
+      "es": "Vitamina B2 (riboflavina)",
+      "aliases": [
+        "рибофлавін",
+        "рибофлавин",
+        "riboflavin",
+        "riboflavina",
+        "b2",
+        "в2"
+      ],
+      "info": {
+        "uk": {
+          "about": "Вітамін B2. Допомагає організму виробляти енергію й використовувати інші вітаміни групи B. Дефіцит дуже рідкісний. Його вивчають для профілактики мігрені, результати неоднозначні.",
+          "intake": "Як написано на етикетці. З однієї дози понад приблизно 27 мг організм засвоює мало.",
+          "cautions": "Може забарвлювати сечу в жовтий колір — це нешкідливо. Верхню межу не встановлено, але дуже великих доз краще уникати. Важливих взаємодій з ліками не відомо."
+        },
+        "en": {
+          "about": "Vitamin B2. It helps the body make energy and use other B vitamins. Deficiency is very rare. It is studied for preventing migraines, with mixed results.",
+          "intake": "As the label says. The body absorbs little from a single dose above about 27 mg.",
+          "cautions": "It can turn urine yellow; this is harmless. No upper limit has been set, but very high intakes are best avoided. No important interactions with medicines are known."
+        },
+        "ru": {
+          "about": "Витамин B2. Помогает организму вырабатывать энергию и использовать другие витамины группы B. Дефицит очень редок. Его изучают для профилактики мигрени, результаты неоднозначны.",
+          "intake": "Как написано на этикетке. Из одной дозы больше примерно 27 мг организм усваивает мало.",
+          "cautions": "Может окрашивать мочу в жёлтый цвет — это безвредно. Верхний предел не установлен, но очень больших доз лучше избегать. Важных взаимодействий с лекарствами не известно."
+        },
+        "es": {
+          "about": "Vitamina B2. Ayuda al cuerpo a producir energía y a usar otras vitaminas del grupo B. La carencia es muy rara. Se estudia para prevenir la migraña, con resultados dispares.",
+          "intake": "Según indique la etiqueta. El cuerpo absorbe poco de una sola dosis de más de unos 27 mg.",
+          "cautions": "Puede teñir la orina de amarillo; es inofensivo. No hay límite máximo establecido, pero conviene evitar dosis muy altas. No se conocen interacciones importantes con medicamentos."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Riboflavin",
+            "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "niacin",
+      "uk": "Вітамін B3 (ніацин)",
+      "en": "Vitamin B3 (niacin)",
+      "ru": "Витамин B3 (ниацин)",
+      "es": "Vitamina B3 (niacina)",
+      "aliases": [
+        "ніацин",
+        "ниацин",
+        "niacin",
+        "niacina",
+        "нікотинова кислота",
+        "никотиновая кислота",
+        "nicotinic acid",
+        "нікотинамід",
+        "никотинамид",
+        "niacinamide",
+        "nicotinamide",
+        "b3",
+        "в3",
+        "pp",
+        "рр"
+      ],
+      "info": {
+        "uk": {
+          "about": "Вітамін B3 (нікотинова кислота або нікотинамід). Допомагає перетворювати їжу на енергію. Високі дози нікотинової кислоти застосовували для зниження холестерину, але додавання її до статину у великих дослідженнях не зменшило інфарктів і смертей.",
+          "intake": "З їжею: так менше почервоніння шкіри від нікотинової кислоти.",
+          "cautions": "Верхня межа для дорослих із добавок — 35 мг на день; більші дози — лише під наглядом лікаря. Від 30–50 мг нікотинова кислота часто викликає почервоніння; тривалі високі дози можуть шкодити печінці й підвищувати цукор, тож при прийомі ліків від діабету цукор слід контролювати. Протитуберкульозні препарати ізоніазид і піразинамід можуть знижувати рівень ніацину."
+        },
+        "en": {
+          "about": "Vitamin B3 (nicotinic acid or nicotinamide). It helps turn food into energy. High-dose nicotinic acid was used for cholesterol, but adding it to a statin didn't lower heart attacks or deaths in large trials.",
+          "intake": "With food: this reduces flushing from nicotinic acid.",
+          "cautions": "Upper limit for adults from supplements: 35 mg a day; higher doses only under a doctor's supervision. From 30–50 mg nicotinic acid often causes flushing; long-term high doses can harm the liver and raise blood sugar, so blood sugar should be checked with diabetes medicines. The TB drugs isoniazid and pyrazinamide can lower niacin."
+        },
+        "ru": {
+          "about": "Витамин B3 (никотиновая кислота или никотинамид). Помогает превращать пищу в энергию. Высокие дозы никотиновой кислоты применяли для снижения холестерина, но добавление её к статину в больших исследованиях не уменьшило инфарктов и смертей.",
+          "intake": "С едой: так меньше покраснение кожи от никотиновой кислоты.",
+          "cautions": "Верхний предел для взрослых из добавок — 35 мг в день; бо́льшие дозы — только под наблюдением врача. От 30–50 мг никотиновая кислота часто вызывает покраснение; длительные высокие дозы могут вредить печени и повышать сахар, поэтому при приёме лекарств от диабета сахар нужно контролировать. Противотуберкулёзные препараты изониазид и пиразинамид могут снижать уровень ниацина."
+        },
+        "es": {
+          "about": "Vitamina B3 (ácido nicotínico o nicotinamida). Ayuda a convertir los alimentos en energía. Las dosis altas de ácido nicotínico se usaron para el colesterol, pero añadirlo a una estatina no redujo infartos ni muertes en grandes ensayos.",
+          "intake": "Con comida: así hay menos enrojecimiento por el ácido nicotínico.",
+          "cautions": "Límite máximo para adultos procedente de suplementos: 35 mg al día; dosis mayores solo bajo control médico. Desde 30–50 mg el ácido nicotínico suele causar enrojecimiento; las dosis altas prolongadas pueden dañar el hígado y subir el azúcar, por lo que con medicamentos para la diabetes hay que vigilar la glucosa. Los antituberculosos isoniazida y pirazinamida pueden bajar la niacina."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Niacin",
+            "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "chromium",
+      "uk": "Хром",
+      "en": "Chromium",
+      "ru": "Хром",
+      "es": "Cromo",
+      "aliases": [
+        "хром",
+        "chromium",
+        "cromo",
+        "піколінат хрому",
+        "пиколинат хрома",
+        "chromium picolinate"
+      ],
+      "info": {
+        "uk": {
+          "about": "Мікроелемент, який, можливо, допомагає дії інсуліну. Його продають для контролю цукру й схуднення, але результати непослідовні, а ефект дуже малий.",
+          "intake": "Як написано на етикетці. Антациди зменшують його засвоєння.",
+          "cautions": "Верхню межу не встановлено. З інсуліном чи іншими ліками від діабету може спричинити надто низький цукор. Людям із хворобами нирок чи печінки слід бути обережними. Прийнятий одночасно, хром зменшував засвоєння левотироксину (див. сумісність)."
+        },
+        "en": {
+          "about": "A trace mineral that might help insulin work. It is sold for blood sugar and weight loss, but results are inconsistent and any effects are very small.",
+          "intake": "As the label says. Antacids reduce its absorption.",
+          "cautions": "No upper limit has been set. With insulin or other diabetes medicines it might cause low blood sugar. People with kidney or liver disease should be cautious. Taken at the same time, it reduced levothyroxine absorption (see the compatibility list)."
+        },
+        "ru": {
+          "about": "Микроэлемент, который, возможно, помогает действию инсулина. Его продают для контроля сахара и похудения, но результаты непоследовательны, а эффект очень мал.",
+          "intake": "Как написано на этикетке. Антациды уменьшают его усвоение.",
+          "cautions": "Верхний предел не установлен. С инсулином или другими лекарствами от диабета может вызвать слишком низкий сахар. Людям с болезнями почек или печени следует быть осторожными. Принятый одновременно, хром уменьшал усвоение левотироксина (см. совместимость)."
+        },
+        "es": {
+          "about": "Oligoelemento que podría ayudar a la acción de la insulina. Se vende para el azúcar en sangre y para adelgazar, pero los resultados son inconsistentes y el efecto es muy pequeño.",
+          "intake": "Según indique la etiqueta. Los antiácidos reducen su absorción.",
+          "cautions": "No hay límite máximo establecido. Con insulina u otros medicamentos para la diabetes podría bajar demasiado el azúcar. Las personas con enfermedad renal o hepática deben tener precaución. Tomado a la vez, redujo la absorción de levotiroxina (vea la compatibilidad)."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Chromium",
+            "url": "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "boron",
+      "uk": "Бор",
+      "en": "Boron",
+      "ru": "Бор",
+      "es": "Boro",
+      "aliases": [
+        "бор",
+        "boron",
+        "boro"
+      ],
+      "info": {
+        "uk": {
+          "about": "Мікроелемент, що є в багатьох продуктах — фруктах, овочах, горіхах. Не вважається незамінним. Схоже, впливає на обмін кальцію й магнію, але доказів користі добавок мало.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Верхня межа для дорослих — 20 мг на день; більше може вплинути на чоловічу фертильність, а великі дози спричиняють отруєння. Не приймайте при проблемах із нирками. Може діяти як естроген: уникайте при гормонозалежних станах."
+        },
+        "en": {
+          "about": "A trace element found in many foods, such as fruit, vegetables and nuts. It isn't classed as essential. It seems to affect how the body handles calcium and magnesium, but evidence for supplements is limited.",
+          "intake": "As the label says.",
+          "cautions": "Upper limit for adults: 20 mg a day; more may affect male fertility, and large doses can cause poisoning. Don't take it with kidney problems. It might act like oestrogen: avoid it with hormone-sensitive conditions."
+        },
+        "ru": {
+          "about": "Микроэлемент, который есть во многих продуктах — фруктах, овощах, орехах. Не считается незаменимым. Похоже, влияет на обмен кальция и магния, но доказательств пользы добавок мало.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Верхний предел для взрослых — 20 мг в день; больше может повлиять на мужскую фертильность, а большие дозы вызывают отравление. Не принимайте при проблемах с почками. Может действовать как эстроген: избегайте при гормонозависимых состояниях."
+        },
+        "es": {
+          "about": "Oligoelemento presente en muchos alimentos, como frutas, verduras y frutos secos. No se considera esencial. Parece influir en cómo el cuerpo maneja el calcio y el magnesio, pero hay poca evidencia sobre los suplementos.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Límite máximo para adultos: 20 mg al día; más puede afectar la fertilidad masculina, y las dosis grandes causan intoxicación. No lo tome si tiene problemas de riñón. Podría actuar como un estrógeno: evítelo en afecciones sensibles a hormonas."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Boron",
+            "url": "https://ods.od.nih.gov/factsheets/Boron-HealthProfessional/"
+          },
+          {
+            "name": "MedlinePlus: Boron",
+            "url": "https://medlineplus.gov/druginfo/natural/894.html"
+          }
+        ]
+      }
+    },
+    {
+      "key": "collagen",
+      "uk": "Колаген",
+      "en": "Collagen",
+      "ru": "Коллаген",
+      "es": "Colágeno",
+      "aliases": [
+        "колаген",
+        "коллаген",
+        "collagen",
+        "colágeno",
+        "colageno"
+      ],
+      "info": {
+        "uk": {
+          "about": "Колагенові пептиди — дрібні частинки тваринного білка колагену. Їх приймають для сухої чи старіючої шкіри та при остеоартриті; чи помітний ефект — неясно, доказів мало.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Побічні ефекти рідкісні. Уникайте під час вагітності й годування груддю: безпеку не вивчено. Якщо маєте харчову алергію, перевірте на етикетці, з чого зроблено колаген."
+        },
+        "en": {
+          "about": "Collagen peptides are small pieces of animal collagen protein. They are taken for dry or ageing skin and for osteoarthritis; it isn't clear that the effect is noticeable, and the evidence is weak.",
+          "intake": "As the label says.",
+          "cautions": "Side effects are rare. Avoid in pregnancy and breast-feeding: safety hasn't been studied. Check the label for the source if you have a food allergy."
+        },
+        "ru": {
+          "about": "Коллагеновые пептиды — мелкие частицы животного белка коллагена. Их принимают для сухой или стареющей кожи и при остеоартрите; заметен ли эффект — неясно, доказательств мало.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Побочные эффекты редки. Избегайте во время беременности и кормления грудью: безопасность не изучена. Если у вас пищевая аллергия, проверьте на этикетке, из чего сделан коллаген."
+        },
+        "es": {
+          "about": "Los péptidos de colágeno son pequeños fragmentos de la proteína de colágeno animal. Se toman para la piel seca o envejecida y la artrosis; no está claro que el efecto se note y la evidencia es escasa.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Los efectos secundarios son raros. Evítelo en el embarazo y la lactancia: no se ha estudiado su seguridad. Si tiene alergia alimentaria, revise en la etiqueta de qué fuente procede."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: Collagen peptides",
+            "url": "https://medlineplus.gov/druginfo/natural/1606.html"
+          },
+          {
+            "name": "MSK: Collagen",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/collagen"
+          }
+        ]
+      }
+    },
+    {
+      "key": "theanine",
+      "uk": "L-теанін",
+      "en": "L-theanine",
+      "ru": "L-теанин",
+      "es": "L-teanina",
+      "aliases": [
+        "теанін",
+        "теанин",
+        "theanine",
+        "teanina",
+        "l-теанін",
+        "l-теанин",
+        "l-theanine",
+        "suntheanine"
+      ],
+      "info": {
+        "uk": {
+          "about": "Амінокислота, що є в чаї та деяких грибах. Її приймають для зосередженості, від стресу, тривоги й для сну; даних на людях мало, результати неоднозначні.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Ймовірно безпечний при короткому прийомі; безпека тривалого прийому неясна. Може знижувати тиск: якщо приймаєте ліки від тиску, уважно його контролюйте. Із заспокійливими й снодійними може посилювати сонливість. Уникайте під час вагітності й годування груддю."
+        },
+        "en": {
+          "about": "An amino acid found in tea and some mushrooms. It is taken for focus, stress, anxiety and sleep; human data are limited and results are mixed.",
+          "intake": "As the label says.",
+          "cautions": "Possibly safe for short-term use; long-term safety is unclear. It might lower blood pressure: check it closely if you take blood-pressure medicines. With sedatives and sleeping pills it may add to drowsiness. Avoid in pregnancy and breast-feeding."
+        },
+        "ru": {
+          "about": "Аминокислота, которая есть в чае и некоторых грибах. Её принимают для концентрации, от стресса, тревоги и для сна; данных на людях мало, результаты неоднозначны.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Вероятно безопасен при коротком приёме; безопасность длительного приёма неясна. Может снижать давление: если принимаете лекарства от давления, внимательно его контролируйте. С успокоительными и снотворными может усиливать сонливость. Избегайте во время беременности и кормления грудью."
+        },
+        "es": {
+          "about": "Aminoácido presente en el té y en algunas setas. Se toma para la concentración, el estrés, la ansiedad y el sueño; hay pocos datos en personas y los resultados son dispares.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Posiblemente seguro a corto plazo; no está clara su seguridad a largo plazo. Podría bajar la presión arterial: vigílela si toma medicamentos para la presión. Con sedantes y somníferos puede aumentar la somnolencia. Evítelo en el embarazo y la lactancia."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: Theanine",
+            "url": "https://medlineplus.gov/druginfo/natural/1053.html"
+          },
+          {
+            "name": "MSK: L-theanine",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/l-theanine"
+          }
+        ]
+      }
+    },
+    {
+      "key": "five_htp",
+      "uk": "5-HTP",
+      "en": "5-HTP",
+      "ru": "5-HTP",
+      "es": "5-HTP",
+      "aliases": [
+        "5-htp",
+        "5 htp",
+        "5-гідрокситриптофан",
+        "5-гидрокситриптофан",
+        "5-hydroxytryptophan",
+        "5-hidroxitriptófano",
+        "гріфонія",
+        "гриффония",
+        "griffonia"
+      ],
+      "info": {
+        "uk": {
+          "about": "Речовина, з якої організм може робити серотонін; добавки виготовляють із насіння африканської рослини гріфонії (Griffonia simplicifolia). Може допомагати при депресії деяким людям; доказів щодо сну й апетиту мало.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Не поєднуйте з антидепресантами (СІЗЗС, інгібітори МАО, трициклічні) чи іншими препаратами, що підвищують серотонін, без нагляду лікаря: ризик серотонінового синдрому. Уникайте разом зі звіробоєм, SAMe і карбідопою. Припиніть щонайменше за 2 тижні до операції. Може спотворювати аналіз сечі на 5-ГІОК. Забруднені продукти пов'язували з синдромом еозинофілії-міалгії. Уникайте під час вагітності й годування груддю."
+        },
+        "en": {
+          "about": "A substance the body can turn into serotonin; supplements are made from the seeds of the African plant Griffonia simplicifolia. It may help depression in some people; evidence for sleep and appetite is limited.",
+          "intake": "As the label says.",
+          "cautions": "Don't combine with antidepressants (SSRIs, MAOIs, tricyclics) or other serotonin drugs unless a doctor supervises: risk of serotonin syndrome. Avoid with St John's wort, SAMe and carbidopa. Stop at least 2 weeks before surgery. It can distort the urine 5-HIAA test. Contaminated products have been linked to eosinophilia-myalgia syndrome. Avoid in pregnancy and breast-feeding."
+        },
+        "ru": {
+          "about": "Вещество, из которого организм может делать серотонин; добавки производят из семян африканского растения гриффонии (Griffonia simplicifolia). Может помогать при депрессии некоторым людям; доказательств для сна и аппетита мало.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Не сочетайте с антидепрессантами (СИОЗС, ингибиторы МАО, трициклические) или другими препаратами, повышающими серотонин, без наблюдения врача: риск серотонинового синдрома. Избегайте вместе со зверобоем, SAMe и карбидопой. Прекратите минимум за 2 недели до операции. Может искажать анализ мочи на 5-ОИУК. Загрязнённые продукты связывали с синдромом эозинофилии-миалгии. Избегайте во время беременности и кормления грудью."
+        },
+        "es": {
+          "about": "Sustancia que el cuerpo puede convertir en serotonina; los suplementos se obtienen de las semillas de la planta africana Griffonia simplicifolia. Puede ayudar en la depresión a algunas personas; hay poca evidencia para el sueño y el apetito.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "No lo combine con antidepresivos (ISRS, IMAO, tricíclicos) u otros fármacos que aumentan la serotonina sin supervisión médica: riesgo de síndrome serotoninérgico. Evítelo con hipérico (hierba de San Juan), SAMe y carbidopa. Suspéndalo al menos 2 semanas antes de una cirugía. Puede alterar el análisis de 5-HIAA en orina. Productos contaminados se han relacionado con el síndrome de eosinofilia-mialgia. Evítelo en el embarazo y la lactancia."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: 5-HTP",
+            "url": "https://medlineplus.gov/druginfo/natural/794.html"
+          },
+          {
+            "name": "MSK: 5-HTP",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/5-htp-01"
+          }
+        ]
+      }
+    },
+    {
+      "key": "nac",
+      "uk": "N-ацетилцистеїн (NAC)",
+      "en": "N-acetyl cysteine (NAC)",
+      "ru": "N-ацетилцистеин (NAC)",
+      "es": "N-acetilcisteína (NAC)",
+      "aliases": [
+        "nac",
+        "ацетилцистеїн",
+        "ацетилцистеин",
+        "acetylcysteine",
+        "acetyl cysteine",
+        "acetilcisteína",
+        "acetilcisteina",
+        "ацц",
+        "acc",
+        "флуімуцил",
+        "флуимуцил",
+        "fluimucil"
+      ],
+      "info": {
+        "uk": {
+          "about": "N-ацетилцистеїн отримують з амінокислоти L-цистеїну. Як ліки він лікує отруєння парацетамолом, а деякі форми розріджують мокротиння. Як добавку його приймають при багатьох станах без надійних доказів.",
+          "intake": "Як написано на етикетці. Має неприємний запах, який деяким людям важко терпіти.",
+          "cautions": "Не приймайте з нітрогліцерином: сильний головний біль і низький тиск. Може викликати нудоту, блювання чи діарею. Обережно з ліками від тиску, антикоагулянтами та при астмі. Припиніть щонайменше за 2 тижні до операції. Під час вагітності — лише за медичними показаннями; при годуванні груддю — уникайте. Підозра на передозування парацетамолу — це привід для невідкладної допомоги, а не для добавки."
+        },
+        "en": {
+          "about": "N-acetyl cysteine comes from the amino acid L-cysteine. As a medicine it treats paracetamol (acetaminophen) poisoning, and some forms loosen mucus. As a supplement it is used for many conditions without good evidence.",
+          "intake": "As the label says. It has an unpleasant smell that some people find hard to tolerate.",
+          "cautions": "Don't take it with nitroglycerin: severe headache and low blood pressure. It may cause nausea, vomiting or diarrhoea. Caution with blood-pressure medicines and blood thinners, and with asthma. Stop at least 2 weeks before surgery. In pregnancy only if medically needed; avoid when breast-feeding. A suspected paracetamol overdose needs emergency care, not a supplement."
+        },
+        "ru": {
+          "about": "N-ацетилцистеин получают из аминокислоты L-цистеина. Как лекарство он лечит отравление парацетамолом, а некоторые формы разжижают мокроту. Как добавку его принимают при многих состояниях без надёжных доказательств.",
+          "intake": "Как написано на этикетке. Имеет неприятный запах, который некоторым людям трудно переносить.",
+          "cautions": "Не принимайте с нитроглицерином: сильная головная боль и низкое давление. Может вызывать тошноту, рвоту или диарею. Осторожно с лекарствами от давления, антикоагулянтами и при астме. Прекратите минимум за 2 недели до операции. Во время беременности — только по медицинским показаниям; при кормлении грудью — избегайте. Подозрение на передозировку парацетамола — повод для неотложной помощи, а не для добавки."
+        },
+        "es": {
+          "about": "La N-acetilcisteína procede del aminoácido L-cisteína. Como medicamento trata la intoxicación por paracetamol y algunas formas aflojan la mucosidad. Como suplemento se usa para muchas afecciones sin buena evidencia.",
+          "intake": "Según indique la etiqueta. Tiene un olor desagradable que a algunas personas les cuesta tolerar.",
+          "cautions": "No lo tome con nitroglicerina: dolor de cabeza intenso y presión baja. Puede causar náuseas, vómitos o diarrea. Precaución con medicamentos para la presión, anticoagulantes y en caso de asma. Suspéndalo al menos 2 semanas antes de una cirugía. En el embarazo, solo si es médicamente necesario; evítelo en la lactancia. Una posible sobredosis de paracetamol requiere atención urgente, no un suplemento."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: N-acetyl cysteine",
+            "url": "https://medlineplus.gov/druginfo/natural/1018.html"
+          },
+          {
+            "name": "MSK: N-acetylcysteine",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/n-acetylcysteine"
+          }
+        ]
+      }
+    },
+    {
+      "key": "carnitine",
+      "uk": "L-карнітин",
+      "en": "L-carnitine",
+      "ru": "L-карнитин",
+      "es": "L-carnitina",
+      "aliases": [
+        "карнітин",
+        "карнитин",
+        "carnitine",
+        "carnitina",
+        "l-карнітин",
+        "l-карнитин",
+        "l-carnitine",
+        "acetyl-l-carnitine",
+        "ацетил-l-карнітин",
+        "ацетил-l-карнитин"
+      ],
+      "info": {
+        "uk": {
+          "about": "Речовина, яку організм виробляє з амінокислот лізину й метіоніну; вона переносить жири в мітохондрії для отримання енергії. Здорові люди виробляють її достатньо. Докази для спорту й схуднення неоднозначні.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Близько 3 г на день можуть викликати нудоту, блювання, спазми, діарею та рибний запах тіла. Може підвищувати ризик кровотечі з варфарином та іншими антикоагулянтами. У людей з епілепсією може провокувати напади. Вальпроат та деякі інші протиепілептичні препарати знижують рівень карнітину."
+        },
+        "en": {
+          "about": "A substance the body makes from the amino acids lysine and methionine; it carries fats into mitochondria to make energy. Healthy people make enough. Evidence for exercise and weight loss is mixed.",
+          "intake": "As the label says.",
+          "cautions": "About 3 g a day can cause nausea, vomiting, cramps, diarrhoea and a fishy body odour. It may raise bleeding risk with warfarin and other blood thinners. It can trigger seizures in people with seizure disorders. Valproate and some other epilepsy drugs lower carnitine levels."
+        },
+        "ru": {
+          "about": "Вещество, которое организм вырабатывает из аминокислот лизина и метионина; оно переносит жиры в митохондрии для получения энергии. Здоровые люди вырабатывают его достаточно. Доказательства для спорта и похудения неоднозначны.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Около 3 г в день могут вызывать тошноту, рвоту, спазмы, диарею и рыбный запах тела. Может повышать риск кровотечения с варфарином и другими антикоагулянтами. У людей с эпилепсией может провоцировать приступы. Вальпроат и некоторые другие противоэпилептические препараты снижают уровень карнитина."
+        },
+        "es": {
+          "about": "Sustancia que el cuerpo produce a partir de los aminoácidos lisina y metionina; lleva las grasas a las mitocondrias para obtener energía. Las personas sanas producen suficiente. La evidencia para el deporte y la pérdida de peso es dispar.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Unos 3 g al día pueden causar náuseas, vómitos, calambres, diarrea y olor corporal a pescado. Puede aumentar el riesgo de sangrado con warfarina y otros anticoagulantes. Puede provocar convulsiones en personas con epilepsia. El valproato y algunos otros antiepilépticos bajan la carnitina."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Carnitine",
+            "url": "https://ods.od.nih.gov/factsheets/Carnitine-HealthProfessional/"
+          },
+          {
+            "name": "MSK: Carnitine",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/carnitine"
+          }
+        ]
+      }
+    },
+    {
+      "key": "arginine",
+      "uk": "L-аргінін",
+      "en": "L-arginine",
+      "ru": "L-аргинин",
+      "es": "L-arginina",
+      "aliases": [
+        "аргінін",
+        "аргинин",
+        "arginine",
+        "arginina",
+        "l-аргінін",
+        "l-аргинин",
+        "l-arginine",
+        "тівортін",
+        "тивортин",
+        "tivortin"
+      ],
+      "info": {
+        "uk": {
+          "about": "Амінокислота, з якої організм утворює оксид азоту, що розширює судини. Можливо ефективна при підвищеному тиску й для кровотоку при захворюванні периферичних артерій; для спорту докази обмежені й суперечливі.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Не приймайте після нещодавнього інфаркту. Може знижувати тиск і цукор: обережно з ліками від тиску й діабету. Може підвищувати ризик кровотечі з антикоагулянтами. Припиніть щонайменше за 2 тижні до операції. При хворобах нирок може підвищувати калій. Може викликати біль у животі, здуття чи діарею."
+        },
+        "en": {
+          "about": "An amino acid the body turns into nitric oxide, which widens blood vessels. It is possibly effective for high blood pressure and for blood flow in peripheral arterial disease; for exercise the evidence is limited and conflicting.",
+          "intake": "As the label says.",
+          "cautions": "Don't take it after a recent heart attack. It may lower blood pressure and blood sugar: be careful with blood-pressure and diabetes medicines. It may raise bleeding risk with blood thinners. Stop at least 2 weeks before surgery. With kidney disease it can raise potassium. It may cause stomach pain, bloating or diarrhoea."
+        },
+        "ru": {
+          "about": "Аминокислота, из которой организм образует оксид азота, расширяющий сосуды. Возможно эффективна при повышенном давлении и для кровотока при заболевании периферических артерий; для спорта доказательства ограничены и противоречивы.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Не принимайте после недавнего инфаркта. Может снижать давление и сахар: осторожно с лекарствами от давления и диабета. Может повышать риск кровотечения с антикоагулянтами. Прекратите минимум за 2 недели до операции. При болезнях почек может повышать калий. Может вызывать боль в животе, вздутие или диарею."
+        },
+        "es": {
+          "about": "Aminoácido que el cuerpo convierte en óxido nítrico, que dilata los vasos sanguíneos. Posiblemente eficaz para la presión alta y para el flujo sanguíneo en la enfermedad arterial periférica; para el deporte la evidencia es limitada y contradictoria.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "No lo tome tras un infarto reciente. Puede bajar la presión y el azúcar: precaución con medicamentos para la presión y la diabetes. Puede aumentar el riesgo de sangrado con anticoagulantes. Suspéndalo al menos 2 semanas antes de una cirugía. Con enfermedad renal puede subir el potasio. Puede causar dolor de estómago, hinchazón o diarrea."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: L-arginine",
+            "url": "https://medlineplus.gov/druginfo/natural/875.html"
+          },
+          {
+            "name": "NIH ODS: Exercise and athletic performance",
+            "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "taurine",
+      "uk": "Таурин",
+      "en": "Taurine",
+      "ru": "Таурин",
+      "es": "Taurina",
+      "aliases": [
+        "таурин",
+        "taurine",
+        "taurina",
+        "дибікор",
+        "дибикор",
+        "dibikor"
+      ],
+      "info": {
+        "uk": {
+          "about": "Амінокислота, що є в м'ясі, рибі й молочних продуктах; організм також виробляє її з цистеїну. Часто входить до енергетичних напоїв; користь не доведена.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Може посилювати дію ліків від тиску. Великі кількості, особливо з алкоголем чи з кофеїном в енергетиках, завдавали серйозної шкоди, аж до смерті. Енергетики також містять багато кофеїну і можуть містити багато доданого цукру."
+        },
+        "en": {
+          "about": "An amino acid found in meat, fish and dairy; the body also makes it from cysteine. It is a common ingredient of energy drinks; its benefits are not well established.",
+          "intake": "As the label says.",
+          "cautions": "It may increase the effect of blood-pressure medicines. Large amounts, especially with alcohol or with caffeine in energy drinks, have caused serious harm, including deaths. Energy drinks also contain a lot of caffeine and may contain a lot of added sugar."
+        },
+        "ru": {
+          "about": "Аминокислота, которая есть в мясе, рыбе и молочных продуктах; организм также вырабатывает её из цистеина. Часто входит в энергетические напитки; польза не доказана.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Может усиливать действие лекарств от давления. Большие количества, особенно с алкоголем или с кофеином в энергетиках, наносили серьёзный вред, вплоть до смерти. Энергетики также содержат много кофеина и могут содержать много добавленного сахара."
+        },
+        "es": {
+          "about": "Aminoácido presente en la carne, el pescado y los lácteos; el cuerpo también la produce a partir de la cisteína. Es un ingrediente habitual de las bebidas energéticas; sus beneficios no están bien demostrados.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Puede aumentar el efecto de los medicamentos para la presión. Grandes cantidades, sobre todo con alcohol o con la cafeína de las bebidas energéticas, han causado daños graves, incluso muertes. Las bebidas energéticas también tienen mucha cafeína y pueden tener mucho azúcar añadido."
+        },
+        "sources": [
+          {
+            "name": "MSK: Taurine",
+            "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/taurine"
+          },
+          {
+            "name": "NCCIH: Energy drinks",
+            "url": "https://www.nccih.nih.gov/health/energy-drinks"
+          }
+        ]
+      }
+    },
+    {
+      "key": "lutein",
+      "uk": "Лютеїн",
+      "en": "Lutein",
+      "ru": "Лютеин",
+      "es": "Luteína",
+      "aliases": [
+        "лютеїн",
+        "лютеин",
+        "lutein",
+        "luteína",
+        "luteina",
+        "зеаксантин",
+        "zeaxanthin",
+        "areds"
+      ],
+      "info": {
+        "uk": {
+          "about": "Каротиноїдний пігмент, що є в жовтках, шпинаті, капусті кале й кукурудзі; накопичується в жовтій плямі ока. Разом із зеаксантином входить до формули AREDS2 при проміжній чи пізній віковій макулярній дегенерації.",
+          "intake": "З їжею, що містить жир: так він засвоюється найкраще.",
+          "cautions": "Ймовірно безпечний. Бета-каротин може зменшувати його засвоєння. Старі формули для очей із бета-каротином підвищують ризик раку легень у курців; AREDS2 його не містить."
+        },
+        "en": {
+          "about": "A carotenoid pigment in egg yolks, spinach, kale and corn; it is found in the macula of the eye. With zeaxanthin it is part of the AREDS2 formula for intermediate or late age-related macular degeneration.",
+          "intake": "With a meal that contains fat: it is absorbed best that way.",
+          "cautions": "Likely safe. Beta-carotene can reduce its absorption. Older eye formulas with beta-carotene raise lung cancer risk in smokers; AREDS2 contains none."
+        },
+        "ru": {
+          "about": "Каротиноидный пигмент, который есть в желтках, шпинате, капусте кале и кукурузе; накапливается в жёлтом пятне глаза. Вместе с зеаксантином входит в формулу AREDS2 при промежуточной или поздней возрастной макулярной дегенерации.",
+          "intake": "С едой, содержащей жир: так он усваивается лучше всего.",
+          "cautions": "Вероятно безопасен. Бета-каротин может уменьшать его усвоение. Старые формулы для глаз с бета-каротином повышают риск рака лёгких у курящих; AREDS2 его не содержит."
+        },
+        "es": {
+          "about": "Pigmento carotenoide presente en la yema de huevo, las espinacas, la col rizada y el maíz; se encuentra en la mácula del ojo. Con la zeaxantina forma parte de la fórmula AREDS2 para la degeneración macular asociada a la edad intermedia o avanzada.",
+          "intake": "Con una comida que contenga grasa: así se absorbe mejor.",
+          "cautions": "Probablemente seguro. El betacaroteno puede reducir su absorción. Las fórmulas oculares antiguas con betacaroteno aumentan el riesgo de cáncer de pulmón en fumadores; AREDS2 no lo contiene."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: Lutein",
+            "url": "https://medlineplus.gov/druginfo/natural/754.html"
+          },
+          {
+            "name": "National Eye Institute: AREDS2 supplements",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/nutritional-supplements-age-related-macular-degeneration"
+          }
+        ]
+      }
+    },
+    {
+      "key": "psyllium",
+      "uk": "Псиліум",
+      "en": "Psyllium",
+      "ru": "Псиллиум",
+      "es": "Psilio",
+      "aliases": [
+        "псиліум",
+        "псиллиум",
+        "psyllium",
+        "psilio",
+        "подорожник блошиний",
+        "подорожник блошиный",
+        "ispaghula",
+        "мукофальк",
+        "mucofalk",
+        "metamucil"
+      ],
+      "info": {
+        "uk": {
+          "about": "Клітковина з оболонки насіння подорожника яйцеподібного (Plantago ovata). Допомагає при закрепах і може знижувати ЛПНЩ-холестерин у людей із помірно підвищеним холестерином.",
+          "intake": "Випивайте щонайменше 240 мл рідини на кожні 3–5 г оболонки. Починайте з малої дози й збільшуйте поступово. Приймайте через 30–60 хвилин після інших ліків.",
+          "cautions": "Без достатньої кількості рідини може спричинити задуху чи закупорку кишечника. Не застосовуйте при проблемах із ковтанням, звуженні чи непрохідності кишечника, а також після колоректальних аденом. Може викликати гази, біль у животі чи нудоту. Залізо — за 1 годину до або через 4 години після псиліуму."
+        },
+        "en": {
+          "about": "Fibre from the seed husks of Plantago ovata. It relieves constipation and can lower LDL cholesterol in people with mildly raised cholesterol.",
+          "intake": "Drink at least 240 ml of fluid for every 3–5 g of husk. Start low and increase slowly. Take it 30–60 minutes after other medicines.",
+          "cautions": "Without enough fluid it can cause choking or block the gut. Don't use it with swallowing problems, a narrowed or blocked bowel, or after colorectal adenomas. It may cause gas, stomach pain or nausea. Iron: 1 hour before or 4 hours after psyllium."
+        },
+        "ru": {
+          "about": "Клетчатка из оболочки семян подорожника яйцевидного (Plantago ovata). Помогает при запорах и может снижать ЛПНП-холестерин у людей с умеренно повышенным холестерином.",
+          "intake": "Выпивайте минимум 240 мл жидкости на каждые 3–5 г оболочки. Начинайте с малой дозы и увеличивайте постепенно. Принимайте через 30–60 минут после других лекарств.",
+          "cautions": "Без достаточного количества жидкости может вызвать удушье или закупорку кишечника. Не применяйте при проблемах с глотанием, сужении или непроходимости кишечника, а также после колоректальных аденом. Может вызывать газы, боль в животе или тошноту. Железо — за 1 час до или через 4 часа после псиллиума."
+        },
+        "es": {
+          "about": "Fibra de la cáscara de las semillas de Plantago ovata. Alivia el estreñimiento y puede bajar el colesterol LDL en personas con el colesterol algo elevado.",
+          "intake": "Beba al menos 240 ml de líquido por cada 3–5 g de cáscara. Empiece con poco y aumente poco a poco. Tómelo 30–60 minutos después de otros medicamentos.",
+          "cautions": "Sin suficiente líquido puede causar atragantamiento u obstruir el intestino. No lo use si tiene problemas para tragar, el intestino estrechado u obstruido, o antecedentes de adenomas colorrectales. Puede causar gases, dolor de estómago o náuseas. Hierro: 1 hora antes o 4 horas después del psilio."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: Blond psyllium",
+            "url": "https://medlineplus.gov/druginfo/natural/866.html"
+          }
+        ]
+      }
+    },
+    {
+      "key": "msm",
+      "uk": "МСМ (метилсульфонілметан)",
+      "en": "MSM (methylsulfonylmethane)",
+      "ru": "МСМ (метилсульфонилметан)",
+      "es": "MSM (metilsulfonilmetano)",
+      "aliases": [
+        "msm",
+        "мсм",
+        "метилсульфонілметан",
+        "метилсульфонилметан",
+        "methylsulfonylmethane",
+        "metilsulfonilmetano"
+      ],
+      "info": {
+        "uk": {
+          "about": "Метилсульфонілметан — сірковмісна речовина, яка природно є і в організмі. Може трохи зменшувати біль і набряк при остеоартриті; доказів мало.",
+          "intake": "Як написано на етикетці; взаємодій з їжею не відомо.",
+          "cautions": "У деяких людей може викликати нудоту, діарею, здуття чи дискомфорт у животі. Вважається ймовірно безпечним до 6 місяців; довший прийом вивчено недостатньо."
+        },
+        "en": {
+          "about": "Methylsulfonylmethane, a sulphur-containing chemical that also occurs naturally in the body. It may slightly reduce pain and swelling in osteoarthritis; evidence is limited.",
+          "intake": "As the label says; there are no known interactions with food.",
+          "cautions": "In some people it may cause nausea, diarrhoea, bloating or stomach discomfort. It is considered possibly safe for up to 6 months; longer use hasn't been studied enough."
+        },
+        "ru": {
+          "about": "Метилсульфонилметан — серосодержащее вещество, которое естественно есть и в организме. Может немного уменьшать боль и отёк при остеоартрите; доказательств мало.",
+          "intake": "Как написано на этикетке; взаимодействий с едой не известно.",
+          "cautions": "У некоторых людей может вызывать тошноту, диарею, вздутие или дискомфорт в животе. Считается вероятно безопасным до 6 месяцев; более долгий приём изучен недостаточно."
+        },
+        "es": {
+          "about": "Metilsulfonilmetano, una sustancia con azufre que también está de forma natural en el cuerpo. Puede reducir algo el dolor y la inflamación en la artrosis; la evidencia es limitada.",
+          "intake": "Según indique la etiqueta; no se conocen interacciones con alimentos.",
+          "cautions": "En algunas personas puede causar náuseas, diarrea, hinchazón o molestias de estómago. Se considera posiblemente seguro hasta 6 meses; el uso más prolongado no se ha estudiado lo suficiente."
+        },
+        "sources": [
+          {
+            "name": "MedlinePlus: MSM",
+            "url": "https://medlineplus.gov/druginfo/natural/522.html"
+          }
+        ]
+      }
+    },
+    {
+      "key": "beta_alanine",
+      "uk": "Бета-аланін",
+      "en": "Beta-alanine",
+      "ru": "Бета-аланин",
+      "es": "Beta-alanina",
+      "aliases": [
+        "бета-аланін",
+        "бета-аланин",
+        "beta-alanine",
+        "beta alanine",
+        "beta-alanina",
+        "carnosyn"
+      ],
+      "info": {
+        "uk": {
+          "about": "Амінокислота, що підвищує вміст карнозину в м'язах. Може допомагати в коротких інтенсивних зусиллях тривалістю близько 1–4 хвилин, але результати досліджень неоднозначні.",
+          "intake": "Розділіть добову кількість на менші порції, щоб зменшити поколювання; радять приймати з їжею.",
+          "cautions": "Часто викликає поколювання шкіри, переважно на обличчі; це не шкідливо. Даних про безпеку прийому понад 1 рік немає."
+        },
+        "en": {
+          "about": "An amino acid that raises carnosine in muscles. It may help short, intense efforts of about 1–4 minutes, but study results are mixed.",
+          "intake": "Split the daily amount into smaller portions to reduce tingling; taking it with meals is advised.",
+          "cautions": "Often causes tingling of the skin, mostly on the face; it is not harmful. There are no safety data for use beyond 1 year."
+        },
+        "ru": {
+          "about": "Аминокислота, повышающая содержание карнозина в мышцах. Может помогать в коротких интенсивных усилиях длительностью около 1–4 минут, но результаты исследований неоднозначны.",
+          "intake": "Разделите суточное количество на меньшие порции, чтобы уменьшить покалывание; советуют принимать с едой.",
+          "cautions": "Часто вызывает покалывание кожи, в основном на лице; это не вредно. Данных о безопасности приёма дольше 1 года нет."
+        },
+        "es": {
+          "about": "Aminoácido que aumenta la carnosina en los músculos. Puede ayudar en esfuerzos cortos e intensos de unos 1–4 minutos, pero los resultados de los estudios son dispares.",
+          "intake": "Divida la cantidad diaria en porciones más pequeñas para reducir el hormigueo; se aconseja tomarla con las comidas.",
+          "cautions": "A menudo causa hormigueo en la piel, sobre todo en la cara; no es perjudicial. No hay datos de seguridad para más de 1 año de uso."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Exercise and athletic performance",
+            "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "caffeine",
+      "uk": "Кофеїн",
+      "en": "Caffeine",
+      "ru": "Кофеин",
+      "es": "Cafeína",
+      "aliases": [
+        "кофеїн",
+        "кофеин",
+        "caffeine",
+        "cafeína",
+        "cafeina"
+      ],
+      "info": {
+        "uk": {
+          "about": "Стимулятор, що є в каві, чаї й енергетичних напоях; також продається як таблетки й порошок чистого кофеїну. Підвищує бадьорість і може покращувати витривалість.",
+          "intake": "Може порушувати сон, тож обмежуйте його ближче до вечора.",
+          "cautions": "Для здорових дорослих до приблизно 400 мг на день з усіх джерел (2–3 великі чашки кави) зазвичай не шкодить. Надлишок викликає прискорене серцебиття, тривогу й поганий сон. Чистий порошок кофеїну небезпечний: навіть менше половини чайної ложки може бути токсичним. Ципрофлоксацин може посилювати дію кофеїну."
+        },
+        "en": {
+          "about": "A stimulant found in coffee, tea and energy drinks; it is also sold as caffeine-only pills and powder. It can increase alertness and may improve endurance.",
+          "intake": "It can disturb sleep, so limit it later in the day.",
+          "cautions": "For healthy adults, up to about 400 mg a day from all sources (2–3 large cups of coffee) is usually not harmful. Too much causes a fast heartbeat, anxiety and poor sleep. Pure caffeine powder is dangerous: less than half a teaspoon can be toxic. Ciprofloxacin can increase caffeine's effects."
+        },
+        "ru": {
+          "about": "Стимулятор, который есть в кофе, чае и энергетических напитках; также продаётся в виде таблеток и порошка чистого кофеина. Повышает бодрость и может улучшать выносливость.",
+          "intake": "Может нарушать сон, поэтому ограничивайте его ближе к вечеру.",
+          "cautions": "Для здоровых взрослых до примерно 400 мг в день из всех источников (2–3 большие чашки кофе) обычно не вредно. Избыток вызывает учащённое сердцебиение, тревогу и плохой сон. Чистый порошок кофеина опасен: даже меньше половины чайной ложки может быть токсичным. Ципрофлоксацин может усиливать действие кофеина."
+        },
+        "es": {
+          "about": "Estimulante presente en el café, el té y las bebidas energéticas; también se vende en pastillas y polvo de cafeína pura. Aumenta el estado de alerta y puede mejorar la resistencia.",
+          "intake": "Puede alterar el sueño, así que limítela a partir de la tarde.",
+          "cautions": "Para adultos sanos, hasta unos 400 mg al día de todas las fuentes (2–3 tazas grandes de café) no suele ser perjudicial. El exceso causa latidos rápidos, ansiedad y mal sueño. La cafeína pura en polvo es peligrosa: menos de media cucharadita puede ser tóxica. El ciprofloxacino puede aumentar los efectos de la cafeína."
+        },
+        "sources": [
+          {
+            "name": "FDA: How much caffeine is too much?",
+            "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+          },
+          {
+            "name": "NIH ODS: Exercise and athletic performance",
+            "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "choline",
+      "uk": "Холін",
+      "en": "Choline",
+      "ru": "Холин",
+      "es": "Colina",
+      "aliases": [
+        "холін",
+        "холин",
+        "choline",
+        "colina",
+        "альфа-gpc",
+        "alpha-gpc"
+      ],
+      "info": {
+        "uk": {
+          "about": "Поживна речовина, потрібна для клітинних мембран, печінки та нейромедіатора ацетилхоліну. Організм виробляє трохи, але недостатньо; решта надходить з їжею — яйцями, м'ясом, рибою, молочними продуктами. Під час вагітності потреба зростає.",
+          "intake": "Як написано на етикетці.",
+          "cautions": "Верхня межа для дорослих — 3,5 г на день. Високі дози можуть викликати рибний запах тіла, блювання, пітливість, низький тиск і ураження печінки. Важливих взаємодій з ліками не відомо."
+        },
+        "en": {
+          "about": "A nutrient needed for cell membranes, the liver and the brain chemical acetylcholine. The body makes some, but not enough; the rest comes from food such as eggs, meat, fish and dairy. The need rises in pregnancy.",
+          "intake": "As the label says.",
+          "cautions": "Upper limit for adults: 3.5 g a day. High doses can cause a fishy body odour, vomiting, sweating, low blood pressure and liver damage. No important interactions with medicines are known."
+        },
+        "ru": {
+          "about": "Питательное вещество, нужное для клеточных мембран, печени и нейромедиатора ацетилхолина. Организм вырабатывает немного, но недостаточно; остальное поступает с пищей — яйцами, мясом, рыбой, молочными продуктами. Во время беременности потребность растёт.",
+          "intake": "Как написано на этикетке.",
+          "cautions": "Верхний предел для взрослых — 3,5 г в день. Высокие дозы могут вызывать рыбный запах тела, рвоту, потливость, низкое давление и поражение печени. Важных взаимодействий с лекарствами не известно."
+        },
+        "es": {
+          "about": "Nutriente necesario para las membranas celulares, el hígado y el neurotransmisor acetilcolina. El cuerpo produce algo, pero no suficiente; el resto viene de alimentos como huevos, carne, pescado y lácteos. La necesidad aumenta en el embarazo.",
+          "intake": "Según indique la etiqueta.",
+          "cautions": "Límite máximo para adultos: 3,5 g al día. Las dosis altas pueden causar olor corporal a pescado, vómitos, sudoración, presión baja y daño hepático. No se conocen interacciones importantes con medicamentos."
+        },
+        "sources": [
+          {
+            "name": "NIH ODS: Choline",
+            "url": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/"
           }
         ]
       }
@@ -3968,6 +4947,154 @@
       "es": "Ambos productos contienen paracetamol (frecuente en antigripales): es fácil superar el límite diario y dañar el hígado.",
       "source": "Acetaminophen (Tylenol) OTC Drug Facts label, FDA: liver warning",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6533e5-e6a9-488c-b8ab-a6a06e87ede9"
+    },
+    {
+      "a": "five_htp",
+      "b": "ssri",
+      "type": "avoid",
+      "uk": "5-HTP з антидепресантом групи СІЗЗС може спричинити серотоніновий синдром — серйозний стан. Поєднувати лише під наглядом лікаря.",
+      "en": "5-HTP with an SSRI antidepressant may cause serotonin syndrome, a serious condition. Take them together only under a doctor's supervision.",
+      "ru": "5-HTP с антидепрессантом группы СИОЗС может вызвать серотониновый синдром — серьёзное состояние. Сочетать только под наблюдением врача.",
+      "es": "El 5-HTP con un antidepresivo ISRS puede causar síndrome serotoninérgico, un trastorno grave. Combínelos solo bajo supervisión médica.",
+      "source": "MSK: 5-HTP",
+      "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/5-htp-01"
+    },
+    {
+      "a": "five_htp",
+      "b": "st_johns_wort",
+      "type": "avoid",
+      "uk": "Обидва підвищують серотонін; не приймайте 5-HTP разом зі звіробоєм.",
+      "en": "Both raise serotonin; avoid taking 5-HTP with St John's wort.",
+      "ru": "Оба повышают серотонин; не принимайте 5-HTP вместе со зверобоем.",
+      "es": "Ambos aumentan la serotonina; no tome 5-HTP junto con hipérico (hierba de San Juan).",
+      "source": "MSK: 5-HTP",
+      "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/5-htp-01"
+    },
+    {
+      "a": "chromium",
+      "b": "levothyroxine",
+      "type": "avoid",
+      "uk": "Хром, прийнятий одночасно, зменшував засвоєння левотироксину. Не приймайте їх разом; спитайте лікаря чи фармацевта, з яким інтервалом.",
+      "en": "Chromium taken at the same time reduced levothyroxine absorption. Don't take them together; ask your doctor or pharmacist how far apart.",
+      "ru": "Хром, принятый одновременно, уменьшал усвоение левотироксина. Не принимайте их вместе; спросите врача или фармацевта, с каким интервалом.",
+      "es": "El cromo tomado a la vez redujo la absorción de levotiroxina. No los tome juntos; pregunte a su médico o farmacéutico qué intervalo dejar.",
+      "source": "NIH ODS: Chromium",
+      "url": "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+    },
+    {
+      "a": "niacin",
+      "b": "statin",
+      "type": "avoid",
+      "uk": "Додавання високих доз ніацину до статину у великих дослідженнях не зменшило інфарктів і давало більше побічних ефектів з боку шлунка й м'язів. Приймайте обидва лише за призначенням лікаря.",
+      "en": "Adding high-dose niacin to a statin didn't lower heart attacks in large trials and caused more stomach and muscle side effects. Take both only if your doctor prescribed them.",
+      "ru": "Добавление высоких доз ниацина к статину в больших исследованиях не уменьшило инфарктов и давало больше побочных эффектов со стороны желудка и мышц. Принимайте оба только по назначению врача.",
+      "es": "Añadir niacina en dosis altas a una estatina no redujo los infartos en grandes ensayos y causó más efectos secundarios digestivos y musculares. Tome ambos solo si su médico se los recetó.",
+      "source": "NIH ODS: Niacin",
+      "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+    },
+    {
+      "a": "caffeine",
+      "b": "fluoroquinolone",
+      "type": "avoid",
+      "uk": "Ципрофлоксацин може посилювати дію кофеїну (нервозність, поганий сон, сильне серцебиття). Під час лікування уникайте великої кількості кави, чаю, енергетиків чи коли.",
+      "en": "Ciprofloxacin may increase the effects of caffeine (nervousness, poor sleep, a pounding heart). Avoid large amounts of coffee, tea, energy drinks or cola while taking it.",
+      "ru": "Ципрофлоксацин может усиливать действие кофеина (нервозность, плохой сон, сильное сердцебиение). Во время лечения избегайте большого количества кофе, чая, энергетиков или колы.",
+      "es": "El ciprofloxacino puede aumentar los efectos de la cafeína (nerviosismo, mal sueño, palpitaciones). Evite grandes cantidades de café, té, bebidas energéticas o cola mientras lo toma.",
+      "source": "MedlinePlus: Ciprofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a688016.html"
+    },
+    {
+      "a": "multivitamin",
+      "b": "fluoroquinolone",
+      "type": "separate",
+      "hours": 6,
+      "uk": "Приймайте ципрофлоксацин щонайменше за 2 години до або через 6 годин після мультивітамінів із залізом, цинком, кальцієм чи магнієм.",
+      "en": "Take ciprofloxacin at least 2 hours before or 6 hours after multivitamins with iron, zinc, calcium or magnesium.",
+      "ru": "Принимайте ципрофлоксацин минимум за 2 часа до или через 6 часов после мультивитаминов с железом, цинком, кальцием или магнием.",
+      "es": "Tome el ciprofloxacino al menos 2 horas antes o 6 horas después de multivitamínicos con hierro, zinc, calcio o magnesio.",
+      "source": "MedlinePlus: Ciprofloxacin",
+      "url": "https://medlineplus.gov/druginfo/meds/a688016.html"
+    },
+    {
+      "a": "multivitamin",
+      "b": "levothyroxine",
+      "type": "separate",
+      "hours": 4,
+      "uk": "Залізо й кальцій, зокрема в мультивітамінах, зменшують засвоєння левотироксину. Приймайте з інтервалом щонайменше 4 години.",
+      "en": "Iron and calcium, also in multivitamins, reduce levothyroxine absorption. Keep them at least 4 hours apart.",
+      "ru": "Железо и кальций, в том числе в мультивитаминах, уменьшают усвоение левотироксина. Принимайте с интервалом минимум 4 часа.",
+      "es": "El hierro y el calcio, también en los multivitamínicos, reducen la absorción de la levotiroxina. Sepárelos al menos 4 horas.",
+      "source": "MedlinePlus: Levothyroxine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682461.html"
+    },
+    {
+      "a": "multivitamin",
+      "b": "tetracycline",
+      "type": "separate",
+      "hours": 3,
+      "uk": "Вітаміни із залізом — за 3 години до або через 2 години після доксицикліну. Кальцій і магній теж послаблюють антибіотик.",
+      "en": "Vitamins with iron: take them 3 hours before or 2 hours after doxycycline. Calcium and magnesium also weaken the antibiotic.",
+      "ru": "Витамины с железом — за 3 часа до или через 2 часа после доксициклина. Кальций и магний тоже ослабляют антибиотик.",
+      "es": "Vitaminas con hierro: tómelas 3 horas antes o 2 horas después de la doxiciclina. El calcio y el magnesio también debilitan el antibiótico.",
+      "source": "MedlinePlus: Doxycycline",
+      "url": "https://medlineplus.gov/druginfo/meds/a682063.html"
+    },
+    {
+      "a": "multivitamin",
+      "b": "bisphosphonate",
+      "type": "separate",
+      "hours": 2,
+      "uk": "Магній та інші мінерали в мультивітамінах зменшують засвоєння бісфосфонатів. Приймайте з інтервалом щонайменше 2 години.",
+      "en": "Magnesium and other minerals in multivitamins reduce bisphosphonate absorption. Keep them at least 2 hours apart.",
+      "ru": "Магний и другие минералы в мультивитаминах уменьшают усвоение бисфосфонатов. Принимайте с интервалом минимум 2 часа.",
+      "es": "El magnesio y otros minerales de los multivitamínicos reducen la absorción de los bifosfonatos. Sepárelos al menos 2 horas.",
+      "source": "NIH ODS: Magnesium",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+    },
+    {
+      "a": "multivitamin",
+      "b": "warfarin",
+      "type": "avoid",
+      "uk": "Мультивітаміни з вітаміном K можуть послаблювати варфарин. Спитайте лікаря, перш ніж почати чи припинити їх приймати.",
+      "en": "Multivitamins with vitamin K can weaken warfarin. Ask your doctor before starting or stopping one.",
+      "ru": "Мультивитамины с витамином K могут ослаблять варфарин. Спросите врача, прежде чем начать или прекратить их приём.",
+      "es": "Los multivitamínicos con vitamina K pueden debilitar la warfarina. Consulte a su médico antes de empezar o dejar uno.",
+      "source": "NIH ODS: Multivitamin/mineral supplements",
+      "url": "https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional/"
+    },
+    {
+      "a": "carnitine",
+      "b": "warfarin",
+      "type": "avoid",
+      "uk": "Карнітин може посилювати дію варфарину й підвищувати ризик кровотечі. Повідомте лікаря, перш ніж почати чи припинити його приймати.",
+      "en": "Carnitine may add to warfarin's effect and raise the risk of bleeding. Tell your doctor before starting or stopping it.",
+      "ru": "Карнитин может усиливать действие варфарина и повышать риск кровотечения. Сообщите врачу, прежде чем начать или прекратить его приём.",
+      "es": "La carnitina puede sumarse al efecto de la warfarina y aumentar el riesgo de sangrado. Avise a su médico antes de empezarla o dejarla.",
+      "source": "MSK: Carnitine",
+      "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/carnitine"
+    },
+    {
+      "a": "psyllium",
+      "b": "iron",
+      "type": "separate",
+      "hours": 4,
+      "uk": "Псиліум зменшує засвоєння заліза. Приймайте залізо за 1 годину до або через 4 години після псиліуму.",
+      "en": "Psyllium reduces iron absorption. Take iron 1 hour before or 4 hours after psyllium.",
+      "ru": "Псиллиум уменьшает усвоение железа. Принимайте железо за 1 час до или через 4 часа после псиллиума.",
+      "es": "El psilio reduce la absorción del hierro. Tome el hierro 1 hora antes o 4 horas después del psilio.",
+      "source": "MedlinePlus: Blond psyllium",
+      "url": "https://medlineplus.gov/druginfo/natural/866.html"
+    },
+    {
+      "a": "arginine",
+      "b": "potassium_sparing",
+      "type": "avoid",
+      "uk": "L-аргінін може підвищувати калій; з калійзберігаючим сечогінним його рівень може стати надто високим.",
+      "en": "L-arginine can raise potassium; with a potassium-sparing diuretic it may get too high.",
+      "ru": "L-аргинин может повышать калий; с калийсберегающим мочегонным его уровень может стать слишком высоким.",
+      "es": "La L-arginina puede subir el potasio; con un diurético ahorrador de potasio puede subir demasiado.",
+      "source": "MedlinePlus: L-arginine",
+      "url": "https://medlineplus.gov/druginfo/natural/875.html"
     }
   ],
   "products": [
