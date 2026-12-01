@@ -69,10 +69,14 @@ jobs:
         env:
           BADY_KEYSTORE_BASE64: ${{ secrets.BADY_KEYSTORE_BASE64 }}
           BADY_KEYSTORE_PASSWORD: ${{ secrets.BADY_KEYSTORE_PASSWORD }}
+        # The sqlite3 package downloads its native library from GitHub
+        # releases during the build, and that download sometimes fails
+        # ("618 jwt:expired"); retry a failed build up to 3 times.
         run: |
+          retry() { for i in 1 2 3; do "$@" && return 0; echo "Attempt $i failed: $*"; sleep $((i * 30)); done; return 1; }
           code=$(( $(date +%s) / 60 ))
-          flutter build apk --release --flavor github --target-platform android-arm64 --build-number=$code
-          flutter build appbundle --release --flavor play --build-number=$code
+          retry flutter build apk --release --flavor github --target-platform android-arm64 --build-number=$code
+          retry flutter build appbundle --release --flavor play --build-number=$code
           cp build/app/outputs/flutter-apk/app-github-release.apk "dose-${TAG}.apk"
           cp build/app/outputs/bundle/playRelease/app-play-release.aab "dose-${TAG}-play.aab"
 
