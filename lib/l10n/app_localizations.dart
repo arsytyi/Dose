@@ -1896,6 +1896,24 @@ abstract class AppLocalizations {
   /// **'Для ліків показуємо лише сумісність. Як і скільки приймати — за призначенням лікаря та інструкцією.'**
   String get guideDrugNote;
 
+  /// No description provided for @guideAbout.
+  ///
+  /// In uk, this message translates to:
+  /// **'Що це'**
+  String get guideAbout;
+
+  /// No description provided for @guideDrugDoseNote.
+  ///
+  /// In uk, this message translates to:
+  /// **'Дозу і тривалість прийому визначає лікар. Дотримуйтесь інструкції до вашого препарату.'**
+  String get guideDrugDoseNote;
+
+  /// No description provided for @guideReviewed.
+  ///
+  /// In uk, this message translates to:
+  /// **'Джерела перевірено: {date}'**
+  String guideReviewed(String date);
+
   /// No description provided for @guideRuleCount.
   ///
   /// In uk, this message translates to:

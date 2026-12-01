@@ -30,7 +30,33 @@ void main() {
       expect(keys, contains(r.a));
       expect(keys, contains(r.b));
       expect(r.source, isNotEmpty);
+      expect(r.url, startsWith('https://'), reason: '${r.a}-${r.b}');
       if (r.type == RuleType.separate) expect(r.hours, greaterThan(0));
+    }
+    expect(catalog.reviewed, isNotNull);
+  });
+
+  test('a shared alias is only a combination product', () {
+    // Brands that contain two substances, e.g. Citramon = aspirin +
+    // paracetamol. Any other shared alias is a mistake.
+    const combos = {
+      'цитрамон',
+      'ібуклін',
+      'ибуклин',
+      'пренеса',
+      'трипліксам',
+      'трипликсам',
+      'нолiпрел',
+      'нолипрел',
+    };
+    final owners = <String, Set<String>>{};
+    for (final s in catalog.substances) {
+      for (final a in s.aliases) {
+        (owners[a.toLowerCase()] ??= {}).add(s.key);
+      }
+    }
+    for (final e in owners.entries) {
+      if (e.value.length > 1) expect(combos, contains(e.key), reason: '$e');
     }
   });
 
@@ -40,7 +66,8 @@ void main() {
     for (final s in catalog.substances) {
       final info = s.info;
       if (info == null) continue;
-      for (final lang in ['uk', 'en']) {
+      for (final lang in ['uk', 'en', 'ru', 'es']) {
+        expect(info.about[lang], isNotEmpty, reason: '${s.key} $lang about');
         expect(info.intake[lang], isNotEmpty, reason: '${s.key} intake');
         expect(info.cautions[lang], isNotEmpty, reason: '${s.key} cautions');
       }

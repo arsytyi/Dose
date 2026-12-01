@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../data/database.dart';
@@ -143,10 +144,18 @@ Future<void> showSubstanceGuide(
           children: [
             Text(substance.name(lang), style: theme.textTheme.headlineSmall),
             if (info != null) ...[
+              if (info.aboutIn(lang) case final about?) ...[
+                heading(Icons.info_outline, l.guideAbout),
+                Text(about, style: theme.textTheme.bodyLarge),
+              ],
               heading(Icons.schedule, l.guideIntake),
               Text(info.intakeIn(lang), style: theme.textTheme.bodyLarge),
               heading(Icons.warning_amber_rounded, l.guideCautions),
               Text(info.cautionsIn(lang), style: theme.textTheme.bodyLarge),
+              if (substance.kind == SubstanceKind.drug) ...[
+                const SizedBox(height: Spacing.sm),
+                Text(l.guideDrugDoseNote, style: theme.textTheme.bodyLarge),
+              ],
             ] else if (substance.kind == SubstanceKind.drug) ...[
               const SizedBox(height: Spacing.sm),
               Text(l.guideDrugNote, style: theme.textTheme.bodyLarge),
@@ -192,6 +201,15 @@ Future<void> showSubstanceGuide(
             ],
             const SizedBox(height: Spacing.md),
             Text(l.compatDisclaimer, style: muted),
+            if (catalog.reviewed case final reviewed?) ...[
+              const SizedBox(height: Spacing.xs),
+              Text(
+                l.guideReviewed(
+                  DateFormat.yMMMM(l.localeName).format(reviewed),
+                ),
+                style: muted,
+              ),
+            ],
           ],
         ),
       );

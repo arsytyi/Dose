@@ -1172,6 +1172,18 @@ class AppLocalizationsEn extends AppLocalizations {
       'For medicines we only show compatibility. How and how much to take is up to your doctor and the leaflet.';
 
   @override
+  String get guideAbout => 'What it is';
+
+  @override
+  String get guideDrugDoseNote =>
+      'The dose and how long to take it are set by your doctor. Follow the leaflet of your medicine.';
+
+  @override
+  String guideReviewed(String date) {
+    return 'Sources checked: $date';
+  }
+
+  @override
   String guideRuleCount(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,

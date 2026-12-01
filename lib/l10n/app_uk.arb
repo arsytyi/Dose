@@ -781,6 +781,16 @@
   "guideSearchHint": "Назва або бренд, напр. Олідетрим",
   "guideNothingFound": "Нічого не знайдено",
   "guideDrugNote": "Для ліків показуємо лише сумісність. Як і скільки приймати — за призначенням лікаря та інструкцією.",
+  "guideAbout": "Що це",
+  "guideDrugDoseNote": "Дозу і тривалість прийому визначає лікар. Дотримуйтесь інструкції до вашого препарату.",
+  "guideReviewed": "Джерела перевірено: {date}",
+  "@guideReviewed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "guideRuleCount": "{n, plural, one{{n} правило сумісності} few{{n} правила сумісності} many{{n} правил сумісності} other{{n} правила сумісності}}",
   "@guideRuleCount": {
     "placeholders": {
