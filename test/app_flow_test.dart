@@ -224,6 +224,14 @@ void main() {
     await settle(tester);
     await tester.tap(find.text('Прямі антикоагулянти (ривароксабан тощо)'));
     await settle(tester);
+    // The card now opens with "What it is", how to take and cautions, so
+    // the compatibility section is further down the sheet.
+    expect(find.text('Що це'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Сумісність'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
     expect(find.text('Сумісність'), findsOneWidget);
     expect(find.textContaining('· обережно разом'), findsWidgets);
     await unmount(tester);
