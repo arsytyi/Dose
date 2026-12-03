@@ -895,5 +895,12 @@
   },
   "proTitleFull": "Dose Pro — повна версія",
   "proTrialWelcome": "Перші 14 днів усе безкоштовно. Далі одна покупка за ціною чашки кави, і Dose ваш назавжди. Без підписки.",
-  "proTrialWelcomeOk": "Зрозуміло"
+  "proTrialWelcomeOk": "Зрозуміло",
+  "privacyPolicy": "Політика конфіденційності",
+  "privacyPolicySubtitle": "Що зберігає Dose і навіщо",
+  "privacyLanguageNote": "Політику опубліковано англійською та українською мовами. Нижче англійський текст.",
+  "privacyWebPage": "Вебсторінка",
+  "privacyContact": "Питання про конфіденційність",
+  "copy": "Копіювати",
+  "copied": "Скопійовано"
 }

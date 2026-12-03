@@ -480,5 +480,12 @@
   "proTrialEndedCoffee": "14 days are over. One purchase for {price}, like a cup of coffee, and Dose is yours forever. Reminders for your medicines keep working.",
   "proTitleFull": "Dose Pro — full version",
   "proTrialWelcome": "Everything is free for the first 14 days. Then one purchase for the price of a cup of coffee, and Dose is yours forever. No subscription.",
-  "proTrialWelcomeOk": "Got it"
+  "proTrialWelcomeOk": "Got it",
+  "privacyPolicy": "Privacy policy",
+  "privacyPolicySubtitle": "What Dose stores and why",
+  "privacyLanguageNote": "The policy is published in English and Ukrainian. Below is the English text.",
+  "privacyWebPage": "Web page",
+  "privacyContact": "Questions about privacy",
+  "copy": "Copy",
+  "copied": "Copied"
 }

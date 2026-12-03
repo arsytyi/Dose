@@ -17,6 +17,7 @@ import 'expressive.dart';
 import 'widgets.dart';
 import '../services/pro.dart';
 import 'pro_screen.dart';
+import 'privacy_screen.dart';
 
 /// Language names in their own language; [code] null means the system one.
 String _languageName(String? code, AppLocalizations l) => switch (code) {
@@ -395,6 +396,17 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   },
                 ),
               ],
+              ListTile(
+                leading: const TonalIcon(Icons.privacy_tip_outlined),
+                title: Text(l.privacyPolicy),
+                subtitle: Text(l.privacyPolicySubtitle),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const PrivacyScreen(),
+                  ),
+                ),
+              ),
               ListTile(
                 leading: const TonalIcon(Icons.info_outline),
                 title: const Text('Dose $appVersion'),

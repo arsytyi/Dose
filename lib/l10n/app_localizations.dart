@@ -2207,6 +2207,48 @@ abstract class AppLocalizations {
   /// In uk, this message translates to:
   /// **'Зрозуміло'**
   String get proTrialWelcomeOk;
+
+  /// No description provided for @privacyPolicy.
+  ///
+  /// In uk, this message translates to:
+  /// **'Політика конфіденційності'**
+  String get privacyPolicy;
+
+  /// No description provided for @privacyPolicySubtitle.
+  ///
+  /// In uk, this message translates to:
+  /// **'Що зберігає Dose і навіщо'**
+  String get privacyPolicySubtitle;
+
+  /// No description provided for @privacyLanguageNote.
+  ///
+  /// In uk, this message translates to:
+  /// **'Політику опубліковано англійською та українською мовами. Нижче англійський текст.'**
+  String get privacyLanguageNote;
+
+  /// No description provided for @privacyWebPage.
+  ///
+  /// In uk, this message translates to:
+  /// **'Вебсторінка'**
+  String get privacyWebPage;
+
+  /// No description provided for @privacyContact.
+  ///
+  /// In uk, this message translates to:
+  /// **'Питання про конфіденційність'**
+  String get privacyContact;
+
+  /// No description provided for @copy.
+  ///
+  /// In uk, this message translates to:
+  /// **'Копіювати'**
+  String get copy;
+
+  /// No description provided for @copied.
+  ///
+  /// In uk, this message translates to:
+  /// **'Скопійовано'**
+  String get copied;
 }
 
 class _AppLocalizationsDelegate
