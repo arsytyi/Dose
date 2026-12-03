@@ -1404,4 +1404,26 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get proTrialWelcomeOk => 'Понятно';
+
+  @override
+  String get privacyPolicy => 'Политика конфиденциальности';
+
+  @override
+  String get privacyPolicySubtitle => 'Что хранит Dose и зачем';
+
+  @override
+  String get privacyLanguageNote =>
+      'Политика опубликована на английском и украинском языках. Ниже английский текст.';
+
+  @override
+  String get privacyWebPage => 'Веб-страница';
+
+  @override
+  String get privacyContact => 'Вопросы о конфиденциальности';
+
+  @override
+  String get copy => 'Копировать';
+
+  @override
+  String get copied => 'Скопировано';
 }

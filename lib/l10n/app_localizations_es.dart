@@ -1381,4 +1381,26 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proTrialWelcomeOk => 'Entendido';
+
+  @override
+  String get privacyPolicy => 'Política de privacidad';
+
+  @override
+  String get privacyPolicySubtitle => 'Qué guarda Dose y por qué';
+
+  @override
+  String get privacyLanguageNote =>
+      'La política está publicada en inglés y ucraniano. A continuación, el texto en inglés.';
+
+  @override
+  String get privacyWebPage => 'Página web';
+
+  @override
+  String get privacyContact => 'Preguntas sobre privacidad';
+
+  @override
+  String get copy => 'Copiar';
+
+  @override
+  String get copied => 'Copiado';
 }

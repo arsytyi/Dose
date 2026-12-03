@@ -1,0 +1,28 @@
+> Effective date: December 1, 2026 · Developer: Artem Sytyi · Contact: arsytyisupport@gmail.com
+
+Dose is built to keep your health routine private. The Google Play version of Dose works offline and does not collect, transmit to developer servers, sell, or share any personal or health data.
+
+## 1. Offline-Only Architecture
+
+The Google Play build explicitly removes android.permission.INTERNET from its manifest (tools:node="remove"). Your medications, supplements, schedules, logs, stock counts, and notes are stored locally on your device. There are no accounts, no analytics SDKs, and no advertising trackers.
+
+## 2. Backups & Android Auto Backup
+
+When you export a JSON backup via the Android file picker, you choose where to save it (device storage or your own cloud drive). In addition, if Android Auto Backup is enabled in your device settings, Android may automatically include your local app database and trial start date in your personal Google account backup. The developer never has access to your backups.
+
+## 3. Permissions Used
+
+- POST_NOTIFICATIONS: show scheduled intake and restock reminders.
+- SCHEDULE_EXACT_ALARM: trigger reminders on time on Android.
+- RECEIVE_BOOT_COMPLETED: restore scheduled local alarms after device reboot.
+- VIBRATE: vibrate with reminder notifications.
+- com.android.vending.BILLING: verify and restore your one-time Dose Pro (full version, dose_pro) purchase through the official Google Play Store app.
+- ACCESS_NETWORK_STATE (added by Google Play Billing): only checks whether network connectivity is available before contacting the Google Play Store app. Dose itself never connects to the internet.
+
+## 4. Payments & 14-Day Trial (Google Play Billing)
+
+Dose offers a 14-day free trial followed by a one-time full-version purchase (Dose Pro, dose_pro). All payments are processed directly by Google Play. The developer never sees, receives, or stores payment cards, billing addresses, or financial details. The start date of the 14-day trial is stored locally on your device (and included only in your own device/Google backup if enabled) and is never sent to developer servers.
+
+## 5. Medical Disclaimer
+
+Dose does not replace a doctor's consultation. It is a personal reminder tool and not medical advice. Always consult a doctor or pharmacist before changing your medication or supplement regimen.

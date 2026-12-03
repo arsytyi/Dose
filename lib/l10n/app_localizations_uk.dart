@@ -1405,4 +1405,26 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get proTrialWelcomeOk => 'Зрозуміло';
+
+  @override
+  String get privacyPolicy => 'Політика конфіденційності';
+
+  @override
+  String get privacyPolicySubtitle => 'Що зберігає Dose і навіщо';
+
+  @override
+  String get privacyLanguageNote =>
+      'Політику опубліковано англійською та українською мовами. Нижче англійський текст.';
+
+  @override
+  String get privacyWebPage => 'Вебсторінка';
+
+  @override
+  String get privacyContact => 'Питання про конфіденційність';
+
+  @override
+  String get copy => 'Копіювати';
+
+  @override
+  String get copied => 'Скопійовано';
 }

@@ -350,5 +350,12 @@
   "proTrialEndedCoffee": "Pasaron 14 días. Una compra de {price}, como un café, y Dose es tuyo para siempre. Los recordatorios de tus medicamentos siguen funcionando.",
   "proTitleFull": "Dose Pro: versión completa",
   "proTrialWelcome": "Todo es gratis los primeros 14 días. Después, una sola compra por el precio de un café y Dose es tuyo para siempre. Sin suscripción.",
-  "proTrialWelcomeOk": "Entendido"
+  "proTrialWelcomeOk": "Entendido",
+  "privacyPolicy": "Política de privacidad",
+  "privacyPolicySubtitle": "Qué guarda Dose y por qué",
+  "privacyLanguageNote": "La política está publicada en inglés y ucraniano. A continuación, el texto en inglés.",
+  "privacyWebPage": "Página web",
+  "privacyContact": "Preguntas sobre privacidad",
+  "copy": "Copiar",
+  "copied": "Copiado"
 }

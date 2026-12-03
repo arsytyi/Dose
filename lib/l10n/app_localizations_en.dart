@@ -1377,4 +1377,26 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get proTrialWelcomeOk => 'Got it';
+
+  @override
+  String get privacyPolicy => 'Privacy policy';
+
+  @override
+  String get privacyPolicySubtitle => 'What Dose stores and why';
+
+  @override
+  String get privacyLanguageNote =>
+      'The policy is published in English and Ukrainian. Below is the English text.';
+
+  @override
+  String get privacyWebPage => 'Web page';
+
+  @override
+  String get privacyContact => 'Questions about privacy';
+
+  @override
+  String get copy => 'Copy';
+
+  @override
+  String get copied => 'Copied';
 }
