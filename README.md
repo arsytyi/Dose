@@ -6,6 +6,7 @@
 
 - Специфікація: [docs/SPEC.md](docs/SPEC.md)
 - Дизайн-система: [design-system/MASTER.md](design-system/MASTER.md)
+- Синхронізація Claude ↔ Gemini ↔ Артем: [docs/sync/](docs/sync/README.md)
 
 ## Як встановити
 
@@ -20,7 +21,7 @@
 ## Як випустити нову версію
 
 1. Змініть версію в `pubspec.yaml` і `lib/version.dart` (CI перевіряє, що вони збігаються).
-2. Після злиття в `main` створіть тег: `git tag v0.7.0 && git push origin v0.7.0`.
+2. Після злиття в `main` реліз і тег `vX.Y.Z` створюються самі (workflow **Release** реагує на зміну `lib/version.dart`). Тег вручну теж працює.
 3. Workflow **Release** збере підписаний APK і опублікує випуск. Потрібні секрети `BADY_KEYSTORE_BASE64` і `BADY_KEYSTORE_PASSWORD`.
 
 ## Резервна копія
